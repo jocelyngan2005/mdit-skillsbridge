@@ -1,0 +1,1246 @@
+state,district,stage,sex,snapshot_date,students,year,flag_low_reliability,flag_refdate_change,flag_series_break,source_dataset
+Sabah,All Districts,primary,both,2017-01-01,273837,2017,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,female,2017-01-01,133041,2017,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,male,2017-01-01,140796,2017,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2017-01-01,210268,2017,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2017-01-01,107372,2017,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2017-01-01,102896,2017,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2017-01-01,83140,2017,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2017-01-01,159612,2017,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,male,2017-01-01,97025,2017,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,female,2017-01-01,93003,2017,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,both,2017-01-01,190028,2017,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2017-01-01,76472,2017,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2017-01-01,245423,2017,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2017-01-01,118569,2017,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2017-01-01,126854,2017,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2017-01-01,202744,2017,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2017-01-01,103475,2017,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2017-01-01,99269,2017,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,both,2017-01-01,130372,2017,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2017-01-01,67273,2017,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2017-01-01,83983,2017,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2017-01-01,87856,2017,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,male,2017-01-01,63099,2017,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2017-01-01,49674,2017,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2017-01-01,52117,2017,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2017-01-01,88728,2017,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2017-01-01,44678,2017,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2017-01-01,44050,2017,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2017-01-01,171839,2017,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,both,2017-01-01,145117,2017,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,female,2017-01-01,70786,2017,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,male,2017-01-01,74331,2017,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2017-01-01,108873,2017,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,female,2017-01-01,54647,2017,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2017-01-01,54226,2017,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2017-01-01,101791,2017,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2017-01-01,34483,2017,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,both,2017-01-01,81086,2017,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,female,2017-01-01,39515,2017,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,male,2017-01-01,41571,2017,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2017-01-01,68243,2017,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2017-01-01,33760,2017,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2017-01-01,130455,2017,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2017-01-01,63447,2017,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2017-01-01,67008,2017,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2017-01-01,111105,2017,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2017-01-01,56119,2017,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2017-01-01,54986,2017,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2017-01-01,10501,2017,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,both,2017-01-01,34246,2017,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,female,2017-01-01,23065,2017,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,male,2017-01-01,11181,2017,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2017-01-01,21201,2017,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2017-01-01,10700,2017,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,male,2017-01-01,90662,2017,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,female,2017-01-01,93194,2017,False,False,False,enrolment_school_district
+Perak,All Districts,primary,male,2017-01-01,102907,2017,False,False,False,enrolment_school_district
+Perak,All Districts,primary,both,2017-01-01,201117,2017,False,False,False,enrolment_school_district
+Perak,All Districts,primary,female,2017-01-01,98210,2017,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,both,2017-01-01,183856,2017,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,both,2017-01-01,262069,2017,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2017-01-01,126729,2017,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2017-01-01,50241,2017,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2017-01-01,53140,2017,False,False,False,enrolment_school_district
+Johor,All Districts,primary,male,2017-01-01,168245,2017,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2017-01-01,191520,2017,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2017-01-01,184437,2017,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,female,2017-01-01,132845,2017,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2017-01-01,62314,2017,False,False,False,enrolment_school_district
+Johor,All Districts,primary,both,2017-01-01,326709,2017,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2017-01-01,103381,2017,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2017-01-01,64415,2017,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2017-01-01,92648,2017,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2017-01-01,63680,2017,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2017-01-01,61170,2017,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2017-01-01,46354,2017,False,False,False,enrolment_school_district
+Johor,All Districts,primary,female,2017-01-01,158464,2017,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2017-01-01,46294,2017,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2017-01-01,124850,2017,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,male,2017-01-01,129224,2017,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,both,2017-01-01,512717,2017,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,female,2017-01-01,249686,2017,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,male,2017-01-01,263031,2017,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2017-01-01,375957,2017,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2017-01-01,7380,2017,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2017-01-01,7717,2017,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2017-01-01,7787,2017,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2017-01-01,3501,2017,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2017-01-01,15097,2017,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2017-01-01,4286,2017,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2017-01-01,3303,2017,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2017-01-01,4278,2017,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2017-01-01,8769,2017,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2017-01-01,4491,2017,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2017-01-01,3176,2017,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2017-01-01,6479,2017,True,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2018-01-01,2420,2018,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,female,2018-01-01,81756,2018,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,both,2018-01-01,162961,2018,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,male,2018-01-01,81205,2018,False,False,False,enrolment_school_district
+Perak,All Districts,primary,male,2018-01-01,102982,2018,False,False,False,enrolment_school_district
+Perak,All Districts,primary,female,2018-01-01,97647,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2018-01-01,61777,2018,False,False,False,enrolment_school_district
+Perak,All Districts,primary,both,2018-01-01,200629,2018,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,both,2018-01-01,12737,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2018-01-01,64688,2018,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,female,2018-01-01,7393,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2018-01-01,93671,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2018-01-01,47647,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2018-01-01,46024,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2018-01-01,6695,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2018-01-01,4275,2018,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,male,2018-01-01,5344,2018,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2018-01-01,126465,2018,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,male,2018-01-01,42159,2018,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2018-01-01,62183,2018,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2018-01-01,5710,2018,True,False,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2018-01-01,31069,2018,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2018-01-01,4631,2018,True,False,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2018-01-01,31114,2018,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2018-01-01,4018,2018,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2018-01-01,2342,2018,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2018-01-01,1676,2018,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2018-01-01,4434,2018,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2018-01-01,9065,2018,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2018-01-01,2746,2018,True,False,False,enrolment_school_district
+Melaka,All Districts,primary,female,2018-01-01,39955,2018,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2018-01-01,2964,2018,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2018-01-01,314,2018,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2018-01-01,299,2018,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2018-01-01,613,2018,True,False,False,enrolment_school_district
+Melaka,All Districts,primary,both,2018-01-01,82114,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2018-01-01,1230,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2018-01-01,1876,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2018-01-01,102539,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2018-01-01,3106,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2018-01-01,50054,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2018-01-01,43450,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2018-01-01,52485,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2018-01-01,81395,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2018-01-01,42815,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2018-01-01,40683,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2018-01-01,40712,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2018-01-01,5206,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2018-01-01,2879,2018,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2018-01-01,2327,2018,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2018-01-01,58,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2018-01-01,117,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2018-01-01,175,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2018-01-01,16990,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2018-01-01,4337,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2018-01-01,3491,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2018-01-01,7828,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2018-01-01,8619,2018,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2018-01-01,8371,2018,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2018-01-01,86265,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2018-01-01,64934,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,female,2018-01-01,70922,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,male,2018-01-01,74776,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2018-01-01,98483,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,female,2018-01-01,48764,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2018-01-01,49719,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2018-01-01,7082,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2018-01-01,4103,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2018-01-01,2979,2018,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,both,2018-01-01,145698,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2018-01-01,62699,2018,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2018-01-01,127633,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2018-01-01,244941,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2018-01-01,118572,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2018-01-01,126369,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2018-01-01,185852,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2018-01-01,92615,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2018-01-01,93237,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2018-01-01,14963,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2018-01-01,9515,2018,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2018-01-01,5448,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,both,2018-01-01,277583,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,female,2018-01-01,134831,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,male,2018-01-01,142752,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2018-01-01,95234,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2018-01-01,95508,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2018-01-01,17833,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2018-01-01,11397,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2018-01-01,6436,2018,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2018-01-01,190742,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2018-01-01,18498,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2018-01-01,9358,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2018-01-01,9140,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2018-01-01,1905,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2018-01-01,1008,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2018-01-01,897,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,male,2018-01-01,11982,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,female,2018-01-01,11266,2018,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,both,2018-01-01,23248,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2018-01-01,130190,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2018-01-01,63243,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2018-01-01,66947,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2018-01-01,100598,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2018-01-01,50471,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2018-01-01,6864,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2018-01-01,3803,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2018-01-01,3061,2018,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2018-01-01,50127,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,both,2018-01-01,518388,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,female,2018-01-01,252710,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2018-01-01,5462,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2018-01-01,8759,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2018-01-01,14221,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2018-01-01,175266,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2018-01-01,178665,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2018-01-01,353931,2018,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,male,2018-01-01,265678,2018,False,False,False,enrolment_school_district
+Johor,All Districts,primary,female,2018-01-01,159275,2018,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,female,2018-01-01,120155,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,male,2018-01-01,3530,2018,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2018-01-01,13666,2018,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2018-01-01,5215,2018,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,both,2018-01-01,240234,2018,False,False,False,enrolment_school_district
+Johor,All Districts,primary,male,2018-01-01,168818,2018,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,female,2018-01-01,8451,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2018-01-01,171406,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2018-01-01,70220,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2018-01-01,73315,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,both,2018-01-01,9766,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2018-01-01,6010,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2018-01-01,9162,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2018-01-01,87444,2018,False,False,False,enrolment_school_district
+Johor,All Districts,primary,both,2018-01-01,328093,2018,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,male,2018-01-01,120079,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,female,2018-01-01,93089,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,male,2018-01-01,96708,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2018-01-01,58877,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,both,2018-01-01,115720,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,both,2018-01-01,189797,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,male,2018-01-01,56843,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2018-01-01,143535,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2018-01-01,83962,2018,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2018-01-01,3152,2018,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,female,2018-01-01,6236,2018,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,both,2019-01-01,236489,2019,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,female,2019-01-01,117891,2019,False,False,False,enrolment_school_district
+Johor,All Districts,primary,both,2019-01-01,331130,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2019-01-01,2992,2019,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2019-01-01,84381,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2019-01-01,5816,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2019-01-01,1881,2019,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2019-01-01,172033,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2019-01-01,1220,2019,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,both,2019-01-01,121602,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2019-01-01,140346,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,male,2019-01-01,96878,2019,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2019-01-01,63154,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2019-01-01,3101,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2019-01-01,8808,2019,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2019-01-01,87652,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2019-01-01,71551,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2019-01-01,68795,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,male,2019-01-01,75044,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,female,2019-01-01,71636,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,both,2019-01-01,146680,2019,False,False,False,enrolment_school_district
+Johor,All Districts,primary,male,2019-01-01,170106,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2019-01-01,130276,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2019-01-01,96726,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2019-01-01,2809,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2019-01-01,3911,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2019-01-01,6720,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2019-01-01,48725,2019,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,female,2019-01-01,48001,2019,False,False,False,enrolment_school_district
+Johor,All Districts,primary,female,2019-01-01,161024,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2019-01-01,42100,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2019-01-01,42661,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2019-01-01,64030,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2019-01-01,66246,2019,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2019-01-01,84761,2019,False,False,False,enrolment_school_district
+Perak,All Districts,primary,female,2019-01-01,98190,2019,False,False,False,enrolment_school_district
+Perak,All Districts,primary,both,2019-01-01,201788,2019,False,False,False,enrolment_school_district
+Perak,All Districts,primary,male,2019-01-01,103598,2019,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,male,2019-01-01,5074,2019,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,female,2019-01-01,6874,2019,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,both,2019-01-01,11948,2019,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,female,2019-01-01,79185,2019,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,both,2019-01-01,158394,2019,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,male,2019-01-01,79209,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2019-01-01,1754,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2019-01-01,945,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2019-01-01,809,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2019-01-01,45214,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2019-01-01,6420,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2019-01-01,47140,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2019-01-01,92354,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2019-01-01,8897,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2019-01-01,9090,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,both,2019-01-01,23650,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2019-01-01,2207,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,female,2019-01-01,11452,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,male,2019-01-01,12198,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2019-01-01,17987,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2019-01-01,4213,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,both,2019-01-01,284266,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,female,2019-01-01,137965,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,male,2019-01-01,146301,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2019-01-01,189409,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2019-01-01,94616,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2019-01-01,94793,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2019-01-01,12031,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2019-01-01,6890,2019,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2019-01-01,12989,2019,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2019-01-01,18921,2019,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,male,2019-01-01,118598,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2019-01-01,65863,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2019-01-01,64169,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2019-01-01,67406,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2019-01-01,98380,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2019-01-01,62688,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2019-01-01,48899,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2019-01-01,49481,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2019-01-01,6592,2019,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2019-01-01,4961,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2019-01-01,3738,2019,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2019-01-01,128551,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2019-01-01,2854,2019,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2019-01-01,131575,2019,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,female,2019-01-01,8028,2019,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2019-01-01,18586,2019,True,False,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2019-01-01,61257,2019,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,male,2019-01-01,42824,2019,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,female,2019-01-01,40810,2019,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,both,2019-01-01,83634,2019,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2019-01-01,8465,2019,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2019-01-01,9149,2019,True,False,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2019-01-01,30612,2019,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2019-01-01,9437,2019,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2019-01-01,314,2019,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2019-01-01,293,2019,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2019-01-01,2981,2019,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2019-01-01,607,2019,True,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2019-01-01,1746,2019,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2019-01-01,2263,2019,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2019-01-01,4009,2019,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2019-01-01,30645,2019,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2019-01-01,3827,2019,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2019-01-01,4638,2019,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2019-01-01,258,2019,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2019-01-01,144,2019,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2019-01-01,114,2019,True,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2019-01-01,91421,2019,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2019-01-01,9393,2019,True,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,male,2019-01-01,58448,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2019-01-01,178031,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2019-01-01,2176,2019,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2019-01-01,4816,2019,True,False,False,enrolment_school_district
+Selangor,All Districts,primary,male,2019-01-01,271294,2019,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2019-01-01,4577,2019,True,False,False,enrolment_school_district
+Kedah,All Districts,primary,both,2019-01-01,189969,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2019-01-01,40098,2019,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2019-01-01,183866,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2019-01-01,2817,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2019-01-01,104329,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2019-01-01,4993,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,female,2019-01-01,257737,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2019-01-01,40180,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2019-01-01,354162,2019,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2019-01-01,5369,2019,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2019-01-01,9353,2019,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2019-01-01,92445,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,both,2019-01-01,529031,2019,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2019-01-01,14722,2019,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2019-01-01,5765,2019,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2019-01-01,2784,2019,True,False,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2019-01-01,244813,2019,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,female,2019-01-01,93091,2019,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2019-01-01,118348,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2019-01-01,53375,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2019-01-01,13694,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2019-01-01,8362,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2019-01-01,5332,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2019-01-01,80278,2019,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2019-01-01,126465,2019,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2019-01-01,50954,2019,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2019-01-01,176131,2019,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2020-01-01,9007,2020,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,male,2020-01-01,12267,2020,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2020-01-01,2177,2020,False,False,True,enrolment_school_district
+Perlis,All Districts,secondary,both,2020-01-01,18015,2020,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2020-01-01,3205,2020,False,False,True,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2020-01-01,1268,2020,False,False,True,enrolment_school_district
+Perlis,All Districts,primary,female,2020-01-01,11462,2020,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,both,2020-01-01,23729,2020,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2020-01-01,9008,2020,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2020-01-01,1665,2020,False,False,True,enrolment_school_district
+Terengganu,All Districts,primary,both,2020-01-01,130208,2020,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2020-01-01,1940,2020,False,False,True,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2020-01-01,3605,2020,False,False,True,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2020-01-01,49178,2020,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2020-01-01,48542,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2020-01-01,4301,2020,False,False,True,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2020-01-01,3217,2020,False,False,True,enrolment_school_district
+Terengganu,All Districts,primary,female,2020-01-01,63554,2020,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2020-01-01,97720,2020,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2020-01-01,45227,2020,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2020-01-01,553,2020,False,False,True,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2020-01-01,1898,2020,False,False,True,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2020-01-01,528,2020,False,False,True,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2020-01-01,1081,2020,False,False,True,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2020-01-01,3445,2020,False,False,True,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2020-01-01,66946,2020,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2020-01-01,63767,2020,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2020-01-01,66654,2020,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2020-01-01,130713,2020,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2020-01-01,91970,2020,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2020-01-01,46743,2020,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2020-01-01,139192,2020,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,both,2020-01-01,189170,2020,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,female,2020-01-01,92895,2020,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,male,2020-01-01,96275,2020,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2020-01-01,5103,2020,False,False,True,enrolment_school_district
+Kedah,All Districts,secondary,female,2020-01-01,70704,2020,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2020-01-01,68488,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,both,2020-01-01,535486,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,female,2020-01-01,261057,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2020-01-01,178581,2020,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2020-01-01,91356,2020,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2020-01-01,184190,2020,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,male,2020-01-01,149491,2020,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,female,2020-01-01,140037,2020,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2020-01-01,7597,2020,False,False,True,enrolment_school_district
+Sabah,All Districts,primary,both,2020-01-01,289528,2020,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2020-01-01,92834,2020,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2020-01-01,242258,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2020-01-01,7518,2020,False,False,True,enrolment_school_district
+Sarawak,All Districts,primary,male,2020-01-01,125314,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2020-01-01,177443,2020,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2020-01-01,116944,2020,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2020-01-01,190600,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,male,2020-01-01,274429,2020,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2020-01-01,4697,2020,False,False,True,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2020-01-01,3883,2020,False,False,True,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2020-01-01,6123,2020,False,False,True,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2020-01-01,2900,2020,False,False,True,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2020-01-01,10006,2020,False,False,True,enrolment_school_district
+Sabah,All Districts,secondary,male,2020-01-01,95598,2020,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2020-01-01,95002,2020,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2020-01-01,356024,2020,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,both,2020-01-01,156914,2020,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2020-01-01,2881,2020,True,False,False,enrolment_school_district
+Perak,All Districts,secondary,male,2020-01-01,78969,2020,False,False,False,enrolment_school_district
+Johor,All Districts,primary,both,2020-01-01,331190,2020,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,female,2020-01-01,77945,2020,False,False,False,enrolment_school_district
+Perak,All Districts,primary,both,2020-01-01,200614,2020,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2020-01-01,83601,2020,False,False,False,enrolment_school_district
+Perak,All Districts,primary,male,2020-01-01,103170,2020,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2020-01-01,30528,2020,False,False,False,enrolment_school_district
+Perak,All Districts,primary,female,2020-01-01,97444,2020,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2020-01-01,20123,2020,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2020-01-01,798,2020,False,False,True,enrolment_school_district
+Johor,All Districts,secondary,both,2020-01-01,236802,2020,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,male,2020-01-01,43080,2020,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2020-01-01,3092,2020,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2020-01-01,78,2020,True,False,True,enrolment_school_district
+Perak,All Districts,post_secondary,both,2020-01-01,6542,2020,False,False,True,enrolment_school_district
+Kelantan,All Districts,post_secondary,male,2020-01-01,1936,2020,False,False,True,enrolment_school_district
+Perak,All Districts,post_secondary,female,2020-01-01,3603,2020,False,False,True,enrolment_school_district
+Melaka,All Districts,secondary,both,2020-01-01,61379,2020,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,male,2020-01-01,2939,2020,False,False,True,enrolment_school_district
+Kelantan,All Districts,secondary,female,2020-01-01,55518,2020,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2020-01-01,4714,2020,True,False,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2020-01-01,170674,2020,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2020-01-01,51250,2020,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2020-01-01,30851,2020,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2020-01-01,87073,2020,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2020-01-01,4989,2020,True,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2020-01-01,3058,2020,False,False,True,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2020-01-01,105196,2020,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2020-01-01,3079,2020,False,False,True,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2020-01-01,4996,2020,True,False,False,enrolment_school_district
+Johor,All Districts,secondary,male,2020-01-01,119114,2020,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2020-01-01,81063,2020,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2020-01-01,161,2020,True,False,True,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2020-01-01,40237,2020,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2020-01-01,40826,2020,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2020-01-01,53946,2020,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2020-01-01,2157,2020,False,False,True,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2020-01-01,1173,2020,False,False,True,enrolment_school_district
+Johor,All Districts,secondary,female,2020-01-01,117688,2020,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2020-01-01,1477,2020,False,False,True,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2020-01-01,9703,2020,True,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2020-01-01,984,2020,False,False,True,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2020-01-01,83,2020,True,False,True,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2020-01-01,5973,2020,True,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,both,2020-01-01,109486,2020,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2020-01-01,1602,2020,False,False,True,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2020-01-01,9906,2020,True,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2020-01-01,7064,2020,False,False,True,enrolment_school_district
+Pahang,All Districts,primary,female,2020-01-01,72013,2020,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2020-01-01,42032,2020,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,male,2020-01-01,75751,2020,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2020-01-01,97008,2020,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,both,2020-01-01,84174,2020,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,female,2020-01-01,3165,2020,False,False,True,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2020-01-01,1864,2020,False,False,True,enrolment_school_district
+Kelantan,All Districts,secondary,male,2020-01-01,53968,2020,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2020-01-01,9209,2020,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2020-01-01,42908,2020,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,female,2020-01-01,4006,2020,False,False,True,enrolment_school_district
+Melaka,All Districts,primary,female,2020-01-01,41094,2020,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2020-01-01,131465,2020,False,False,False,enrolment_school_district
+Johor,All Districts,primary,male,2020-01-01,170166,2020,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2020-01-01,64722,2020,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,both,2020-01-01,147764,2020,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2020-01-01,140,2020,True,False,True,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2020-01-01,3670,2020,False,False,True,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2020-01-01,2013,2020,False,False,True,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2020-01-01,303,2020,True,False,True,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2020-01-01,1657,2020,False,False,True,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2020-01-01,4213,2020,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2020-01-01,84940,2020,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2020-01-01,10217,2020,True,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2020-01-01,163,2020,True,False,True,enrolment_school_district
+Pahang,All Districts,secondary,female,2020-01-01,48071,2020,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2020-01-01,66743,2020,False,False,False,enrolment_school_district
+Johor,All Districts,primary,female,2020-01-01,161024,2020,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,both,2020-01-01,5101,2020,False,False,True,enrolment_school_district
+Pahang,All Districts,secondary,male,2020-01-01,48937,2020,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2020-01-01,1066,2020,False,False,True,enrolment_school_district
+Kelantan,All Districts,secondary,both,2021-01-01,111073,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2021-01-01,130,2021,True,False,False,enrolment_school_district
+Sabah,All Districts,primary,both,2021-01-01,292188,2021,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2021-01-01,141216,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,both,2021-01-01,85433,2021,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,male,2021-01-01,120751,2021,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,both,2021-01-01,189245,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2021-01-01,3750,2021,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2021-01-01,55989,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2021-01-01,64,2021,True,False,False,enrolment_school_district
+Kedah,All Districts,primary,female,2021-01-01,92702,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2021-01-01,198935,2021,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2021-01-01,6705,2021,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,male,2021-01-01,55084,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,female,2021-01-01,141384,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,male,2021-01-01,150804,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2021-01-01,10169,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2021-01-01,6419,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2021-01-01,98096,2021,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2021-01-01,100839,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2021-01-01,66,2021,True,False,False,enrolment_school_district
+Kedah,All Districts,primary,male,2021-01-01,96543,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2021-01-01,50437,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2021-01-01,3543,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2021-01-01,1997,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2021-01-01,1546,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,male,2021-01-01,77120,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2021-01-01,99359,2021,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2021-01-01,1598,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,female,2021-01-01,48922,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2021-01-01,4770,2021,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2021-01-01,594,2021,False,False,False,enrolment_school_district
+Johor,All Districts,primary,both,2021-01-01,331877,2021,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2021-01-01,1004,2021,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2021-01-01,65576,2021,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2021-01-01,42402,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2021-01-01,10984,2021,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2021-01-01,86009,2021,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2021-01-01,67672,2021,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2021-01-01,43607,2021,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,both,2021-01-01,150671,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2021-01-01,10334,2021,True,False,False,enrolment_school_district
+Johor,All Districts,primary,male,2021-01-01,170636,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2021-01-01,10606,2021,True,False,False,enrolment_school_district
+Pahang,All Districts,primary,female,2021-01-01,73551,2021,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2021-01-01,133248,2021,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,both,2021-01-01,238814,2021,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,female,2021-01-01,118063,2021,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2021-01-01,4638,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2021-01-01,5564,2021,True,False,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2021-01-01,71380,2021,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2021-01-01,69836,2021,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2021-01-01,87567,2021,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2021-01-01,1797,2021,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2021-01-01,171563,2021,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2021-01-01,21590,2021,True,False,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2021-01-01,83996,2021,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2021-01-01,2841,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2021-01-01,5100,2021,True,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2021-01-01,107601,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2021-01-01,1121,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2021-01-01,2013,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,male,2021-01-01,12483,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2021-01-01,1917,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,female,2021-01-01,11692,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,male,2021-01-01,279424,2021,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2021-01-01,52223,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,both,2021-01-01,24175,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,both,2021-01-01,545086,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2021-01-01,1094,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,female,2021-01-01,265662,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2021-01-01,18594,2021,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2021-01-01,41900,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2021-01-01,2883,2021,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2021-01-01,2692,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2021-01-01,94978,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2021-01-01,4910,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2021-01-01,47810,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2021-01-01,31349,2021,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2021-01-01,40726,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2021-01-01,9447,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2021-01-01,3134,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2021-01-01,9147,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2021-01-01,232,2021,True,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2021-01-01,55378,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2021-01-01,4764,2021,True,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2021-01-01,47168,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2021-01-01,947,2021,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2021-01-01,82626,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2021-01-01,497,2021,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2021-01-01,450,2021,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,male,2021-01-01,80497,2021,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,both,2021-01-01,5741,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2021-01-01,3053,2021,True,False,False,enrolment_school_district
+Perak,All Districts,secondary,both,2021-01-01,158742,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2021-01-01,3264,2021,True,False,False,enrolment_school_district
+Perak,All Districts,secondary,female,2021-01-01,78245,2021,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,female,2021-01-01,3424,2021,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,male,2021-01-01,2317,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2021-01-01,6317,2021,True,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2021-01-01,823,2021,False,False,False,enrolment_school_district
+Perak,All Districts,primary,female,2021-01-01,97663,2021,False,False,False,enrolment_school_district
+Perak,All Districts,primary,male,2021-01-01,103371,2021,False,False,False,enrolment_school_district
+Perak,All Districts,primary,both,2021-01-01,201034,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2021-01-01,363704,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2021-01-01,149,2021,True,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2021-01-01,3027,2021,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,male,2021-01-01,1634,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,male,2021-01-01,43955,2021,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,female,2021-01-01,4013,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,female,2021-01-01,41478,2021,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,female,2021-01-01,3203,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2021-01-01,49980,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2021-01-01,188147,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2021-01-01,48628,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2021-01-01,181289,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2021-01-01,115678,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2021-01-01,1623,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2021-01-01,3379,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2021-01-01,1756,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2021-01-01,132839,2021,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2021-01-01,1325,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2021-01-01,123695,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2021-01-01,63760,2021,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2021-01-01,2840,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2021-01-01,130415,2021,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,both,2021-01-01,4837,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2021-01-01,7793,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2021-01-01,67917,2021,False,False,False,enrolment_school_district
+Johor,All Districts,primary,female,2021-01-01,161241,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2021-01-01,92593,2021,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2021-01-01,98608,2021,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2021-01-01,64922,2021,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2021-01-01,1515,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2021-01-01,83,2021,True,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2021-01-01,66655,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2021-01-01,9864,2021,True,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2021-01-01,95554,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2021-01-01,7301,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2021-01-01,62331,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2021-01-01,4274,2021,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2021-01-01,182415,2021,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2021-01-01,30982,2021,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2021-01-01,239373,2021,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2022-01-01,3463,2022,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2022-01-01,86197,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2022-01-01,151,2022,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2022-01-01,1002,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2022-01-01,10998,2022,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2022-01-01,1737,2022,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2022-01-01,42593,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2022-01-01,281,2022,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2022-01-01,43604,2022,False,False,False,enrolment_school_district
+Johor,All Districts,primary,both,2022-01-01,331205,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2022-01-01,130,2022,True,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2022-01-01,7479,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2022-01-01,235319,2022,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2022-01-01,185122,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2022-01-01,30906,2022,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,male,2022-01-01,1807,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,male,2022-01-01,44411,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,female,2022-01-01,92340,2022,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2022-01-01,3171,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2022-01-01,62385,2022,False,False,False,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2022-01-01,4308,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,male,2022-01-01,96184,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2022-01-01,113656,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2022-01-01,3179,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2022-01-01,7502,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2022-01-01,143591,2022,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2022-01-01,367664,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2022-01-01,4580,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2022-01-01,9925,2022,True,False,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2022-01-01,31479,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2022-01-01,42483,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2022-01-01,1549,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2022-01-01,121663,2022,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,both,2022-01-01,113329,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2022-01-01,189658,2022,False,False,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2022-01-01,182542,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2022-01-01,1630,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2022-01-01,92723,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2022-01-01,96935,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,female,2022-01-01,41858,2022,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,male,2022-01-01,56530,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,primary,both,2022-01-01,86269,2022,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,both,2022-01-01,4776,2022,False,False,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2022-01-01,56799,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,primary,both,2022-01-01,188524,2022,False,False,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,female,2022-01-01,2969,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2022-01-01,3010,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2022-01-01,6821,2022,True,False,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2022-01-01,84365,2022,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2022-01-01,735,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2022-01-01,22503,2022,True,False,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2022-01-01,172145,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2022-01-01,1931,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2022-01-01,3358,2022,True,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2022-01-01,56120,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2022-01-01,2233,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2022-01-01,41088,2022,False,False,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2022-01-01,87780,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2022-01-01,83571,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2022-01-01,72060,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2022-01-01,4773,2022,True,False,False,enrolment_school_district
+Selangor,All Districts,primary,male,2022-01-01,281261,2022,False,False,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2022-01-01,2922,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2022-01-01,52736,2022,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,both,2022-01-01,548622,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2022-01-01,4941,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2022-01-01,1046,2022,False,False,False,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2022-01-01,1187,2022,False,False,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2022-01-01,71531,2022,False,False,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2022-01-01,108856,2022,False,False,False,enrolment_school_district
+Selangor,All Districts,primary,female,2022-01-01,267361,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2022-01-01,5152,2022,True,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2022-01-01,3454,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2022-01-01,134557,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2022-01-01,1740,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2022-01-01,1714,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2022-01-01,50162,2022,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2022-01-01,3002,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2022-01-01,548,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2022-01-01,48317,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2022-01-01,504,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2022-01-01,19115,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2022-01-01,9339,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2022-01-01,3405,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2022-01-01,1052,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2022-01-01,9776,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2022-01-01,63249,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2022-01-01,66349,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2022-01-01,65539,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2022-01-01,98578,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2022-01-01,48416,2022,False,False,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2022-01-01,129598,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2022-01-01,97169,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2022-01-01,69018,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2022-01-01,48852,2022,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2022-01-01,6938,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,male,2022-01-01,151118,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,female,2022-01-01,141423,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,primary,both,2022-01-01,292541,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2022-01-01,204780,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2022-01-01,100458,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2022-01-01,55,2022,True,False,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2022-01-01,104322,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2022-01-01,9543,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2022-01-01,5795,2022,False,False,False,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2022-01-01,3748,2022,False,False,False,enrolment_school_district
+Johor,All Districts,post_secondary,female,2022-01-01,3936,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,male,2022-01-01,12551,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2022-01-01,1941,2022,False,False,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2022-01-01,1464,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,both,2022-01-01,24253,2022,False,False,False,enrolment_school_district
+Perlis,All Districts,primary,female,2022-01-01,11702,2022,False,False,False,enrolment_school_district
+Perak,All Districts,primary,both,2022-01-01,200543,2022,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,both,2022-01-01,6376,2022,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,female,2022-01-01,3483,2022,False,False,False,enrolment_school_district
+Perak,All Districts,post_secondary,male,2022-01-01,2893,2022,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,male,2022-01-01,81435,2022,False,False,False,enrolment_school_district
+Perak,All Districts,primary,male,2022-01-01,103142,2022,False,False,False,enrolment_school_district
+Perak,All Districts,primary,female,2022-01-01,97401,2022,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,female,2022-01-01,78952,2022,False,False,False,enrolment_school_district
+Perak,All Districts,secondary,both,2022-01-01,160387,2022,False,False,False,enrolment_school_district
+Pahang,All Districts,primary,male,2022-01-01,77478,2022,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2022-01-01,101823,2022,False,False,False,enrolment_school_district
+Johor,All Districts,primary,male,2022-01-01,170042,2022,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,female,2022-01-01,117254,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2022-01-01,6138,2022,True,False,False,enrolment_school_district
+Pahang,All Districts,primary,female,2022-01-01,74146,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2022-01-01,11436,2022,True,False,False,enrolment_school_district
+Pahang,All Districts,primary,both,2022-01-01,151624,2022,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,both,2022-01-01,238491,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2022-01-01,5298,2022,True,False,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2022-01-01,51841,2022,False,False,False,enrolment_school_district
+Pahang,All Districts,secondary,female,2022-01-01,49982,2022,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2022-01-01,1969,2022,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2022-01-01,1766,2022,False,False,False,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2022-01-01,3735,2022,False,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2022-01-01,65648,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2022-01-01,84,2022,True,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2022-01-01,11505,2022,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2022-01-01,67883,2022,False,False,False,enrolment_school_district
+Johor,All Districts,secondary,male,2022-01-01,121237,2022,False,False,False,enrolment_school_district
+Johor,All Districts,primary,female,2022-01-01,161163,2022,False,False,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2022-01-01,139,2022,True,False,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2022-01-01,133531,2022,False,False,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2023-06-30,247,2023,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2023-06-30,11258,2023,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2023-06-30,12758,2023,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2023-06-30,11832,2023,True,True,False,enrolment_school_district
+Melaka,All Districts,primary,female,2023-06-30,42319,2023,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2023-06-30,145,2023,True,True,False,enrolment_school_district
+Melaka,All Districts,primary,both,2023-06-30,87251,2023,False,True,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2023-06-30,62882,2023,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2023-06-30,6847,2023,True,True,False,enrolment_school_district
+Melaka,All Districts,primary,male,2023-06-30,44932,2023,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2023-06-30,59,2023,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2023-06-30,86,2023,True,True,False,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2023-06-30,1143,2023,False,True,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2023-06-30,2279,2023,False,True,False,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2023-06-30,1136,2023,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2023-06-30,23090,2023,True,True,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2023-06-30,31083,2023,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2023-06-30,5911,2023,True,True,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2023-06-30,31799,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2023-06-30,6562,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2023-06-30,4209,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2023-06-30,10771,2023,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,male,2023-06-30,120900,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2023-06-30,105125,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,both,2023-06-30,292143,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,female,2023-06-30,141385,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,male,2023-06-30,150758,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2023-06-30,206892,2023,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2023-06-30,101767,2023,False,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2023-06-30,7404,2023,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,both,2023-06-30,238103,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2023-06-30,2084,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2023-06-30,2000,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2023-06-30,4084,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2023-06-30,51575,2023,False,True,False,enrolment_school_district
+Johor,All Districts,primary,male,2023-06-30,171191,2023,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,female,2023-06-30,117203,2023,False,True,False,enrolment_school_district
+Perak,All Districts,post_secondary,both,2023-06-30,6592,2023,False,True,False,enrolment_school_district
+Perak,All Districts,secondary,male,2023-06-30,80228,2023,False,True,False,enrolment_school_district
+Perak,All Districts,secondary,female,2023-06-30,78092,2023,False,True,False,enrolment_school_district
+Perak,All Districts,secondary,both,2023-06-30,158320,2023,False,True,False,enrolment_school_district
+Perak,All Districts,primary,male,2023-06-30,102491,2023,False,True,False,enrolment_school_district
+Perak,All Districts,post_secondary,male,2023-06-30,3216,2023,False,True,False,enrolment_school_district
+Perak,All Districts,post_secondary,female,2023-06-30,3376,2023,False,True,False,enrolment_school_district
+Perak,All Districts,primary,female,2023-06-30,96506,2023,False,True,False,enrolment_school_district
+Perak,All Districts,primary,both,2023-06-30,198997,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,secondary,female,2023-06-30,50549,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2023-06-30,1689,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2023-06-30,1676,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2023-06-30,3365,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2023-06-30,136134,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2023-06-30,69802,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2023-06-30,129737,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2023-06-30,63371,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2023-06-30,66332,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2023-06-30,66366,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2023-06-30,96896,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2023-06-30,47813,2023,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2023-06-30,49083,2023,False,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,female,2023-06-30,3914,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2023-06-30,1695,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2023-06-30,49450,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2023-06-30,98695,2023,False,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2023-06-30,3490,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2023-06-30,676,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2023-06-30,49245,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2023-06-30,488,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,primary,both,2023-06-30,24596,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,primary,female,2023-06-30,11853,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2023-06-30,2024,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,primary,male,2023-06-30,12743,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2023-06-30,19341,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2023-06-30,9428,2023,False,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2023-06-30,3719,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2023-06-30,9913,2023,False,True,False,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2023-06-30,1164,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2023-06-30,102124,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,female,2023-06-30,3367,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,both,2023-06-30,5608,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,secondary,male,2023-06-30,57100,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2023-06-30,7388,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,male,2023-06-30,2241,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2023-06-30,185780,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2023-06-30,111673,2023,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2023-06-30,1699,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2023-06-30,119497,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2023-06-30,183982,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2023-06-30,186420,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2023-06-30,231170,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2023-06-30,3343,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2023-06-30,4045,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2023-06-30,87535,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2023-06-30,142906,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2023-06-30,71816,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2023-06-30,71090,2023,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2023-06-30,1588,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,secondary,both,2023-06-30,114764,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2023-06-30,57664,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,both,2023-06-30,188360,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,male,2023-06-30,95997,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,female,2023-06-30,92363,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2023-06-30,91422,2023,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2023-06-30,3287,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2023-06-30,94998,2023,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2023-06-30,3564,2023,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2023-06-30,126,2023,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2023-06-30,373,2023,True,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2023-06-30,109880,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,primary,female,2023-06-30,269711,2023,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2023-06-30,5225,2023,True,True,False,enrolment_school_district
+Selangor,All Districts,primary,both,2023-06-30,553986,2023,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2023-06-30,53066,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2023-06-30,8106,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2023-06-30,369762,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2023-06-30,4831,2023,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2023-06-30,10095,2023,True,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2023-06-30,42269,2023,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2023-06-30,41117,2023,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2023-06-30,83386,2023,False,True,False,enrolment_school_district
+Selangor,All Districts,primary,male,2023-06-30,284275,2023,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2023-06-30,4870,2023,True,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2023-06-30,56814,2023,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2023-06-30,3275,2023,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2023-06-30,3463,2023,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2023-06-30,7027,2023,True,True,False,enrolment_school_district
+Johor,All Districts,primary,female,2023-06-30,162535,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2023-06-30,968,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2023-06-30,800,2023,False,True,False,enrolment_school_district
+Johor,All Districts,primary,both,2023-06-30,333726,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2023-06-30,42652,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2023-06-30,1768,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2023-06-30,135553,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2023-06-30,66469,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2023-06-30,43585,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2023-06-30,1973,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2023-06-30,69084,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,both,2023-06-30,152546,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,male,2023-06-30,78206,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2023-06-30,84332,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2023-06-30,5020,2023,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,female,2023-06-30,74340,2023,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2023-06-30,171867,2023,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2023-06-30,86237,2023,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2023-06-30,3047,2023,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2024-06-30,7482,2024,True,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2024-06-30,67214,2024,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2024-06-30,6695,2024,True,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2024-06-30,69553,2024,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2024-06-30,298,2024,True,True,False,enrolment_school_district
+Johor,All Districts,primary,male,2024-06-30,172259,2024,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2024-06-30,120,2024,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2024-06-30,178,2024,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2024-06-30,14389,2024,True,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2024-06-30,136767,2024,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,both,2024-06-30,242092,2024,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2024-06-30,3607,2024,True,True,False,enrolment_school_district
+Johor,All Districts,primary,female,2024-06-30,163193,2024,False,True,False,enrolment_school_district
+Selangor,All Districts,primary,both,2024-06-30,556460,2024,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2024-06-30,3875,2024,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2024-06-30,11922,2024,True,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2024-06-30,3131,2024,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2024-06-30,752,2024,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2024-06-30,972,2024,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2024-06-30,125,2024,True,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,female,2024-06-30,3739,2024,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2024-06-30,23303,2024,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2024-06-30,69,2024,True,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2024-06-30,6870,2024,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,male,2024-06-30,122968,2024,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2024-06-30,377526,2024,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2024-06-30,56,2024,True,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2024-06-30,3512,2024,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2024-06-30,43116,2024,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2024-06-30,50841,2024,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2024-06-30,187670,2024,False,True,False,enrolment_school_district
+Johor,All Districts,primary,both,2024-06-30,335452,2024,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2024-06-30,189856,2024,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,female,2024-06-30,50575,2024,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2024-06-30,11381,2024,True,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2024-06-30,2021,2024,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2024-06-30,5229,2024,True,True,False,enrolment_school_district
+Selangor,All Districts,primary,female,2024-06-30,270627,2024,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2024-06-30,7694,2024,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2024-06-30,4903,2024,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2024-06-30,10132,2024,True,True,False,enrolment_school_district
+Selangor,All Districts,primary,male,2024-06-30,285833,2024,False,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2024-06-30,1491,2024,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2024-06-30,87436,2024,False,True,False,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2024-06-30,7385,2024,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2024-06-30,101416,2024,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2024-06-30,1724,2024,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2024-06-30,44320,2024,False,True,False,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2024-06-30,4116,2024,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2024-06-30,70302,2024,False,True,False,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2024-06-30,3269,2024,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2024-06-30,67232,2024,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,female,2024-06-30,119124,2024,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2024-06-30,137534,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2024-06-30,62958,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2024-06-30,65744,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2024-06-30,98046,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2024-06-30,48096,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2024-06-30,49950,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2024-06-30,3062,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2024-06-30,1591,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2024-06-30,1471,2024,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2024-06-30,128702,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,primary,both,2024-06-30,24794,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,primary,female,2024-06-30,11977,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,primary,male,2024-06-30,12817,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2024-06-30,20227,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,female,2024-06-30,9741,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2024-06-30,10486,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2024-06-30,1028,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2024-06-30,541,2024,False,True,False,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2024-06-30,487,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,both,2024-06-30,290373,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,female,2024-06-30,140531,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,male,2024-06-30,149842,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,both,2024-06-30,212471,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2024-06-30,104698,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2024-06-30,107773,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2024-06-30,10521,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2024-06-30,6313,2024,False,True,False,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2024-06-30,4208,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2024-06-30,1862,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2024-06-30,3016,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2024-06-30,4878,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,secondary,male,2024-06-30,71912,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2024-06-30,110441,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2024-06-30,53314,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2024-06-30,57127,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2024-06-30,86228,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2024-06-30,42385,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2024-06-30,43843,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2024-06-30,2982,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2024-06-30,1485,2024,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2024-06-30,1497,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,male,2024-06-30,2058,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,female,2024-06-30,3177,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,both,2024-06-30,5235,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,secondary,male,2024-06-30,59144,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2024-06-30,170780,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2024-06-30,83774,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2024-06-30,59860,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,secondary,both,2024-06-30,119004,2024,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2024-06-30,87006,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2024-06-30,1025,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,primary,both,2024-06-30,87840,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,primary,female,2024-06-30,42616,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,primary,male,2024-06-30,45224,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2024-06-30,64602,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2024-06-30,31729,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2024-06-30,32873,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2024-06-30,2143,2024,False,True,False,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2024-06-30,1118,2024,False,True,False,enrolment_school_district
+Perak,All Districts,primary,both,2024-06-30,196506,2024,False,True,False,enrolment_school_district
+Perak,All Districts,primary,female,2024-06-30,95459,2024,False,True,False,enrolment_school_district
+Perak,All Districts,primary,male,2024-06-30,101047,2024,False,True,False,enrolment_school_district
+Perak,All Districts,secondary,both,2024-06-30,161525,2024,False,True,False,enrolment_school_district
+Perak,All Districts,secondary,female,2024-06-30,79166,2024,False,True,False,enrolment_school_district
+Perak,All Districts,secondary,male,2024-06-30,82359,2024,False,True,False,enrolment_school_district
+Perak,All Districts,post_secondary,female,2024-06-30,3276,2024,False,True,False,enrolment_school_district
+Perak,All Districts,post_secondary,male,2024-06-30,2787,2024,False,True,False,enrolment_school_district
+Perak,All Districts,post_secondary,both,2024-06-30,6063,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,male,2024-06-30,78219,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,secondary,both,2024-06-30,105343,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,secondary,female,2024-06-30,52003,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2024-06-30,53340,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2024-06-30,3803,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2024-06-30,1942,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2024-06-30,1861,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,female,2024-06-30,74605,2024,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,both,2024-06-30,152824,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2024-06-30,3176,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2024-06-30,4691,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2024-06-30,7867,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2024-06-30,95172,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2024-06-30,91483,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2024-06-30,186655,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2024-06-30,116564,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,female,2024-06-30,108550,2024,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2024-06-30,225114,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,male,2024-06-30,95791,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,secondary,both,2024-06-30,144387,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2024-06-30,72475,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,female,2024-06-30,91954,2024,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,both,2024-06-30,187745,2024,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,male,2025-06-30,124751,2025,False,True,False,enrolment_school_district
+Johor,All Districts,secondary,both,2025-06-30,245139,2025,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,male,2025-06-30,105,2025,True,True,True,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,female,2025-06-30,205,2025,True,True,True,enrolment_school_district
+Johor,All Districts,secondary,female,2025-06-30,120388,2025,False,True,False,enrolment_school_district
+Melaka,All Districts,primary,female,2025-06-30,42632,2025,False,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,male,2025-06-30,4727,2025,False,True,True,enrolment_school_district
+Perak,All Districts,secondary,female,2025-06-30,79963,2025,False,True,False,enrolment_school_district
+Perak,All Districts,secondary,male,2025-06-30,83299,2025,False,True,False,enrolment_school_district
+Perak,All Districts,post_secondary,both,2025-06-30,9887,2025,False,True,True,enrolment_school_district
+Perak,All Districts,post_secondary,female,2025-06-30,5585,2025,False,True,True,enrolment_school_district
+Perak,All Districts,post_secondary,male,2025-06-30,4302,2025,False,True,True,enrolment_school_district
+Perak,All Districts,secondary,both,2025-06-30,163262,2025,False,True,False,enrolment_school_district
+Perak,All Districts,primary,both,2025-06-30,193118,2025,False,True,False,enrolment_school_district
+Perak,All Districts,primary,female,2025-06-30,93860,2025,False,True,False,enrolment_school_district
+Perak,All Districts,primary,male,2025-06-30,99258,2025,False,True,False,enrolment_school_district
+Johor,All Districts,post_secondary,both,2025-06-30,11388,2025,False,True,True,enrolment_school_district
+Johor,All Districts,post_secondary,female,2025-06-30,6661,2025,False,True,True,enrolment_school_district
+Pahang,All Districts,secondary,female,2025-06-30,53317,2025,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,female,2025-06-30,53496,2025,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,male,2025-06-30,57364,2025,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,both,2025-06-30,87968,2025,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,female,2025-06-30,43242,2025,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,both,2025-06-30,10209,2025,True,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,secondary,male,2025-06-30,44726,2025,False,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,both,2025-06-30,4479,2025,False,True,True,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,female,2025-06-30,2439,2025,False,True,True,enrolment_school_district
+W.P. Labuan,All Districts,primary,female,2025-06-30,4858,2025,True,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,primary,both,2025-06-30,110860,2025,False,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,both,2025-06-30,7725,2025,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,primary,male,2025-06-30,5351,2025,True,True,False,enrolment_school_district
+Negeri Sembilan,All Districts,post_secondary,male,2025-06-30,2040,2025,False,True,True,enrolment_school_district
+Kelantan,All Districts,secondary,both,2025-06-30,121434,2025,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,both,2025-06-30,23354,2025,True,True,False,enrolment_school_district
+Kelantan,All Districts,post_secondary,male,2025-06-30,3728,2025,False,True,True,enrolment_school_district
+Kelantan,All Districts,post_secondary,female,2025-06-30,6173,2025,False,True,True,enrolment_school_district
+Kelantan,All Districts,post_secondary,both,2025-06-30,9901,2025,False,True,True,enrolment_school_district
+Kelantan,All Districts,secondary,male,2025-06-30,60470,2025,False,True,False,enrolment_school_district
+Kelantan,All Districts,secondary,female,2025-06-30,60964,2025,False,True,False,enrolment_school_district
+Melaka,All Districts,primary,male,2025-06-30,45414,2025,False,True,False,enrolment_school_district
+Melaka,All Districts,secondary,both,2025-06-30,65864,2025,False,True,False,enrolment_school_district
+Melaka,All Districts,primary,both,2025-06-30,88046,2025,False,True,False,enrolment_school_district
+Melaka,All Districts,secondary,female,2025-06-30,32418,2025,False,True,False,enrolment_school_district
+Melaka,All Districts,secondary,male,2025-06-30,33446,2025,False,True,False,enrolment_school_district
+Melaka,All Districts,post_secondary,both,2025-06-30,3387,2025,False,True,True,enrolment_school_district
+Melaka,All Districts,post_secondary,female,2025-06-30,1955,2025,False,True,True,enrolment_school_district
+Melaka,All Districts,post_secondary,male,2025-06-30,1432,2025,False,True,True,enrolment_school_district
+W.P. Labuan,All Districts,secondary,male,2025-06-30,3967,2025,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,secondary,female,2025-06-30,3758,2025,True,True,False,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,both,2025-06-30,596,2025,True,True,True,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,male,2025-06-30,271,2025,True,True,True,enrolment_school_district
+W.P. Labuan,All Districts,post_secondary,female,2025-06-30,325,2025,True,True,True,enrolment_school_district
+Johor,All Districts,primary,female,2025-06-30,163313,2025,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,both,2025-06-30,135689,2025,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,female,2025-06-30,7472,2025,True,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,male,2025-06-30,68793,2025,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,primary,female,2025-06-30,66896,2025,False,True,False,enrolment_school_district
+Pahang,All Districts,secondary,male,2025-06-30,54770,2025,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,both,2025-06-30,6557,2025,False,True,True,enrolment_school_district
+Pahang,All Districts,post_secondary,female,2025-06-30,3735,2025,False,True,True,enrolment_school_district
+Johor,All Districts,primary,male,2025-06-30,172732,2025,False,True,False,enrolment_school_district
+Pahang,All Districts,post_secondary,male,2025-06-30,2822,2025,False,True,True,enrolment_school_district
+W.P. Putrajaya,All Districts,post_secondary,both,2025-06-30,310,2025,True,True,True,enrolment_school_district
+Pahang,All Districts,secondary,both,2025-06-30,108087,2025,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,male,2025-06-30,8434,2025,True,True,False,enrolment_school_district
+Pahang,All Districts,primary,both,2025-06-30,152453,2025,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,female,2025-06-30,74306,2025,False,True,False,enrolment_school_district
+Pahang,All Districts,primary,male,2025-06-30,78147,2025,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,both,2025-06-30,88926,2025,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,both,2025-06-30,169888,2025,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,female,2025-06-30,83320,2025,False,True,False,enrolment_school_district
+Kelantan,All Districts,primary,male,2025-06-30,86568,2025,False,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,male,2025-06-30,11945,2025,True,True,False,enrolment_school_district
+W.P. Putrajaya,All Districts,primary,female,2025-06-30,11409,2025,True,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,male,2025-06-30,1222,2025,False,True,True,enrolment_school_district
+W.P. Putrajaya,All Districts,secondary,both,2025-06-30,15906,2025,True,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,male,2025-06-30,45134,2025,False,True,False,enrolment_school_district
+Johor,All Districts,primary,both,2025-06-30,336045,2025,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,secondary,female,2025-06-30,43792,2025,False,True,False,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,female,2025-06-30,1875,2025,False,True,True,enrolment_school_district
+W.P. Kuala Lumpur,All Districts,post_secondary,both,2025-06-30,3097,2025,False,True,True,enrolment_school_district
+Selangor,All Districts,post_secondary,female,2025-06-30,7831,2025,False,True,True,enrolment_school_district
+Selangor,All Districts,post_secondary,male,2025-06-30,5237,2025,False,True,True,enrolment_school_district
+Selangor,All Districts,post_secondary,both,2025-06-30,13068,2025,False,True,True,enrolment_school_district
+Sabah,All Districts,secondary,both,2025-06-30,217431,2025,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,female,2025-06-30,106991,2025,False,True,False,enrolment_school_district
+Sabah,All Districts,secondary,male,2025-06-30,110440,2025,False,True,False,enrolment_school_district
+Sabah,All Districts,post_secondary,both,2025-06-30,20501,2025,False,True,True,enrolment_school_district
+Sabah,All Districts,post_secondary,female,2025-06-30,12780,2025,False,True,True,enrolment_school_district
+Sabah,All Districts,post_secondary,male,2025-06-30,7721,2025,False,True,True,enrolment_school_district
+Sarawak,All Districts,post_secondary,male,2025-06-30,5453,2025,False,True,True,enrolment_school_district
+Selangor,All Districts,primary,male,2025-06-30,284740,2025,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,female,2025-06-30,8797,2025,False,True,True,enrolment_school_district
+Selangor,All Districts,primary,both,2025-06-30,554108,2025,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,both,2025-06-30,285948,2025,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,female,2025-06-30,138233,2025,False,True,False,enrolment_school_district
+Sabah,All Districts,primary,male,2025-06-30,147715,2025,False,True,False,enrolment_school_district
+Selangor,All Districts,primary,female,2025-06-30,269368,2025,False,True,False,enrolment_school_district
+Sarawak,All Districts,post_secondary,both,2025-06-30,14250,2025,False,True,True,enrolment_school_district
+Sarawak,All Districts,primary,female,2025-06-30,105614,2025,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,both,2025-06-30,218457,2025,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,male,2025-06-30,194671,2025,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,both,2025-06-30,386192,2025,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,male,2025-06-30,95221,2025,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,female,2025-06-30,91275,2025,False,True,False,enrolment_school_district
+Sarawak,All Districts,secondary,both,2025-06-30,186496,2025,False,True,False,enrolment_school_district
+Sarawak,All Districts,primary,male,2025-06-30,112843,2025,False,True,False,enrolment_school_district
+Selangor,All Districts,secondary,female,2025-06-30,191521,2025,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,male,2025-06-30,95107,2025,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,both,2025-06-30,186425,2025,False,True,False,enrolment_school_district
+Kedah,All Districts,primary,female,2025-06-30,91318,2025,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,both,2025-06-30,8327,2025,False,True,True,enrolment_school_district
+Kedah,All Districts,secondary,male,2025-06-30,72747,2025,False,True,False,enrolment_school_district
+Kedah,All Districts,secondary,female,2025-06-30,73135,2025,False,True,False,enrolment_school_district
+Kedah,All Districts,post_secondary,male,2025-06-30,3011,2025,False,True,True,enrolment_school_district
+Kedah,All Districts,post_secondary,female,2025-06-30,5316,2025,False,True,True,enrolment_school_district
+Kedah,All Districts,secondary,both,2025-06-30,145882,2025,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,both,2025-06-30,5427,2025,False,True,True,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,female,2025-06-30,3005,2025,False,True,True,enrolment_school_district
+Pulau Pinang,All Districts,post_secondary,male,2025-06-30,2422,2025,False,True,True,enrolment_school_district
+Pulau Pinang,All Districts,secondary,male,2025-06-30,50671,2025,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,female,2025-06-30,48839,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,male,2025-06-30,2277,2025,False,True,True,enrolment_school_district
+Perlis,All Districts,primary,both,2025-06-30,24712,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,female,2025-06-30,3688,2025,False,True,True,enrolment_school_district
+Perlis,All Districts,primary,female,2025-06-30,11904,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,both,2025-06-30,138650,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,male,2025-06-30,70802,2025,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,both,2025-06-30,125857,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,primary,female,2025-06-30,67848,2025,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,female,2025-06-30,61493,2025,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,primary,male,2025-06-30,64364,2025,False,True,False,enrolment_school_district
+Pulau Pinang,All Districts,secondary,both,2025-06-30,99510,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,both,2025-06-30,104227,2025,False,True,False,enrolment_school_district
+Perlis,All Districts,primary,male,2025-06-30,12808,2025,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,both,2025-06-30,20728,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,post_secondary,both,2025-06-30,5965,2025,False,True,True,enrolment_school_district
+Perlis,All Districts,secondary,female,2025-06-30,10007,2025,False,True,False,enrolment_school_district
+Perlis,All Districts,secondary,male,2025-06-30,10721,2025,False,True,False,enrolment_school_district
+Terengganu,All Districts,secondary,male,2025-06-30,52311,2025,False,True,False,enrolment_school_district
+Perlis,All Districts,post_secondary,both,2025-06-30,1668,2025,False,True,True,enrolment_school_district
+Perlis,All Districts,post_secondary,female,2025-06-30,896,2025,False,True,True,enrolment_school_district
+Perlis,All Districts,post_secondary,male,2025-06-30,772,2025,False,True,True,enrolment_school_district
+Terengganu,All Districts,secondary,female,2025-06-30,51916,2025,False,True,False,enrolment_school_district

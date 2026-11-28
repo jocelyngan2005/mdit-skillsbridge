@@ -1,0 +1,72 @@
+{
+  "gdp_non_state_rows": [
+    "Supra"
+  ],
+  "gdp_years": [
+    2015,
+    2025
+  ],
+  "prod_non_state_rows": [
+    "Malaysia",
+    "Supra"
+  ],
+  "prod_years": [
+    2015,
+    2025
+  ],
+  "sector_codes_missing_from_lookup": [
+    "p6"
+  ],
+  "gdp_sectors_not_in_prod": [
+    "p6"
+  ],
+  "gdp_duplicate_keys": 0,
+  "gdp_missing_rows": [
+    {
+      "series": "abs",
+      "state": "W.P. Putrajaya",
+      "sector": "p3",
+      "year": "2023"
+    }
+  ],
+  "prod_duplicate_keys": 0,
+  "prod_missing_rows": [],
+  "gdp_incomplete_state_years": 9,
+  "prod_incomplete_state_years": 33,
+  "gdp_p0_minus_sector_sum_max": 3.985000000000582,
+  "gdp_growth_recalc_maxdiff_pp": 0.0499868212419905,
+  "prod_growth_recalc_maxdiff_pp": 0.0499936844764349,
+  "gdp_nonpositive_abs": 85,
+  "prod_nonpositive_abs": 0,
+  "decisions": {
+    "exclude_from_state_ranking": [
+      "Malaysia",
+      "Supra"
+    ],
+    "low_reliability_flag": [
+      "W.P. Labuan",
+      "W.P. Putrajaya"
+    ],
+    "gdp_total_code": "p0 (verified = \u03a3p1..p6)",
+    "sectors_for_shares": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+    ],
+    "excluded_sector": "p6 import duties (verify label in lookup)",
+    "national_gdp": "not published \u2192 compute as \u03a316 states + Supra",
+    "national_productivity": "use published Malaysia row",
+    "lq_benchmark": "16-state structure excl. Supra (Supra is mainly offshore activity)",
+    "missing_values": "keep as NaN, no imputation",
+    "units": {
+      "gdp": "RM million, constant prices (verify base year)",
+      "prod": "RM per employed person (verify)"
+    },
+    "interpretation": "Economic opportunity context \u2013 NOT vacancies / labour demand; not used in P_s"
+  },
+  "state_plus_supra_share_pct": 100.0,
+  "sector_share_sum_maxdev": 100.0,
+  "implied_vs_lfs_median_abs_pct_diff": 18.494953871801933
+}

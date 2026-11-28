@@ -1,0 +1,2311 @@
+dataset,series,state,year,sector,value
+gdp,abs,Johor,2015,p0,110002.221
+gdp,abs,Johor,2015,p1,15610.314
+gdp,abs,Johor,2015,p2,475.64
+gdp,abs,Johor,2015,p3,32358.659
+gdp,abs,Johor,2015,p4,7269.16
+gdp,abs,Johor,2015,p5,53058.447
+gdp,abs,Johor,2015,p6,1230.001
+gdp,abs,Kedah,2015,p0,39549.581
+gdp,abs,Kedah,2015,p1,5423.368
+gdp,abs,Kedah,2015,p2,83.056
+gdp,abs,Kedah,2015,p3,11427.051
+gdp,abs,Kedah,2015,p4,862.638
+gdp,abs,Kedah,2015,p5,21465.109
+gdp,abs,Kedah,2015,p6,288.359
+gdp,abs,Kelantan,2015,p0,21407.736
+gdp,abs,Kelantan,2015,p1,5101.864
+gdp,abs,Kelantan,2015,p2,229.021
+gdp,abs,Kelantan,2015,p3,1147.468
+gdp,abs,Kelantan,2015,p4,444.65
+gdp,abs,Kelantan,2015,p5,14454.747
+gdp,abs,Kelantan,2015,p6,29.985
+gdp,abs,Melaka,2015,p0,36077.257
+gdp,abs,Melaka,2015,p1,4141.42
+gdp,abs,Melaka,2015,p2,43.988
+gdp,abs,Melaka,2015,p3,14068.303
+gdp,abs,Melaka,2015,p4,947.012
+gdp,abs,Melaka,2015,p5,16810.973
+gdp,abs,Melaka,2015,p6,65.56
+gdp,abs,Negeri Sembilan,2015,p0,40185.677
+gdp,abs,Negeri Sembilan,2015,p1,3235.335
+gdp,abs,Negeri Sembilan,2015,p2,165.377
+gdp,abs,Negeri Sembilan,2015,p3,15678.075
+gdp,abs,Negeri Sembilan,2015,p4,1339.339
+gdp,abs,Negeri Sembilan,2015,p5,18950.586
+gdp,abs,Negeri Sembilan,2015,p6,816.964
+gdp,abs,Pahang,2015,p0,49449.712
+gdp,abs,Pahang,2015,p1,11665.23
+gdp,abs,Pahang,2015,p2,1311.294
+gdp,abs,Pahang,2015,p3,10416.952
+gdp,abs,Pahang,2015,p4,2105.062
+gdp,abs,Pahang,2015,p5,23884.728
+gdp,abs,Pahang,2015,p6,66.445
+gdp,abs,Perak,2015,p0,63175.555
+gdp,abs,Perak,2015,p1,10351.594
+gdp,abs,Perak,2015,p2,354.095
+gdp,abs,Perak,2015,p3,11190.469
+gdp,abs,Perak,2015,p4,2578.368
+gdp,abs,Perak,2015,p5,38627.926
+gdp,abs,Perak,2015,p6,73.103
+gdp,abs,Perlis,2015,p0,5352.875
+gdp,abs,Perlis,2015,p1,1161.077
+gdp,abs,Perlis,2015,p2,31.698
+gdp,abs,Perlis,2015,p3,458.197
+gdp,abs,Perlis,2015,p4,193.228
+gdp,abs,Perlis,2015,p5,3414.264
+gdp,abs,Perlis,2015,p6,94.412
+gdp,abs,Pulau Pinang,2015,p0,78146.215
+gdp,abs,Pulau Pinang,2015,p1,2083.789
+gdp,abs,Pulau Pinang,2015,p2,124.145
+gdp,abs,Pulau Pinang,2015,p3,33596.784
+gdp,abs,Pulau Pinang,2015,p4,2711.965
+gdp,abs,Pulau Pinang,2015,p5,38917.261
+gdp,abs,Pulau Pinang,2015,p6,712.27
+gdp,abs,Sabah,2015,p0,73776.128
+gdp,abs,Sabah,2015,p1,14816.807
+gdp,abs,Sabah,2015,p2,18207.153
+gdp,abs,Sabah,2015,p3,6265.78
+gdp,abs,Sabah,2015,p4,2446.413
+gdp,abs,Sabah,2015,p5,31754.571
+gdp,abs,Sabah,2015,p6,285.404
+gdp,abs,Sarawak,2015,p0,121585.277
+gdp,abs,Sarawak,2015,p1,16987.941
+gdp,abs,Sarawak,2015,p2,29852.444
+gdp,abs,Sarawak,2015,p3,32128.287
+gdp,abs,Sarawak,2015,p4,3842.61
+gdp,abs,Sarawak,2015,p5,38369.702
+gdp,abs,Sarawak,2015,p6,404.294
+gdp,abs,Selangor,2015,p0,268824.995
+gdp,abs,Selangor,2015,p1,4075.799
+gdp,abs,Selangor,2015,p2,498.594
+gdp,abs,Selangor,2015,p3,75537.402
+gdp,abs,Selangor,2015,p4,16674.165
+gdp,abs,Selangor,2015,p5,163967.04
+gdp,abs,Selangor,2015,p6,8071.995
+gdp,abs,Terengganu,2015,p0,31124.445
+gdp,abs,Terengganu,2015,p1,2764.756
+gdp,abs,Terengganu,2015,p2,145.627
+gdp,abs,Terengganu,2015,p3,11296.446
+gdp,abs,Terengganu,2015,p4,903.75
+gdp,abs,Terengganu,2015,p5,15965.109
+gdp,abs,Terengganu,2015,p6,48.757
+gdp,abs,W.P. Kuala Lumpur,2015,p0,180864.541
+gdp,abs,W.P. Kuala Lumpur,2015,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2015,p2,117.469
+gdp,abs,W.P. Kuala Lumpur,2015,p3,5641.072
+gdp,abs,W.P. Kuala Lumpur,2015,p4,12915.189
+gdp,abs,W.P. Kuala Lumpur,2015,p5,159751.802
+gdp,abs,W.P. Kuala Lumpur,2015,p6,2437.469
+gdp,abs,W.P. Labuan,2015,p0,5999.225
+gdp,abs,W.P. Labuan,2015,p1,118.109
+gdp,abs,W.P. Labuan,2015,p2,0.0
+gdp,abs,W.P. Labuan,2015,p3,1168.465
+gdp,abs,W.P. Labuan,2015,p4,148.418
+gdp,abs,W.P. Labuan,2015,p5,4490.305
+gdp,abs,W.P. Labuan,2015,p6,73.928
+gdp,abs,Johor,2016,p0,116682.227
+gdp,abs,Johor,2016,p1,15029.966
+gdp,abs,Johor,2016,p2,569.326
+gdp,abs,Johor,2016,p3,34121.545
+gdp,abs,Johor,2016,p4,8978.486
+gdp,abs,Johor,2016,p5,56266.132
+gdp,abs,Johor,2016,p6,1716.772
+gdp,abs,Kedah,2016,p0,41155.715
+gdp,abs,Kedah,2016,p1,5202.482
+gdp,abs,Kedah,2016,p2,95.702
+gdp,abs,Kedah,2016,p3,11933.93
+gdp,abs,Kedah,2016,p4,997.847
+gdp,abs,Kedah,2016,p5,22603.916
+gdp,abs,Kedah,2016,p6,321.838
+gdp,abs,Kelantan,2016,p0,22475.73
+gdp,abs,Kelantan,2016,p1,5287.474
+gdp,abs,Kelantan,2016,p2,257.197
+gdp,abs,Kelantan,2016,p3,1171.974
+gdp,abs,Kelantan,2016,p4,575.397
+gdp,abs,Kelantan,2016,p5,15158.95
+gdp,abs,Kelantan,2016,p6,24.739
+gdp,abs,Melaka,2016,p0,37712.736
+gdp,abs,Melaka,2016,p1,4312.324
+gdp,abs,Melaka,2016,p2,52.608
+gdp,abs,Melaka,2016,p3,14626.228
+gdp,abs,Melaka,2016,p4,997.69
+gdp,abs,Melaka,2016,p5,17655.431
+gdp,abs,Melaka,2016,p6,68.455
+gdp,abs,Negeri Sembilan,2016,p0,41771.246
+gdp,abs,Negeri Sembilan,2016,p1,3056.453
+gdp,abs,Negeri Sembilan,2016,p2,197.694
+gdp,abs,Negeri Sembilan,2016,p3,16132.922
+gdp,abs,Negeri Sembilan,2016,p4,1466.149
+gdp,abs,Negeri Sembilan,2016,p5,19975.95
+gdp,abs,Negeri Sembilan,2016,p6,942.078
+gdp,abs,Pahang,2016,p0,50875.222
+gdp,abs,Pahang,2016,p1,11193.044
+gdp,abs,Pahang,2016,p2,878.802
+gdp,abs,Pahang,2016,p3,10820.351
+gdp,abs,Pahang,2016,p4,2726.442
+gdp,abs,Pahang,2016,p5,25173.04
+gdp,abs,Pahang,2016,p6,83.543
+gdp,abs,Perak,2016,p0,65958.409
+gdp,abs,Perak,2016,p1,10151.488
+gdp,abs,Perak,2016,p2,413.624
+gdp,abs,Perak,2016,p3,11752.31
+gdp,abs,Perak,2016,p4,2785.886
+gdp,abs,Perak,2016,p5,40762.08
+gdp,abs,Perak,2016,p6,93.021
+gdp,abs,Perlis,2016,p0,5569.584
+gdp,abs,Perlis,2016,p1,1200.073
+gdp,abs,Perlis,2016,p2,28.359
+gdp,abs,Perlis,2016,p3,448.56
+gdp,abs,Perlis,2016,p4,212.035
+gdp,abs,Perlis,2016,p5,3578.896
+gdp,abs,Perlis,2016,p6,101.661
+gdp,abs,Pulau Pinang,2016,p0,82493.279
+gdp,abs,Pulau Pinang,2016,p1,1987.813
+gdp,abs,Pulau Pinang,2016,p2,135.366
+gdp,abs,Pulau Pinang,2016,p3,35410.767
+gdp,abs,Pulau Pinang,2016,p4,2984.449
+gdp,abs,Pulau Pinang,2016,p5,41166.781
+gdp,abs,Pulau Pinang,2016,p6,808.102
+gdp,abs,Sabah,2016,p0,77518.046
+gdp,abs,Sabah,2016,p1,13255.092
+gdp,abs,Sabah,2016,p2,21992.315
+gdp,abs,Sabah,2016,p3,6036.734
+gdp,abs,Sabah,2016,p4,2357.442
+gdp,abs,Sabah,2016,p5,33574.808
+gdp,abs,Sabah,2016,p6,301.656
+gdp,abs,Sarawak,2016,p0,124512.946
+gdp,abs,Sarawak,2016,p1,16631.881
+gdp,abs,Sarawak,2016,p2,29252.866
+gdp,abs,Sarawak,2016,p3,33566.582
+gdp,abs,Sarawak,2016,p4,3633.388
+gdp,abs,Sarawak,2016,p5,40981.962
+gdp,abs,Sarawak,2016,p6,446.268
+gdp,abs,Selangor,2016,p0,281838.865
+gdp,abs,Selangor,2016,p1,3872.074
+gdp,abs,Selangor,2016,p2,642.954
+gdp,abs,Selangor,2016,p3,78710.259
+gdp,abs,Selangor,2016,p4,16242.991
+gdp,abs,Selangor,2016,p5,173869.515
+gdp,abs,Selangor,2016,p6,8501.073
+gdp,abs,Terengganu,2016,p0,32133.081
+gdp,abs,Terengganu,2016,p1,2681.315
+gdp,abs,Terengganu,2016,p2,159.386
+gdp,abs,Terengganu,2016,p3,12115.969
+gdp,abs,Terengganu,2016,p4,919.66
+gdp,abs,Terengganu,2016,p5,16207.034
+gdp,abs,Terengganu,2016,p6,49.718
+gdp,abs,W.P. Kuala Lumpur,2016,p0,191640.985
+gdp,abs,W.P. Kuala Lumpur,2016,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2016,p2,129.065
+gdp,abs,W.P. Kuala Lumpur,2016,p3,5794.6
+gdp,abs,W.P. Kuala Lumpur,2016,p4,14509.479
+gdp,abs,W.P. Kuala Lumpur,2016,p5,168742.436
+gdp,abs,W.P. Kuala Lumpur,2016,p6,2463.885
+gdp,abs,W.P. Labuan,2016,p0,6412.031
+gdp,abs,W.P. Labuan,2016,p1,114.448
+gdp,abs,W.P. Labuan,2016,p2,0.0
+gdp,abs,W.P. Labuan,2016,p3,1255.813
+gdp,abs,W.P. Labuan,2016,p4,120.57
+gdp,abs,W.P. Labuan,2016,p5,4844.388
+gdp,abs,W.P. Labuan,2016,p6,76.813
+gdp,abs,Johor,2017,p0,123561.327
+gdp,abs,Johor,2017,p1,16169.986
+gdp,abs,Johor,2017,p2,655.514
+gdp,abs,Johor,2017,p3,36465.306
+gdp,abs,Johor,2017,p4,8407.258
+gdp,abs,Johor,2017,p5,59999.052
+gdp,abs,Johor,2017,p6,1864.21
+gdp,abs,Kedah,2017,p0,43066.583
+gdp,abs,Kedah,2017,p1,5465.003
+gdp,abs,Kedah,2017,p2,109.592
+gdp,abs,Kedah,2017,p3,12449.393
+gdp,abs,Kedah,2017,p4,928.052
+gdp,abs,Kedah,2017,p5,23808.188
+gdp,abs,Kedah,2017,p6,306.354
+gdp,abs,Kelantan,2017,p0,23501.175
+gdp,abs,Kelantan,2017,p1,5476.893
+gdp,abs,Kelantan,2017,p2,300.233
+gdp,abs,Kelantan,2017,p3,1277.854
+gdp,abs,Kelantan,2017,p4,520.898
+gdp,abs,Kelantan,2017,p5,15899.029
+gdp,abs,Kelantan,2017,p6,26.268
+gdp,abs,Melaka,2017,p0,40829.986
+gdp,abs,Melaka,2017,p1,4625.117
+gdp,abs,Melaka,2017,p2,56.59
+gdp,abs,Melaka,2017,p3,15620.547
+gdp,abs,Melaka,2017,p4,1720.331
+gdp,abs,Melaka,2017,p5,18613.275
+gdp,abs,Melaka,2017,p6,194.127
+gdp,abs,Negeri Sembilan,2017,p0,43815.729
+gdp,abs,Negeri Sembilan,2017,p1,3321.278
+gdp,abs,Negeri Sembilan,2017,p2,217.007
+gdp,abs,Negeri Sembilan,2017,p3,16653.928
+gdp,abs,Negeri Sembilan,2017,p4,1715.817
+gdp,abs,Negeri Sembilan,2017,p5,20915.752
+gdp,abs,Negeri Sembilan,2017,p6,991.945
+gdp,abs,Pahang,2017,p0,54591.139
+gdp,abs,Pahang,2017,p1,12253.554
+gdp,abs,Pahang,2017,p2,709.071
+gdp,abs,Pahang,2017,p3,11531.092
+gdp,abs,Pahang,2017,p4,3230.848
+gdp,abs,Pahang,2017,p5,26719.548
+gdp,abs,Pahang,2017,p6,147.025
+gdp,abs,Perak,2017,p0,69336.571
+gdp,abs,Perak,2017,p1,10941.99
+gdp,abs,Perak,2017,p2,438.054
+gdp,abs,Perak,2017,p3,12691.378
+gdp,abs,Perak,2017,p4,2113.067
+gdp,abs,Perak,2017,p5,43027.708
+gdp,abs,Perak,2017,p6,124.374
+gdp,abs,Perlis,2017,p0,5694.648
+gdp,abs,Perlis,2017,p1,1248.989
+gdp,abs,Perlis,2017,p2,30.706
+gdp,abs,Perlis,2017,p3,458.684
+gdp,abs,Perlis,2017,p4,121.183
+gdp,abs,Perlis,2017,p5,3722.87
+gdp,abs,Perlis,2017,p6,112.216
+gdp,abs,Pulau Pinang,2017,p0,86767.823
+gdp,abs,Pulau Pinang,2017,p1,2034.414
+gdp,abs,Pulau Pinang,2017,p2,143.794
+gdp,abs,Pulau Pinang,2017,p3,37425.53
+gdp,abs,Pulau Pinang,2017,p4,2688.806
+gdp,abs,Pulau Pinang,2017,p5,43458.075
+gdp,abs,Pulau Pinang,2017,p6,1017.204
+gdp,abs,Sabah,2017,p0,83793.257
+gdp,abs,Sabah,2017,p1,13882.585
+gdp,abs,Sabah,2017,p2,25440.572
+gdp,abs,Sabah,2017,p3,6362.349
+gdp,abs,Sabah,2017,p4,2322.385
+gdp,abs,Sabah,2017,p5,35433.648
+gdp,abs,Sabah,2017,p6,351.717
+gdp,abs,Sarawak,2017,p0,130168.608
+gdp,abs,Sarawak,2017,p1,16728.012
+gdp,abs,Sarawak,2017,p2,30213.547
+gdp,abs,Sarawak,2017,p3,34811.03
+gdp,abs,Sarawak,2017,p4,4354.593
+gdp,abs,Sarawak,2017,p5,43541.213
+gdp,abs,Sarawak,2017,p6,520.213
+gdp,abs,Selangor,2017,p0,302186.45
+gdp,abs,Selangor,2017,p1,4319.285
+gdp,abs,Selangor,2017,p2,691.631
+gdp,abs,Selangor,2017,p3,84963.994
+gdp,abs,Selangor,2017,p4,17580.447
+gdp,abs,Selangor,2017,p5,186017.921
+gdp,abs,Selangor,2017,p6,8613.171
+gdp,abs,Terengganu,2017,p0,33978.557
+gdp,abs,Terengganu,2017,p1,2921.319
+gdp,abs,Terengganu,2017,p2,173.812
+gdp,abs,Terengganu,2017,p3,12586.427
+gdp,abs,Terengganu,2017,p4,1275.923
+gdp,abs,Terengganu,2017,p5,16916.309
+gdp,abs,Terengganu,2017,p6,104.767
+gdp,abs,W.P. Kuala Lumpur,2017,p0,206175.307
+gdp,abs,W.P. Kuala Lumpur,2017,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2017,p2,145.62
+gdp,abs,W.P. Kuala Lumpur,2017,p3,5870.658
+gdp,abs,W.P. Kuala Lumpur,2017,p4,16406.305
+gdp,abs,W.P. Kuala Lumpur,2017,p5,180195.571
+gdp,abs,W.P. Kuala Lumpur,2017,p6,3555.524
+gdp,abs,W.P. Labuan,2017,p0,6789.806
+gdp,abs,W.P. Labuan,2017,p1,118.722
+gdp,abs,W.P. Labuan,2017,p2,0.0
+gdp,abs,W.P. Labuan,2017,p3,1295.515
+gdp,abs,W.P. Labuan,2017,p4,135.768
+gdp,abs,W.P. Labuan,2017,p5,5092.569
+gdp,abs,W.P. Labuan,2017,p6,147.231
+gdp,abs,Johor,2018,p0,130585.945
+gdp,abs,Johor,2018,p1,16246.395
+gdp,abs,Johor,2018,p2,711.119
+gdp,abs,Johor,2018,p3,38337.729
+gdp,abs,Johor,2018,p4,9217.347
+gdp,abs,Johor,2018,p5,64401.807
+gdp,abs,Johor,2018,p6,1671.547
+gdp,abs,Kedah,2018,p0,44803.83
+gdp,abs,Kedah,2018,p1,5467.96
+gdp,abs,Kedah,2018,p2,114.924
+gdp,abs,Kedah,2018,p3,12827.215
+gdp,abs,Kedah,2018,p4,1008.855
+gdp,abs,Kedah,2018,p5,25104.159
+gdp,abs,Kedah,2018,p6,280.717
+gdp,abs,Kelantan,2018,p0,24142.691
+gdp,abs,Kelantan,2018,p1,5430.623
+gdp,abs,Kelantan,2018,p2,359.496
+gdp,abs,Kelantan,2018,p3,1281.173
+gdp,abs,Kelantan,2018,p4,324.425
+gdp,abs,Kelantan,2018,p5,16721.126
+gdp,abs,Kelantan,2018,p6,25.848
+gdp,abs,Melaka,2018,p0,42375.671
+gdp,abs,Melaka,2018,p1,4567.438
+gdp,abs,Melaka,2018,p2,61.964
+gdp,abs,Melaka,2018,p3,16334.858
+gdp,abs,Melaka,2018,p4,1495.597
+gdp,abs,Melaka,2018,p5,19730.706
+gdp,abs,Melaka,2018,p6,185.109
+gdp,abs,Negeri Sembilan,2018,p0,45694.04
+gdp,abs,Negeri Sembilan,2018,p1,3323.09
+gdp,abs,Negeri Sembilan,2018,p2,223.609
+gdp,abs,Negeri Sembilan,2018,p3,17208.037
+gdp,abs,Negeri Sembilan,2018,p4,1915.685
+gdp,abs,Negeri Sembilan,2018,p5,22126.197
+gdp,abs,Negeri Sembilan,2018,p6,897.422
+gdp,abs,Pahang,2018,p0,56289.94
+gdp,abs,Pahang,2018,p1,12418.561
+gdp,abs,Pahang,2018,p2,705.115
+gdp,abs,Pahang,2018,p3,12194.343
+gdp,abs,Pahang,2018,p4,2399.236
+gdp,abs,Pahang,2018,p5,28453.955
+gdp,abs,Pahang,2018,p6,118.73
+gdp,abs,Perak,2018,p0,73030.81
+gdp,abs,Perak,2018,p1,10993.834
+gdp,abs,Perak,2018,p2,460.602
+gdp,abs,Perak,2018,p3,13221.631
+gdp,abs,Perak,2018,p4,2336.763
+gdp,abs,Perak,2018,p5,45910.8
+gdp,abs,Perak,2018,p6,107.18
+gdp,abs,Perlis,2018,p0,5885.364
+gdp,abs,Perlis,2018,p1,1260.332
+gdp,abs,Perlis,2018,p2,32.582
+gdp,abs,Perlis,2018,p3,465.657
+gdp,abs,Perlis,2018,p4,147.251
+gdp,abs,Perlis,2018,p5,3881.139
+gdp,abs,Perlis,2018,p6,98.404
+gdp,abs,Pulau Pinang,2018,p0,91234.235
+gdp,abs,Pulau Pinang,2018,p1,1969.23
+gdp,abs,Pulau Pinang,2018,p2,156.363
+gdp,abs,Pulau Pinang,2018,p3,39458.422
+gdp,abs,Pulau Pinang,2018,p4,2619.567
+gdp,abs,Pulau Pinang,2018,p5,46120.484
+gdp,abs,Pulau Pinang,2018,p6,910.17
+gdp,abs,Sabah,2018,p0,85012.016
+gdp,abs,Sabah,2018,p1,13836.318
+gdp,abs,Sabah,2018,p2,23993.921
+gdp,abs,Sabah,2018,p3,6513.729
+gdp,abs,Sabah,2018,p4,2918.088
+gdp,abs,Sabah,2018,p5,37423.047
+gdp,abs,Sabah,2018,p6,326.914
+gdp,abs,Sarawak,2018,p0,133009.823
+gdp,abs,Sarawak,2018,p1,16614.458
+gdp,abs,Sarawak,2018,p2,29626.577
+gdp,abs,Sarawak,2018,p3,35579.068
+gdp,abs,Sarawak,2018,p4,4402.37
+gdp,abs,Sarawak,2018,p5,46312.482
+gdp,abs,Sarawak,2018,p6,474.869
+gdp,abs,Selangor,2018,p0,323215.439
+gdp,abs,Selangor,2018,p1,4534.651
+gdp,abs,Selangor,2018,p2,737.317
+gdp,abs,Selangor,2018,p3,91132.978
+gdp,abs,Selangor,2018,p4,18645.768
+gdp,abs,Selangor,2018,p5,200323.506
+gdp,abs,Selangor,2018,p6,7841.217
+gdp,abs,Terengganu,2018,p0,34838.208
+gdp,abs,Terengganu,2018,p1,2846.927
+gdp,abs,Terengganu,2018,p2,183.225
+gdp,abs,Terengganu,2018,p3,13055.539
+gdp,abs,Terengganu,2018,p4,1161.133
+gdp,abs,Terengganu,2018,p5,17527.333
+gdp,abs,Terengganu,2018,p6,64.051
+gdp,abs,W.P. Kuala Lumpur,2018,p0,220358.974
+gdp,abs,W.P. Kuala Lumpur,2018,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2018,p2,145.724
+gdp,abs,W.P. Kuala Lumpur,2018,p3,5867.619
+gdp,abs,W.P. Kuala Lumpur,2018,p4,17446.124
+gdp,abs,W.P. Kuala Lumpur,2018,p5,193472.341
+gdp,abs,W.P. Kuala Lumpur,2018,p6,3425.512
+gdp,abs,W.P. Labuan,2018,p0,7244.941
+gdp,abs,W.P. Labuan,2018,p1,125.608
+gdp,abs,W.P. Labuan,2018,p2,0.0
+gdp,abs,W.P. Labuan,2018,p3,1364.66
+gdp,abs,W.P. Labuan,2018,p4,156.064
+gdp,abs,W.P. Labuan,2018,p5,5480.777
+gdp,abs,W.P. Labuan,2018,p6,117.831
+gdp,abs,Johor,2019,p0,134225.938
+gdp,abs,Johor,2019,p1,16403.246
+gdp,abs,Johor,2019,p2,812.547
+gdp,abs,Johor,2019,p3,40124.896
+gdp,abs,Johor,2019,p4,6699.7
+gdp,abs,Johor,2019,p5,68576.722
+gdp,abs,Johor,2019,p6,1608.826
+gdp,abs,Kedah,2019,p0,46841.199
+gdp,abs,Kedah,2019,p1,5645.724
+gdp,abs,Kedah,2019,p2,125.34
+gdp,abs,Kedah,2019,p3,13429.618
+gdp,abs,Kedah,2019,p4,1090.383
+gdp,abs,Kedah,2019,p5,26326.519
+gdp,abs,Kedah,2019,p6,223.615
+gdp,abs,Kelantan,2019,p0,25479.178
+gdp,abs,Kelantan,2019,p1,5813.752
+gdp,abs,Kelantan,2019,p2,416.804
+gdp,abs,Kelantan,2019,p3,1300.391
+gdp,abs,Kelantan,2019,p4,383.135
+gdp,abs,Kelantan,2019,p5,17535.366
+gdp,abs,Kelantan,2019,p6,29.729
+gdp,abs,Melaka,2019,p0,43583.397
+gdp,abs,Melaka,2019,p1,4433.169
+gdp,abs,Melaka,2019,p2,67.905
+gdp,abs,Melaka,2019,p3,16744.806
+gdp,abs,Melaka,2019,p4,1357.797
+gdp,abs,Melaka,2019,p5,20917.737
+gdp,abs,Melaka,2019,p6,61.984
+gdp,abs,Negeri Sembilan,2019,p0,48033.554
+gdp,abs,Negeri Sembilan,2019,p1,3556.781
+gdp,abs,Negeri Sembilan,2019,p2,235.759
+gdp,abs,Negeri Sembilan,2019,p3,17630.391
+gdp,abs,Negeri Sembilan,2019,p4,1842.634
+gdp,abs,Negeri Sembilan,2019,p5,24037.373
+gdp,abs,Negeri Sembilan,2019,p6,730.616
+gdp,abs,Pahang,2019,p0,58434.372
+gdp,abs,Pahang,2019,p1,12849.208
+gdp,abs,Pahang,2019,p2,819.669
+gdp,abs,Pahang,2019,p3,12766.618
+gdp,abs,Pahang,2019,p4,1726.92
+gdp,abs,Pahang,2019,p5,30217.041
+gdp,abs,Pahang,2019,p6,54.917
+gdp,abs,Perak,2019,p0,75992.708
+gdp,abs,Perak,2019,p1,11312.41
+gdp,abs,Perak,2019,p2,504.554
+gdp,abs,Perak,2019,p3,13683.259
+gdp,abs,Perak,2019,p4,2490.203
+gdp,abs,Perak,2019,p5,47970.594
+gdp,abs,Perak,2019,p6,31.687
+gdp,abs,Perlis,2019,p0,6151.334
+gdp,abs,Perlis,2019,p1,1333.94
+gdp,abs,Perlis,2019,p2,33.318
+gdp,abs,Perlis,2019,p3,470.377
+gdp,abs,Perlis,2019,p4,166.658
+gdp,abs,Perlis,2019,p5,4074.923
+gdp,abs,Perlis,2019,p6,72.118
+gdp,abs,Pulau Pinang,2019,p0,94645.352
+gdp,abs,Pulau Pinang,2019,p1,2067.787
+gdp,abs,Pulau Pinang,2019,p2,171.449
+gdp,abs,Pulau Pinang,2019,p3,40510.378
+gdp,abs,Pulau Pinang,2019,p4,2644.079
+gdp,abs,Pulau Pinang,2019,p5,48645.481
+gdp,abs,Pulau Pinang,2019,p6,606.177
+gdp,abs,Sabah,2019,p0,85641.69
+gdp,abs,Sabah,2019,p1,13719.07
+gdp,abs,Sabah,2019,p2,22736.44
+gdp,abs,Sabah,2019,p3,6471.818
+gdp,abs,Sabah,2019,p4,3098.682
+gdp,abs,Sabah,2019,p5,39428.467
+gdp,abs,Sabah,2019,p6,187.213
+gdp,abs,Sarawak,2019,p0,136759.184
+gdp,abs,Sarawak,2019,p1,16578.352
+gdp,abs,Sarawak,2019,p2,30012.841
+gdp,abs,Sarawak,2019,p3,36612.585
+gdp,abs,Sarawak,2019,p4,4476.115
+gdp,abs,Sarawak,2019,p5,48761.022
+gdp,abs,Sarawak,2019,p6,318.269
+gdp,abs,Selangor,2019,p0,345008.461
+gdp,abs,Selangor,2019,p1,4708.902
+gdp,abs,Selangor,2019,p2,859.075
+gdp,abs,Selangor,2019,p3,95941.82
+gdp,abs,Selangor,2019,p4,20663.954
+gdp,abs,Selangor,2019,p5,214347.881
+gdp,abs,Selangor,2019,p6,8486.83
+gdp,abs,Terengganu,2019,p0,36000.52
+gdp,abs,Terengganu,2019,p1,3016.084
+gdp,abs,Terengganu,2019,p2,200.918
+gdp,abs,Terengganu,2019,p3,13093.274
+gdp,abs,Terengganu,2019,p4,1165.429
+gdp,abs,Terengganu,2019,p5,18508.873
+gdp,abs,Terengganu,2019,p6,15.941
+gdp,abs,W.P. Kuala Lumpur,2019,p0,233793.693
+gdp,abs,W.P. Kuala Lumpur,2019,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2019,p2,152.637
+gdp,abs,W.P. Kuala Lumpur,2019,p3,6119.096
+gdp,abs,W.P. Kuala Lumpur,2019,p4,18469.697
+gdp,abs,W.P. Kuala Lumpur,2019,p5,205330.858
+gdp,abs,W.P. Kuala Lumpur,2019,p6,3719.753
+gdp,abs,W.P. Labuan,2019,p0,7623.268
+gdp,abs,W.P. Labuan,2019,p1,133.251
+gdp,abs,W.P. Labuan,2019,p2,0.0
+gdp,abs,W.P. Labuan,2019,p3,1383.647
+gdp,abs,W.P. Labuan,2019,p4,177.184
+gdp,abs,W.P. Labuan,2019,p5,5897.621
+gdp,abs,W.P. Labuan,2019,p6,31.566
+gdp,abs,Johor,2020,p0,128073.564
+gdp,abs,Johor,2020,p1,16856.55
+gdp,abs,Johor,2020,p2,657.515
+gdp,abs,Johor,2020,p3,38650.689
+gdp,abs,Johor,2020,p4,4175.525
+gdp,abs,Johor,2020,p5,66406.166
+gdp,abs,Johor,2020,p6,1327.119
+gdp,abs,Kedah,2020,p0,46042.458
+gdp,abs,Kedah,2020,p1,5517.843
+gdp,abs,Kedah,2020,p2,111.892
+gdp,abs,Kedah,2020,p3,13618.773
+gdp,abs,Kedah,2020,p4,1112.621
+gdp,abs,Kedah,2020,p5,25433.746
+gdp,abs,Kedah,2020,p6,247.582
+gdp,abs,Kelantan,2020,p0,25187.708
+gdp,abs,Kelantan,2020,p1,5817.503
+gdp,abs,Kelantan,2020,p2,341.892
+gdp,abs,Kelantan,2020,p3,1234.011
+gdp,abs,Kelantan,2020,p4,396.456
+gdp,abs,Kelantan,2020,p5,17374.192
+gdp,abs,Kelantan,2020,p6,23.653
+gdp,abs,Melaka,2020,p0,41030.449
+gdp,abs,Melaka,2020,p1,4583.532
+gdp,abs,Melaka,2020,p2,59.283
+gdp,abs,Melaka,2020,p3,15322.431
+gdp,abs,Melaka,2020,p4,991.943
+gdp,abs,Melaka,2020,p5,19969.693
+gdp,abs,Melaka,2020,p6,103.567
+gdp,abs,Negeri Sembilan,2020,p0,46336.101
+gdp,abs,Negeri Sembilan,2020,p1,3318.702
+gdp,abs,Negeri Sembilan,2020,p2,199.668
+gdp,abs,Negeri Sembilan,2020,p3,16760.978
+gdp,abs,Negeri Sembilan,2020,p4,1370.22
+gdp,abs,Negeri Sembilan,2020,p5,23822.068
+gdp,abs,Negeri Sembilan,2020,p6,864.466
+gdp,abs,Pahang,2020,p0,54885.462
+gdp,abs,Pahang,2020,p1,13001.464
+gdp,abs,Pahang,2020,p2,613.576
+gdp,abs,Pahang,2020,p3,12246.086
+gdp,abs,Pahang,2020,p4,1351.98
+gdp,abs,Pahang,2020,p5,27597.184
+gdp,abs,Pahang,2020,p6,75.173
+gdp,abs,Perak,2020,p0,74263.987
+gdp,abs,Perak,2020,p1,11430.364
+gdp,abs,Perak,2020,p2,432.138
+gdp,abs,Perak,2020,p3,14155.88
+gdp,abs,Perak,2020,p4,2057.417
+gdp,abs,Perak,2020,p5,46136.819
+gdp,abs,Perak,2020,p6,51.37
+gdp,abs,Perlis,2020,p0,5785.067
+gdp,abs,Perlis,2020,p1,1087.742
+gdp,abs,Perlis,2020,p2,30.067
+gdp,abs,Perlis,2020,p3,443.996
+gdp,abs,Perlis,2020,p4,150.603
+gdp,abs,Perlis,2020,p5,4032.247
+gdp,abs,Perlis,2020,p6,40.41
+gdp,abs,Pulau Pinang,2020,p0,92690.682
+gdp,abs,Pulau Pinang,2020,p1,2048.85
+gdp,abs,Pulau Pinang,2020,p2,139.141
+gdp,abs,Pulau Pinang,2020,p3,41626.57
+gdp,abs,Pulau Pinang,2020,p4,2234.118
+gdp,abs,Pulau Pinang,2020,p5,45978.568
+gdp,abs,Pulau Pinang,2020,p6,663.435
+gdp,abs,Sabah,2020,p0,77840.052
+gdp,abs,Sabah,2020,p1,12798.329
+gdp,abs,Sabah,2020,p2,19935.969
+gdp,abs,Sabah,2020,p3,6042.344
+gdp,abs,Sabah,2020,p4,2196.533
+gdp,abs,Sabah,2020,p5,36597.415
+gdp,abs,Sabah,2020,p6,269.462
+gdp,abs,Sarawak,2020,p0,127556.288
+gdp,abs,Sarawak,2020,p1,14907.463
+gdp,abs,Sarawak,2020,p2,28591.412
+gdp,abs,Sarawak,2020,p3,33427.691
+gdp,abs,Sarawak,2020,p4,4081.745
+gdp,abs,Sarawak,2020,p5,46160.302
+gdp,abs,Sarawak,2020,p6,387.676
+gdp,abs,Selangor,2020,p0,326805.3
+gdp,abs,Selangor,2020,p1,4721.221
+gdp,abs,Selangor,2020,p2,755.167
+gdp,abs,Selangor,2020,p3,95113.627
+gdp,abs,Selangor,2020,p4,18664.936
+gdp,abs,Selangor,2020,p5,200127.437
+gdp,abs,Selangor,2020,p6,7422.912
+gdp,abs,Terengganu,2020,p0,33994.032
+gdp,abs,Terengganu,2020,p1,2902.817
+gdp,abs,Terengganu,2020,p2,175.891
+gdp,abs,Terengganu,2020,p3,11861.58
+gdp,abs,Terengganu,2020,p4,1080.445
+gdp,abs,Terengganu,2020,p5,17942.611
+gdp,abs,Terengganu,2020,p6,30.687
+gdp,abs,W.P. Kuala Lumpur,2020,p0,217447.043
+gdp,abs,W.P. Kuala Lumpur,2020,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2020,p2,138.272
+gdp,abs,W.P. Kuala Lumpur,2020,p3,5733.447
+gdp,abs,W.P. Kuala Lumpur,2020,p4,13589.06
+gdp,abs,W.P. Kuala Lumpur,2020,p5,194204.167
+gdp,abs,W.P. Kuala Lumpur,2020,p6,3780.403
+gdp,abs,W.P. Labuan,2020,p0,7613.361
+gdp,abs,W.P. Labuan,2020,p1,115.129
+gdp,abs,W.P. Labuan,2020,p2,0.0
+gdp,abs,W.P. Labuan,2020,p3,1367.505
+gdp,abs,W.P. Labuan,2020,p4,162.59
+gdp,abs,W.P. Labuan,2020,p5,5910.296
+gdp,abs,W.P. Labuan,2020,p6,57.841
+gdp,abs,Johor,2021,p0,131242.981
+gdp,abs,Johor,2021,p1,16882.569
+gdp,abs,Johor,2021,p2,586.874
+gdp,abs,Johor,2021,p3,40726.902
+gdp,abs,Johor,2021,p4,3417.687
+gdp,abs,Johor,2021,p5,68360.034
+gdp,abs,Johor,2021,p6,1268.915
+gdp,abs,Kedah,2021,p0,47505.068
+gdp,abs,Kedah,2021,p1,5668.731
+gdp,abs,Kedah,2021,p2,103.154
+gdp,abs,Kedah,2021,p3,14465.165
+gdp,abs,Kedah,2021,p4,1018.949
+gdp,abs,Kedah,2021,p5,25925.347
+gdp,abs,Kedah,2021,p6,323.722
+gdp,abs,Kelantan,2021,p0,25781.895
+gdp,abs,Kelantan,2021,p1,5869.39
+gdp,abs,Kelantan,2021,p2,352.629
+gdp,abs,Kelantan,2021,p3,1259.726
+gdp,abs,Kelantan,2021,p4,400.86
+gdp,abs,Kelantan,2021,p5,17866.211
+gdp,abs,Kelantan,2021,p6,33.078
+gdp,abs,Melaka,2021,p0,41871.632
+gdp,abs,Melaka,2021,p1,4517.274
+gdp,abs,Melaka,2021,p2,55.351
+gdp,abs,Melaka,2021,p3,15835.427
+gdp,abs,Melaka,2021,p4,896.499
+gdp,abs,Melaka,2021,p5,20508.12
+gdp,abs,Melaka,2021,p6,58.961
+gdp,abs,Negeri Sembilan,2021,p0,47787.092
+gdp,abs,Negeri Sembilan,2021,p1,3303.506
+gdp,abs,Negeri Sembilan,2021,p2,186.343
+gdp,abs,Negeri Sembilan,2021,p3,17962.246
+gdp,abs,Negeri Sembilan,2021,p4,1365.234
+gdp,abs,Negeri Sembilan,2021,p5,24359.904
+gdp,abs,Negeri Sembilan,2021,p6,609.859
+gdp,abs,Pahang,2021,p0,55440.104
+gdp,abs,Pahang,2021,p1,13005.688
+gdp,abs,Pahang,2021,p2,507.224
+gdp,abs,Pahang,2021,p3,12990.245
+gdp,abs,Pahang,2021,p4,1600.807
+gdp,abs,Pahang,2021,p5,27285.399
+gdp,abs,Pahang,2021,p6,50.74
+gdp,abs,Perak,2021,p0,76900.997
+gdp,abs,Perak,2021,p1,11768.73
+gdp,abs,Perak,2021,p2,401.822
+gdp,abs,Perak,2021,p3,15453.346
+gdp,abs,Perak,2021,p4,1919.248
+gdp,abs,Perak,2021,p5,47322.899
+gdp,abs,Perak,2021,p6,34.953
+gdp,abs,Perlis,2021,p0,5866.65
+gdp,abs,Perlis,2021,p1,1023.525
+gdp,abs,Perlis,2021,p2,28.553
+gdp,abs,Perlis,2021,p3,467.888
+gdp,abs,Perlis,2021,p4,150.799
+gdp,abs,Perlis,2021,p5,4119.515
+gdp,abs,Perlis,2021,p6,76.371
+gdp,abs,Pulau Pinang,2021,p0,99123.944
+gdp,abs,Pulau Pinang,2021,p1,1999.831
+gdp,abs,Pulau Pinang,2021,p2,129.979
+gdp,abs,Pulau Pinang,2021,p3,46768.162
+gdp,abs,Pulau Pinang,2021,p4,2521.324
+gdp,abs,Pulau Pinang,2021,p5,47079.905
+gdp,abs,Pulau Pinang,2021,p6,624.743
+gdp,abs,Sabah,2021,p0,79000.069
+gdp,abs,Sabah,2021,p1,12517.988
+gdp,abs,Sabah,2021,p2,20574.499
+gdp,abs,Sabah,2021,p3,5931.064
+gdp,abs,Sabah,2021,p4,2368.222
+gdp,abs,Sabah,2021,p5,37368.739
+gdp,abs,Sabah,2021,p6,239.556
+gdp,abs,Sarawak,2021,p0,131593.878
+gdp,abs,Sarawak,2021,p1,14465.913
+gdp,abs,Sarawak,2021,p2,27875.384
+gdp,abs,Sarawak,2021,p3,37092.353
+gdp,abs,Sarawak,2021,p4,4490.408
+gdp,abs,Sarawak,2021,p5,47314.523
+gdp,abs,Sarawak,2021,p6,355.297
+gdp,abs,Selangor,2021,p0,344102.741
+gdp,abs,Selangor,2021,p1,4950.204
+gdp,abs,Selangor,2021,p2,707.8
+gdp,abs,Selangor,2021,p3,107456.098
+gdp,abs,Selangor,2021,p4,17473.8
+gdp,abs,Selangor,2021,p5,205429.698
+gdp,abs,Selangor,2021,p6,8085.14
+gdp,abs,Terengganu,2021,p0,35235.898
+gdp,abs,Terengganu,2021,p1,2751.573
+gdp,abs,Terengganu,2021,p2,177.668
+gdp,abs,Terengganu,2021,p3,12984.114
+gdp,abs,Terengganu,2021,p4,1105.7
+gdp,abs,Terengganu,2021,p5,18200.843
+gdp,abs,Terengganu,2021,p6,15.999
+gdp,abs,W.P. Kuala Lumpur,2021,p0,219883.721
+gdp,abs,W.P. Kuala Lumpur,2021,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2021,p2,134.235
+gdp,abs,W.P. Kuala Lumpur,2021,p3,5977.909
+gdp,abs,W.P. Kuala Lumpur,2021,p4,11966.1
+gdp,abs,W.P. Kuala Lumpur,2021,p5,197978.504
+gdp,abs,W.P. Kuala Lumpur,2021,p6,3825.288
+gdp,abs,W.P. Labuan,2021,p0,7649.669
+gdp,abs,W.P. Labuan,2021,p1,116.628
+gdp,abs,W.P. Labuan,2021,p2,0.0
+gdp,abs,W.P. Labuan,2021,p3,1353.715
+gdp,abs,W.P. Labuan,2021,p4,143.3
+gdp,abs,W.P. Labuan,2021,p5,5996.655
+gdp,abs,W.P. Labuan,2021,p6,39.372
+gdp,abs,Johor,2022,p0,142369.692
+gdp,abs,Johor,2022,p1,17402.664
+gdp,abs,Johor,2022,p2,648.636
+gdp,abs,Johor,2022,p3,42948.216
+gdp,abs,Johor,2022,p4,3962.15
+gdp,abs,Johor,2022,p5,75875.363
+gdp,abs,Johor,2022,p6,1532.664
+gdp,abs,Kedah,2022,p0,50982.123
+gdp,abs,Kedah,2022,p1,5687.965
+gdp,abs,Kedah,2022,p2,114.256
+gdp,abs,Kedah,2022,p3,15633.475
+gdp,abs,Kedah,2022,p4,1205.493
+gdp,abs,Kedah,2022,p5,27992.38
+gdp,abs,Kedah,2022,p6,348.554
+gdp,abs,Kelantan,2022,p0,26934.566
+gdp,abs,Kelantan,2022,p1,5640.233
+gdp,abs,Kelantan,2022,p2,392.951
+gdp,abs,Kelantan,2022,p3,1298.632
+gdp,abs,Kelantan,2022,p4,479.777
+gdp,abs,Kelantan,2022,p5,19077.743
+gdp,abs,Kelantan,2022,p6,45.229
+gdp,abs,Melaka,2022,p0,45579.035
+gdp,abs,Melaka,2022,p1,4544.829
+gdp,abs,Melaka,2022,p2,61.137
+gdp,abs,Melaka,2022,p3,16904.765
+gdp,abs,Melaka,2022,p4,942.579
+gdp,abs,Melaka,2022,p5,23058.978
+gdp,abs,Melaka,2022,p6,66.747
+gdp,abs,Negeri Sembilan,2022,p0,50939.264
+gdp,abs,Negeri Sembilan,2022,p1,3321.034
+gdp,abs,Negeri Sembilan,2022,p2,206.612
+gdp,abs,Negeri Sembilan,2022,p3,19394.015
+gdp,abs,Negeri Sembilan,2022,p4,1444.138
+gdp,abs,Negeri Sembilan,2022,p5,26255.402
+gdp,abs,Negeri Sembilan,2022,p6,318.062
+gdp,abs,Pahang,2022,p0,61746.204
+gdp,abs,Pahang,2022,p1,13887.161
+gdp,abs,Pahang,2022,p2,571.949
+gdp,abs,Pahang,2022,p3,13745.04
+gdp,abs,Pahang,2022,p4,1584.062
+gdp,abs,Pahang,2022,p5,31906.849
+gdp,abs,Pahang,2022,p6,51.142
+gdp,abs,Perak,2022,p0,80426.886
+gdp,abs,Perak,2022,p1,11466.447
+gdp,abs,Perak,2022,p2,449.423
+gdp,abs,Perak,2022,p3,15606.298
+gdp,abs,Perak,2022,p4,2036.458
+gdp,abs,Perak,2022,p5,50816.522
+gdp,abs,Perak,2022,p6,51.737
+gdp,abs,Perlis,2022,p0,6209.957
+gdp,abs,Perlis,2022,p1,1058.373
+gdp,abs,Perlis,2022,p2,31.391
+gdp,abs,Perlis,2022,p3,489.059
+gdp,abs,Perlis,2022,p4,152.461
+gdp,abs,Perlis,2022,p5,4350.08
+gdp,abs,Perlis,2022,p6,128.592
+gdp,abs,Pulau Pinang,2022,p0,112281.052
+gdp,abs,Pulau Pinang,2022,p1,2094.675
+gdp,abs,Pulau Pinang,2022,p2,143.903
+gdp,abs,Pulau Pinang,2022,p3,54187.835
+gdp,abs,Pulau Pinang,2022,p4,2721.224
+gdp,abs,Pulau Pinang,2022,p5,52490.218
+gdp,abs,Pulau Pinang,2022,p6,643.197
+gdp,abs,Sabah,2022,p0,82106.428
+gdp,abs,Sabah,2022,p1,12543.031
+gdp,abs,Sabah,2022,p2,20454.838
+gdp,abs,Sabah,2022,p3,5780.032
+gdp,abs,Sabah,2022,p4,2514.425
+gdp,abs,Sabah,2022,p5,40544.43
+gdp,abs,Sabah,2022,p6,269.672
+gdp,abs,Sarawak,2022,p0,140698.831
+gdp,abs,Sarawak,2022,p1,14727.061
+gdp,abs,Sarawak,2022,p2,29911.17
+gdp,abs,Sarawak,2022,p3,39229.048
+gdp,abs,Sarawak,2022,p4,4671.277
+gdp,abs,Sarawak,2022,p5,51732.671
+gdp,abs,Sarawak,2022,p6,427.604
+gdp,abs,Selangor,2022,p0,385158.798
+gdp,abs,Selangor,2022,p1,4925.552
+gdp,abs,Selangor,2022,p2,796.664
+gdp,abs,Selangor,2022,p3,117172.055
+gdp,abs,Selangor,2022,p4,18208.686
+gdp,abs,Selangor,2022,p5,233372.832
+gdp,abs,Selangor,2022,p6,10683.01
+gdp,abs,Terengganu,2022,p0,37353.84
+gdp,abs,Terengganu,2022,p1,2659.501
+gdp,abs,Terengganu,2022,p2,197.155
+gdp,abs,Terengganu,2022,p3,14061.235
+gdp,abs,Terengganu,2022,p4,1143.569
+gdp,abs,Terengganu,2022,p5,19284.074
+gdp,abs,Terengganu,2022,p6,8.308
+gdp,abs,W.P. Kuala Lumpur,2022,p0,240517.538
+gdp,abs,W.P. Kuala Lumpur,2022,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2022,p2,147.775
+gdp,abs,W.P. Kuala Lumpur,2022,p3,6297.152
+gdp,abs,W.P. Kuala Lumpur,2022,p4,12212.196
+gdp,abs,W.P. Kuala Lumpur,2022,p5,219683.46
+gdp,abs,W.P. Kuala Lumpur,2022,p6,2175.199
+gdp,abs,W.P. Labuan,2022,p0,7962.511
+gdp,abs,W.P. Labuan,2022,p1,122.137
+gdp,abs,W.P. Labuan,2022,p2,0.0
+gdp,abs,W.P. Labuan,2022,p3,1376.733
+gdp,abs,W.P. Labuan,2022,p4,147.96
+gdp,abs,W.P. Labuan,2022,p5,6281.577
+gdp,abs,W.P. Labuan,2022,p6,34.104
+gdp,abs,Johor,2023,p0,148710.224
+gdp,abs,Johor,2023,p1,17296.531
+gdp,abs,Johor,2023,p2,692.38
+gdp,abs,Johor,2023,p3,44165.268
+gdp,abs,Johor,2023,p4,4474.065
+gdp,abs,Johor,2023,p5,80384.213
+gdp,abs,Johor,2023,p6,1697.769
+gdp,abs,Kedah,2023,p0,51897.111
+gdp,abs,Kedah,2023,p1,5506.617
+gdp,abs,Kedah,2023,p2,122.028
+gdp,abs,Kedah,2023,p3,15137.514
+gdp,abs,Kedah,2023,p4,1599.896
+gdp,abs,Kedah,2023,p5,29228.51
+gdp,abs,Kedah,2023,p6,302.547
+gdp,abs,Kelantan,2023,p0,27674.208
+gdp,abs,Kelantan,2023,p1,5609.804
+gdp,abs,Kelantan,2023,p2,427.947
+gdp,abs,Kelantan,2023,p3,1265.084
+gdp,abs,Kelantan,2023,p4,465.42
+gdp,abs,Kelantan,2023,p5,19868.996
+gdp,abs,Kelantan,2023,p6,36.957
+gdp,abs,Melaka,2023,p0,46867.46
+gdp,abs,Melaka,2023,p1,4707.996
+gdp,abs,Melaka,2023,p2,65.287
+gdp,abs,Melaka,2023,p3,16951.271
+gdp,abs,Melaka,2023,p4,1035.003
+gdp,abs,Melaka,2023,p5,24042.932
+gdp,abs,Melaka,2023,p6,64.971
+gdp,abs,Negeri Sembilan,2023,p0,51927.126
+gdp,abs,Negeri Sembilan,2023,p1,3131.734
+gdp,abs,Negeri Sembilan,2023,p2,226.273
+gdp,abs,Negeri Sembilan,2023,p3,19627.523
+gdp,abs,Negeri Sembilan,2023,p4,1367.175
+gdp,abs,Negeri Sembilan,2023,p5,27476.939
+gdp,abs,Negeri Sembilan,2023,p6,97.482
+gdp,abs,Pahang,2023,p0,64995.276
+gdp,abs,Pahang,2023,p1,14138.775
+gdp,abs,Pahang,2023,p2,628.752
+gdp,abs,Pahang,2023,p3,14038.951
+gdp,abs,Pahang,2023,p4,2270.957
+gdp,abs,Pahang,2023,p5,33880.169
+gdp,abs,Pahang,2023,p6,37.671
+gdp,abs,Perak,2023,p0,82689.048
+gdp,abs,Perak,2023,p1,11706.022
+gdp,abs,Perak,2023,p2,494.416
+gdp,abs,Perak,2023,p3,15951.746
+gdp,abs,Perak,2023,p4,2015.742
+gdp,abs,Perak,2023,p5,52461.332
+gdp,abs,Perak,2023,p6,59.791
+gdp,abs,Perlis,2023,p0,6344.468
+gdp,abs,Perlis,2023,p1,1089.838
+gdp,abs,Perlis,2023,p2,33.162
+gdp,abs,Perlis,2023,p3,484.303
+gdp,abs,Perlis,2023,p4,154.567
+gdp,abs,Perlis,2023,p5,4468.26
+gdp,abs,Perlis,2023,p6,114.338
+gdp,abs,Pulau Pinang,2023,p0,115983.459
+gdp,abs,Pulau Pinang,2023,p1,2212.746
+gdp,abs,Pulau Pinang,2023,p2,153.821
+gdp,abs,Pulau Pinang,2023,p3,53893.41
+gdp,abs,Pulau Pinang,2023,p4,3376.828
+gdp,abs,Pulau Pinang,2023,p5,55688.533
+gdp,abs,Pulau Pinang,2023,p6,658.123
+gdp,abs,Sabah,2023,p0,83470.946
+gdp,abs,Sabah,2023,p1,12653.109
+gdp,abs,Sabah,2023,p2,19535.216
+gdp,abs,Sabah,2023,p3,6056.663
+gdp,abs,Sabah,2023,p4,2494.337
+gdp,abs,Sabah,2023,p5,42468.832
+gdp,abs,Sabah,2023,p6,262.788
+gdp,abs,Sarawak,2023,p0,142760.202
+gdp,abs,Sarawak,2023,p1,14982.272
+gdp,abs,Sarawak,2023,p2,29867.685
+gdp,abs,Sarawak,2023,p3,37695.875
+gdp,abs,Sarawak,2023,p4,5120.846
+gdp,abs,Sarawak,2023,p5,54674.103
+gdp,abs,Sarawak,2023,p6,419.421
+gdp,abs,Selangor,2023,p0,406785.848
+gdp,abs,Selangor,2023,p1,4581.149
+gdp,abs,Selangor,2023,p2,832.691
+gdp,abs,Selangor,2023,p3,119671.227
+gdp,abs,Selangor,2023,p4,19967.739
+gdp,abs,Selangor,2023,p5,248370.902
+gdp,abs,Selangor,2023,p6,13362.139
+gdp,abs,Terengganu,2023,p0,38235.038
+gdp,abs,Terengganu,2023,p1,2829.877
+gdp,abs,Terengganu,2023,p2,208.173
+gdp,abs,Terengganu,2023,p3,14083.591
+gdp,abs,Terengganu,2023,p4,1165.791
+gdp,abs,Terengganu,2023,p5,19932.884
+gdp,abs,Terengganu,2023,p6,14.723
+gdp,abs,W.P. Kuala Lumpur,2023,p0,237185.211
+gdp,abs,W.P. Kuala Lumpur,2023,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2023,p2,153.999
+gdp,abs,W.P. Kuala Lumpur,2023,p3,6409.018
+gdp,abs,W.P. Kuala Lumpur,2023,p4,10511.334
+gdp,abs,W.P. Kuala Lumpur,2023,p5,218900.741
+gdp,abs,W.P. Kuala Lumpur,2023,p6,1209.03
+gdp,abs,W.P. Labuan,2023,p0,8124.923
+gdp,abs,W.P. Labuan,2023,p1,125.683
+gdp,abs,W.P. Labuan,2023,p2,0.0
+gdp,abs,W.P. Labuan,2023,p3,1382.377
+gdp,abs,W.P. Labuan,2023,p4,147.236
+gdp,abs,W.P. Labuan,2023,p5,6430.376
+gdp,abs,W.P. Labuan,2023,p6,39.252
+gdp,abs,W.P. Putrajaya,2023,p0,13028.169
+gdp,abs,W.P. Putrajaya,2023,p1,0.0
+gdp,abs,W.P. Putrajaya,2023,p2,0.0
+gdp,abs,W.P. Putrajaya,2023,p3,
+gdp,abs,W.P. Putrajaya,2023,p4,449.479
+gdp,abs,W.P. Putrajaya,2023,p5,12562.488
+gdp,abs,W.P. Putrajaya,2023,p6,12.857
+gdp,abs,Johor,2024,p0,158348.264
+gdp,abs,Johor,2024,p1,18201.25
+gdp,abs,Johor,2024,p2,776.656
+gdp,abs,Johor,2024,p3,45999.89
+gdp,abs,Johor,2024,p4,6371.025
+gdp,abs,Johor,2024,p5,85199.156
+gdp,abs,Johor,2024,p6,1800.287
+gdp,abs,Kedah,2024,p0,54101.506
+gdp,abs,Kedah,2024,p1,5785.338
+gdp,abs,Kedah,2024,p2,119.588
+gdp,abs,Kedah,2024,p3,16134.586
+gdp,abs,Kedah,2024,p4,1413.127
+gdp,abs,Kedah,2024,p5,30323.06
+gdp,abs,Kedah,2024,p6,325.807
+gdp,abs,Kelantan,2024,p0,28599.018
+gdp,abs,Kelantan,2024,p1,5695.467
+gdp,abs,Kelantan,2024,p2,468.006
+gdp,abs,Kelantan,2024,p3,1292.543
+gdp,abs,Kelantan,2024,p4,551.634
+gdp,abs,Kelantan,2024,p5,20556.027
+gdp,abs,Kelantan,2024,p6,35.341
+gdp,abs,Melaka,2024,p0,48844.201
+gdp,abs,Melaka,2024,p1,4601.379
+gdp,abs,Melaka,2024,p2,70.305
+gdp,abs,Melaka,2024,p3,17588.369
+gdp,abs,Melaka,2024,p4,1323.752
+gdp,abs,Melaka,2024,p5,25167.447
+gdp,abs,Melaka,2024,p6,92.95
+gdp,abs,Negeri Sembilan,2024,p0,54335.264
+gdp,abs,Negeri Sembilan,2024,p1,3397.142
+gdp,abs,Negeri Sembilan,2024,p2,216.698
+gdp,abs,Negeri Sembilan,2024,p3,20399.016
+gdp,abs,Negeri Sembilan,2024,p4,1470.145
+gdp,abs,Negeri Sembilan,2024,p5,28728.706
+gdp,abs,Negeri Sembilan,2024,p6,123.557
+gdp,abs,Pahang,2024,p0,68754.028
+gdp,abs,Pahang,2024,p1,15455.559
+gdp,abs,Pahang,2024,p2,611.729
+gdp,abs,Pahang,2024,p3,14530.891
+gdp,abs,Pahang,2024,p4,2465.595
+gdp,abs,Pahang,2024,p5,35566.798
+gdp,abs,Pahang,2024,p6,123.457
+gdp,abs,Perak,2024,p0,86619.938
+gdp,abs,Perak,2024,p1,12303.26
+gdp,abs,Perak,2024,p2,485.251
+gdp,abs,Perak,2024,p3,16768.684
+gdp,abs,Perak,2024,p4,2247.957
+gdp,abs,Perak,2024,p5,54745.018
+gdp,abs,Perak,2024,p6,69.768
+gdp,abs,Perlis,2024,p0,6544.734
+gdp,abs,Perlis,2024,p1,1119.931
+gdp,abs,Perlis,2024,p2,34.344
+gdp,abs,Perlis,2024,p3,490.998
+gdp,abs,Perlis,2024,p4,173.136
+gdp,abs,Perlis,2024,p5,4610.469
+gdp,abs,Perlis,2024,p6,115.856
+gdp,abs,Pulau Pinang,2024,p0,121437.238
+gdp,abs,Pulau Pinang,2024,p1,2201.653
+gdp,abs,Pulau Pinang,2024,p2,163.988
+gdp,abs,Pulau Pinang,2024,p3,56062.844
+gdp,abs,Pulau Pinang,2024,p4,3799.2
+gdp,abs,Pulau Pinang,2024,p5,58423.412
+gdp,abs,Pulau Pinang,2024,p6,786.141
+gdp,abs,Sabah,2024,p0,84506.014
+gdp,abs,Sabah,2024,p1,12254.173
+gdp,abs,Sabah,2024,p2,18583.957
+gdp,abs,Sabah,2024,p3,6127.957
+gdp,abs,Sabah,2024,p4,3029.546
+gdp,abs,Sabah,2024,p5,44232.155
+gdp,abs,Sabah,2024,p6,278.226
+gdp,abs,Sarawak,2024,p0,148189.153
+gdp,abs,Sarawak,2024,p1,15003.628
+gdp,abs,Sarawak,2024,p2,31306.751
+gdp,abs,Sarawak,2024,p3,38189.748
+gdp,abs,Sarawak,2024,p4,5871.244
+gdp,abs,Sarawak,2024,p5,57308.557
+gdp,abs,Sarawak,2024,p6,509.226
+gdp,abs,Selangor,2024,p0,432929.901
+gdp,abs,Selangor,2024,p1,4951.535
+gdp,abs,Selangor,2024,p2,939.588
+gdp,abs,Selangor,2024,p3,125784.831
+gdp,abs,Selangor,2024,p4,23132.623
+gdp,abs,Selangor,2024,p5,263974.002
+gdp,abs,Selangor,2024,p6,14147.321
+gdp,abs,Terengganu,2024,p0,39951.104
+gdp,abs,Terengganu,2024,p1,2931.227
+gdp,abs,Terengganu,2024,p2,238.516
+gdp,abs,Terengganu,2024,p3,14627.694
+gdp,abs,Terengganu,2024,p4,1369.808
+gdp,abs,Terengganu,2024,p5,20745.621
+gdp,abs,Terengganu,2024,p6,38.239
+gdp,abs,W.P. Kuala Lumpur,2024,p0,251946.876
+gdp,abs,W.P. Kuala Lumpur,2024,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2024,p2,159.417
+gdp,abs,W.P. Kuala Lumpur,2024,p3,6684.863
+gdp,abs,W.P. Kuala Lumpur,2024,p4,12731.58
+gdp,abs,W.P. Kuala Lumpur,2024,p5,231079.502
+gdp,abs,W.P. Kuala Lumpur,2024,p6,1290.427
+gdp,abs,W.P. Labuan,2024,p0,8553.218
+gdp,abs,W.P. Labuan,2024,p1,128.61
+gdp,abs,W.P. Labuan,2024,p2,0.0
+gdp,abs,W.P. Labuan,2024,p3,1373.03
+gdp,abs,W.P. Labuan,2024,p4,151.872
+gdp,abs,W.P. Labuan,2024,p5,6837.779
+gdp,abs,W.P. Labuan,2024,p6,61.928
+gdp,abs,W.P. Putrajaya,2024,p0,13702.485
+gdp,abs,W.P. Putrajaya,2024,p1,0.0
+gdp,abs,W.P. Putrajaya,2024,p2,0.0
+gdp,abs,W.P. Putrajaya,2024,p3,0.0
+gdp,abs,W.P. Putrajaya,2024,p4,491.467
+gdp,abs,W.P. Putrajaya,2024,p5,13193.504
+gdp,abs,W.P. Putrajaya,2024,p6,13.777
+gdp,abs,Johor,2025,p0,170947.488
+gdp,abs,Johor,2025,p1,18394.504
+gdp,abs,Johor,2025,p2,756.157
+gdp,abs,Johor,2025,p3,47859.332
+gdp,abs,Johor,2025,p4,8072.155
+gdp,abs,Johor,2025,p5,93607.732
+gdp,abs,Johor,2025,p6,2257.609
+gdp,abs,Kedah,2025,p0,56303.087
+gdp,abs,Kedah,2025,p1,5909.083
+gdp,abs,Kedah,2025,p2,117.277
+gdp,abs,Kedah,2025,p3,16945.395
+gdp,abs,Kedah,2025,p4,1404.786
+gdp,abs,Kedah,2025,p5,31508.788
+gdp,abs,Kedah,2025,p6,417.757
+gdp,abs,Kelantan,2025,p0,29775.762
+gdp,abs,Kelantan,2025,p1,5902.16
+gdp,abs,Kelantan,2025,p2,459.514
+gdp,abs,Kelantan,2025,p3,1412.545
+gdp,abs,Kelantan,2025,p4,597.379
+gdp,abs,Kelantan,2025,p5,21373.362
+gdp,abs,Kelantan,2025,p6,30.802
+gdp,abs,Melaka,2025,p0,50286.011
+gdp,abs,Melaka,2025,p1,4686.198
+gdp,abs,Melaka,2025,p2,72.075
+gdp,abs,Melaka,2025,p3,17777.383
+gdp,abs,Melaka,2025,p4,1258.79
+gdp,abs,Melaka,2025,p5,26369.945
+gdp,abs,Melaka,2025,p6,121.62
+gdp,abs,Negeri Sembilan,2025,p0,55767.291
+gdp,abs,Negeri Sembilan,2025,p1,3437.192
+gdp,abs,Negeri Sembilan,2025,p2,231.584
+gdp,abs,Negeri Sembilan,2025,p3,20779.517
+gdp,abs,Negeri Sembilan,2025,p4,1487.993
+gdp,abs,Negeri Sembilan,2025,p5,29586.936
+gdp,abs,Negeri Sembilan,2025,p6,244.069
+gdp,abs,Pahang,2025,p0,70962.277
+gdp,abs,Pahang,2025,p1,15878.151
+gdp,abs,Pahang,2025,p2,581.934
+gdp,abs,Pahang,2025,p3,14727.174
+gdp,abs,Pahang,2025,p4,2335.082
+gdp,abs,Pahang,2025,p5,37340.421
+gdp,abs,Pahang,2025,p6,99.515
+gdp,abs,Perak,2025,p0,91529.379
+gdp,abs,Perak,2025,p1,12451.216
+gdp,abs,Perak,2025,p2,523.528
+gdp,abs,Perak,2025,p3,19317.55
+gdp,abs,Perak,2025,p4,2430.433
+gdp,abs,Perak,2025,p5,56599.933
+gdp,abs,Perak,2025,p6,206.72
+gdp,abs,Perlis,2025,p0,6675.575
+gdp,abs,Perlis,2025,p1,1098.698
+gdp,abs,Perlis,2025,p2,35.266
+gdp,abs,Perlis,2025,p3,511.746
+gdp,abs,Perlis,2025,p4,159.005
+gdp,abs,Perlis,2025,p5,4755.231
+gdp,abs,Perlis,2025,p6,115.628
+gdp,abs,Pulau Pinang,2025,p0,130283.385
+gdp,abs,Pulau Pinang,2025,p1,2240.856
+gdp,abs,Pulau Pinang,2025,p2,165.769
+gdp,abs,Pulau Pinang,2025,p3,61658.978
+gdp,abs,Pulau Pinang,2025,p4,4308.556
+gdp,abs,Pulau Pinang,2025,p5,60840.275
+gdp,abs,Pulau Pinang,2025,p6,1068.951
+gdp,abs,Sabah,2025,p0,88773.954
+gdp,abs,Sabah,2025,p1,12369.285
+gdp,abs,Sabah,2025,p2,19500.671
+gdp,abs,Sabah,2025,p3,6434.19
+gdp,abs,Sabah,2025,p4,3886.388
+gdp,abs,Sabah,2025,p5,46207.255
+gdp,abs,Sabah,2025,p6,376.165
+gdp,abs,Sarawak,2025,p0,153511.242
+gdp,abs,Sarawak,2025,p1,15655.745
+gdp,abs,Sarawak,2025,p2,32157.247
+gdp,abs,Sarawak,2025,p3,38213.684
+gdp,abs,Sarawak,2025,p4,6510.013
+gdp,abs,Sarawak,2025,p5,60390.677
+gdp,abs,Sarawak,2025,p6,583.876
+gdp,abs,Selangor,2025,p0,460113.648
+gdp,abs,Selangor,2025,p1,5148.001
+gdp,abs,Selangor,2025,p2,1003.378
+gdp,abs,Selangor,2025,p3,131001.502
+gdp,abs,Selangor,2025,p4,26822.947
+gdp,abs,Selangor,2025,p5,279882.946
+gdp,abs,Selangor,2025,p6,16254.875
+gdp,abs,Terengganu,2025,p0,40596.613
+gdp,abs,Terengganu,2025,p1,3053.244
+gdp,abs,Terengganu,2025,p2,233.275
+gdp,abs,Terengganu,2025,p3,14456.821
+gdp,abs,Terengganu,2025,p4,1290.491
+gdp,abs,Terengganu,2025,p5,21499.089
+gdp,abs,Terengganu,2025,p6,63.694
+gdp,abs,W.P. Kuala Lumpur,2025,p0,265103.982
+gdp,abs,W.P. Kuala Lumpur,2025,p1,0.0
+gdp,abs,W.P. Kuala Lumpur,2025,p2,163.349
+gdp,abs,W.P. Kuala Lumpur,2025,p3,6888.711
+gdp,abs,W.P. Kuala Lumpur,2025,p4,13493.697
+gdp,abs,W.P. Kuala Lumpur,2025,p5,243185.203
+gdp,abs,W.P. Kuala Lumpur,2025,p6,1371.954
+gdp,abs,W.P. Labuan,2025,p0,8700.231
+gdp,abs,W.P. Labuan,2025,p1,128.132
+gdp,abs,W.P. Labuan,2025,p2,0.0
+gdp,abs,W.P. Labuan,2025,p3,1374.157
+gdp,abs,W.P. Labuan,2025,p4,155.213
+gdp,abs,W.P. Labuan,2025,p5,6980.851
+gdp,abs,W.P. Labuan,2025,p6,61.878
+gdp,abs,W.P. Putrajaya,2025,p0,14365.914
+gdp,abs,W.P. Putrajaya,2025,p1,0.0
+gdp,abs,W.P. Putrajaya,2025,p2,0.0
+gdp,abs,W.P. Putrajaya,2025,p3,0.0
+gdp,abs,W.P. Putrajaya,2025,p4,496.121
+gdp,abs,W.P. Putrajaya,2025,p5,13851.147
+gdp,abs,W.P. Putrajaya,2025,p6,14.661
+gdp,growth_yoy,Johor,2016,p0,6.1
+gdp,growth_yoy,Johor,2016,p1,-3.7
+gdp,growth_yoy,Johor,2016,p2,19.7
+gdp,growth_yoy,Johor,2016,p3,5.4
+gdp,growth_yoy,Johor,2016,p4,23.5
+gdp,growth_yoy,Johor,2016,p5,6.0
+gdp,growth_yoy,Johor,2016,p6,39.6
+gdp,growth_yoy,Kedah,2016,p0,4.1
+gdp,growth_yoy,Kedah,2016,p1,-4.1
+gdp,growth_yoy,Kedah,2016,p2,15.2
+gdp,growth_yoy,Kedah,2016,p3,4.4
+gdp,growth_yoy,Kedah,2016,p4,15.7
+gdp,growth_yoy,Kedah,2016,p5,5.3
+gdp,growth_yoy,Kedah,2016,p6,11.6
+gdp,growth_yoy,Kelantan,2016,p0,5.0
+gdp,growth_yoy,Kelantan,2016,p1,3.6
+gdp,growth_yoy,Kelantan,2016,p2,12.3
+gdp,growth_yoy,Kelantan,2016,p3,2.1
+gdp,growth_yoy,Kelantan,2016,p4,29.4
+gdp,growth_yoy,Kelantan,2016,p5,4.9
+gdp,growth_yoy,Kelantan,2016,p6,-17.5
+gdp,growth_yoy,Melaka,2016,p0,4.5
+gdp,growth_yoy,Melaka,2016,p1,4.1
+gdp,growth_yoy,Melaka,2016,p2,19.6
+gdp,growth_yoy,Melaka,2016,p3,4.0
+gdp,growth_yoy,Melaka,2016,p4,5.4
+gdp,growth_yoy,Melaka,2016,p5,5.0
+gdp,growth_yoy,Melaka,2016,p6,4.4
+gdp,growth_yoy,Negeri Sembilan,2016,p0,3.9
+gdp,growth_yoy,Negeri Sembilan,2016,p1,-5.5
+gdp,growth_yoy,Negeri Sembilan,2016,p2,19.5
+gdp,growth_yoy,Negeri Sembilan,2016,p3,2.9
+gdp,growth_yoy,Negeri Sembilan,2016,p4,9.5
+gdp,growth_yoy,Negeri Sembilan,2016,p5,5.4
+gdp,growth_yoy,Negeri Sembilan,2016,p6,15.3
+gdp,growth_yoy,Pahang,2016,p0,2.9
+gdp,growth_yoy,Pahang,2016,p1,-4.0
+gdp,growth_yoy,Pahang,2016,p2,-33.0
+gdp,growth_yoy,Pahang,2016,p3,3.9
+gdp,growth_yoy,Pahang,2016,p4,29.5
+gdp,growth_yoy,Pahang,2016,p5,5.4
+gdp,growth_yoy,Pahang,2016,p6,25.7
+gdp,growth_yoy,Perak,2016,p0,4.4
+gdp,growth_yoy,Perak,2016,p1,-1.9
+gdp,growth_yoy,Perak,2016,p2,16.8
+gdp,growth_yoy,Perak,2016,p3,5.0
+gdp,growth_yoy,Perak,2016,p4,8.0
+gdp,growth_yoy,Perak,2016,p5,5.5
+gdp,growth_yoy,Perak,2016,p6,27.2
+gdp,growth_yoy,Perlis,2016,p0,4.0
+gdp,growth_yoy,Perlis,2016,p1,3.4
+gdp,growth_yoy,Perlis,2016,p2,-10.5
+gdp,growth_yoy,Perlis,2016,p3,-2.1
+gdp,growth_yoy,Perlis,2016,p4,9.7
+gdp,growth_yoy,Perlis,2016,p5,4.8
+gdp,growth_yoy,Perlis,2016,p6,7.7
+gdp,growth_yoy,Pulau Pinang,2016,p0,5.6
+gdp,growth_yoy,Pulau Pinang,2016,p1,-4.6
+gdp,growth_yoy,Pulau Pinang,2016,p2,9.0
+gdp,growth_yoy,Pulau Pinang,2016,p3,5.4
+gdp,growth_yoy,Pulau Pinang,2016,p4,10.0
+gdp,growth_yoy,Pulau Pinang,2016,p5,5.8
+gdp,growth_yoy,Pulau Pinang,2016,p6,13.5
+gdp,growth_yoy,Sabah,2016,p0,5.1
+gdp,growth_yoy,Sabah,2016,p1,-10.5
+gdp,growth_yoy,Sabah,2016,p2,20.8
+gdp,growth_yoy,Sabah,2016,p3,-3.7
+gdp,growth_yoy,Sabah,2016,p4,-3.6
+gdp,growth_yoy,Sabah,2016,p5,5.7
+gdp,growth_yoy,Sabah,2016,p6,5.7
+gdp,growth_yoy,Sarawak,2016,p0,2.4
+gdp,growth_yoy,Sarawak,2016,p1,-2.1
+gdp,growth_yoy,Sarawak,2016,p2,-2.0
+gdp,growth_yoy,Sarawak,2016,p3,4.5
+gdp,growth_yoy,Sarawak,2016,p4,-5.4
+gdp,growth_yoy,Sarawak,2016,p5,6.8
+gdp,growth_yoy,Sarawak,2016,p6,10.4
+gdp,growth_yoy,Selangor,2016,p0,4.8
+gdp,growth_yoy,Selangor,2016,p1,-5.0
+gdp,growth_yoy,Selangor,2016,p2,29.0
+gdp,growth_yoy,Selangor,2016,p3,4.2
+gdp,growth_yoy,Selangor,2016,p4,-2.6
+gdp,growth_yoy,Selangor,2016,p5,6.0
+gdp,growth_yoy,Selangor,2016,p6,5.3
+gdp,growth_yoy,Terengganu,2016,p0,3.2
+gdp,growth_yoy,Terengganu,2016,p1,-3.0
+gdp,growth_yoy,Terengganu,2016,p2,9.4
+gdp,growth_yoy,Terengganu,2016,p3,7.3
+gdp,growth_yoy,Terengganu,2016,p4,1.8
+gdp,growth_yoy,Terengganu,2016,p5,1.5
+gdp,growth_yoy,Terengganu,2016,p6,2.0
+gdp,growth_yoy,Johor,2017,p0,5.9
+gdp,growth_yoy,Johor,2017,p1,7.6
+gdp,growth_yoy,Johor,2017,p2,15.1
+gdp,growth_yoy,Johor,2017,p3,6.9
+gdp,growth_yoy,Johor,2017,p4,-6.4
+gdp,growth_yoy,Johor,2017,p5,6.6
+gdp,growth_yoy,Johor,2017,p6,8.6
+gdp,growth_yoy,Kedah,2017,p0,4.6
+gdp,growth_yoy,Kedah,2017,p1,5.0
+gdp,growth_yoy,Kedah,2017,p2,14.5
+gdp,growth_yoy,Kedah,2017,p3,4.3
+gdp,growth_yoy,Kedah,2017,p4,-7.0
+gdp,growth_yoy,Kedah,2017,p5,5.3
+gdp,growth_yoy,Kedah,2017,p6,-4.8
+gdp,growth_yoy,Kelantan,2017,p0,4.6
+gdp,growth_yoy,Kelantan,2017,p1,3.6
+gdp,growth_yoy,Kelantan,2017,p2,16.7
+gdp,growth_yoy,Kelantan,2017,p3,9.0
+gdp,growth_yoy,Kelantan,2017,p4,-9.5
+gdp,growth_yoy,Kelantan,2017,p5,4.9
+gdp,growth_yoy,Kelantan,2017,p6,6.2
+gdp,growth_yoy,Melaka,2017,p0,8.3
+gdp,growth_yoy,Melaka,2017,p1,7.3
+gdp,growth_yoy,Melaka,2017,p2,7.6
+gdp,growth_yoy,Melaka,2017,p3,6.8
+gdp,growth_yoy,Melaka,2017,p4,72.4
+gdp,growth_yoy,Melaka,2017,p5,5.4
+gdp,growth_yoy,Melaka,2017,p6,183.6
+gdp,growth_yoy,Negeri Sembilan,2017,p0,4.9
+gdp,growth_yoy,Negeri Sembilan,2017,p1,8.7
+gdp,growth_yoy,Negeri Sembilan,2017,p2,9.8
+gdp,growth_yoy,Negeri Sembilan,2017,p3,3.2
+gdp,growth_yoy,Negeri Sembilan,2017,p4,17.0
+gdp,growth_yoy,Negeri Sembilan,2017,p5,4.7
+gdp,growth_yoy,Negeri Sembilan,2017,p6,5.3
+gdp,growth_yoy,Pahang,2017,p0,7.3
+gdp,growth_yoy,Pahang,2017,p1,9.5
+gdp,growth_yoy,Pahang,2017,p2,-19.3
+gdp,growth_yoy,Pahang,2017,p3,6.6
+gdp,growth_yoy,Pahang,2017,p4,18.5
+gdp,growth_yoy,Pahang,2017,p5,6.1
+gdp,growth_yoy,Pahang,2017,p6,76.0
+gdp,growth_yoy,Perak,2017,p0,5.1
+gdp,growth_yoy,Perak,2017,p1,7.8
+gdp,growth_yoy,Perak,2017,p2,5.9
+gdp,growth_yoy,Perak,2017,p3,8.0
+gdp,growth_yoy,Perak,2017,p4,-24.2
+gdp,growth_yoy,Perak,2017,p5,5.6
+gdp,growth_yoy,Perak,2017,p6,33.7
+gdp,growth_yoy,Perlis,2017,p0,2.2
+gdp,growth_yoy,Perlis,2017,p1,4.1
+gdp,growth_yoy,Perlis,2017,p2,8.3
+gdp,growth_yoy,Perlis,2017,p3,2.3
+gdp,growth_yoy,Perlis,2017,p4,-42.8
+gdp,growth_yoy,Perlis,2017,p5,4.0
+gdp,growth_yoy,Perlis,2017,p6,10.4
+gdp,growth_yoy,Pulau Pinang,2017,p0,5.2
+gdp,growth_yoy,Pulau Pinang,2017,p1,2.3
+gdp,growth_yoy,Pulau Pinang,2017,p2,6.2
+gdp,growth_yoy,Pulau Pinang,2017,p3,5.7
+gdp,growth_yoy,Pulau Pinang,2017,p4,-9.9
+gdp,growth_yoy,Pulau Pinang,2017,p5,5.6
+gdp,growth_yoy,Pulau Pinang,2017,p6,25.9
+gdp,growth_yoy,Sabah,2017,p0,8.1
+gdp,growth_yoy,Sabah,2017,p1,4.7
+gdp,growth_yoy,Sabah,2017,p2,15.7
+gdp,growth_yoy,Sabah,2017,p3,5.4
+gdp,growth_yoy,Sabah,2017,p4,-1.5
+gdp,growth_yoy,Sabah,2017,p5,5.5
+gdp,growth_yoy,Sabah,2017,p6,16.6
+gdp,growth_yoy,Sarawak,2017,p0,4.5
+gdp,growth_yoy,Sarawak,2017,p1,0.6
+gdp,growth_yoy,Sarawak,2017,p2,3.3
+gdp,growth_yoy,Sarawak,2017,p3,3.7
+gdp,growth_yoy,Sarawak,2017,p4,19.8
+gdp,growth_yoy,Sarawak,2017,p5,6.2
+gdp,growth_yoy,Sarawak,2017,p6,16.6
+gdp,growth_yoy,Selangor,2017,p0,7.2
+gdp,growth_yoy,Selangor,2017,p1,11.5
+gdp,growth_yoy,Selangor,2017,p2,7.6
+gdp,growth_yoy,Selangor,2017,p3,7.9
+gdp,growth_yoy,Selangor,2017,p4,8.2
+gdp,growth_yoy,Selangor,2017,p5,7.0
+gdp,growth_yoy,Selangor,2017,p6,1.3
+gdp,growth_yoy,Terengganu,2017,p0,5.7
+gdp,growth_yoy,Terengganu,2017,p1,9.0
+gdp,growth_yoy,Terengganu,2017,p2,9.1
+gdp,growth_yoy,Terengganu,2017,p3,3.9
+gdp,growth_yoy,Terengganu,2017,p4,38.7
+gdp,growth_yoy,Terengganu,2017,p5,4.4
+gdp,growth_yoy,Terengganu,2017,p6,110.7
+gdp,growth_yoy,Johor,2018,p0,5.7
+gdp,growth_yoy,Johor,2018,p1,0.5
+gdp,growth_yoy,Johor,2018,p2,8.5
+gdp,growth_yoy,Johor,2018,p3,5.1
+gdp,growth_yoy,Johor,2018,p4,9.6
+gdp,growth_yoy,Johor,2018,p5,7.3
+gdp,growth_yoy,Johor,2018,p6,-10.3
+gdp,growth_yoy,Kedah,2018,p0,4.0
+gdp,growth_yoy,Kedah,2018,p1,0.1
+gdp,growth_yoy,Kedah,2018,p2,4.9
+gdp,growth_yoy,Kedah,2018,p3,3.0
+gdp,growth_yoy,Kedah,2018,p4,8.7
+gdp,growth_yoy,Kedah,2018,p5,5.4
+gdp,growth_yoy,Kedah,2018,p6,-8.4
+gdp,growth_yoy,Kelantan,2018,p0,2.7
+gdp,growth_yoy,Kelantan,2018,p1,-0.8
+gdp,growth_yoy,Kelantan,2018,p2,19.7
+gdp,growth_yoy,Kelantan,2018,p3,0.3
+gdp,growth_yoy,Kelantan,2018,p4,-37.7
+gdp,growth_yoy,Kelantan,2018,p5,5.2
+gdp,growth_yoy,Kelantan,2018,p6,-1.6
+gdp,growth_yoy,Melaka,2018,p0,3.8
+gdp,growth_yoy,Melaka,2018,p1,-1.2
+gdp,growth_yoy,Melaka,2018,p2,9.5
+gdp,growth_yoy,Melaka,2018,p3,4.6
+gdp,growth_yoy,Melaka,2018,p4,-13.1
+gdp,growth_yoy,Melaka,2018,p5,6.0
+gdp,growth_yoy,Melaka,2018,p6,-4.6
+gdp,growth_yoy,Negeri Sembilan,2018,p0,4.3
+gdp,growth_yoy,Negeri Sembilan,2018,p1,0.1
+gdp,growth_yoy,Negeri Sembilan,2018,p2,3.0
+gdp,growth_yoy,Negeri Sembilan,2018,p3,3.3
+gdp,growth_yoy,Negeri Sembilan,2018,p4,11.6
+gdp,growth_yoy,Negeri Sembilan,2018,p5,5.8
+gdp,growth_yoy,Negeri Sembilan,2018,p6,-9.5
+gdp,growth_yoy,Pahang,2018,p0,3.1
+gdp,growth_yoy,Pahang,2018,p1,1.3
+gdp,growth_yoy,Pahang,2018,p2,-0.6
+gdp,growth_yoy,Pahang,2018,p3,5.8
+gdp,growth_yoy,Pahang,2018,p4,-25.7
+gdp,growth_yoy,Pahang,2018,p5,6.5
+gdp,growth_yoy,Pahang,2018,p6,-19.2
+gdp,growth_yoy,Perak,2018,p0,5.3
+gdp,growth_yoy,Perak,2018,p1,0.5
+gdp,growth_yoy,Perak,2018,p2,5.1
+gdp,growth_yoy,Perak,2018,p3,4.2
+gdp,growth_yoy,Perak,2018,p4,10.6
+gdp,growth_yoy,Perak,2018,p5,6.7
+gdp,growth_yoy,Perak,2018,p6,-13.8
+gdp,growth_yoy,Perlis,2018,p0,3.3
+gdp,growth_yoy,Perlis,2018,p1,0.9
+gdp,growth_yoy,Perlis,2018,p2,6.1
+gdp,growth_yoy,Perlis,2018,p3,1.5
+gdp,growth_yoy,Perlis,2018,p4,21.5
+gdp,growth_yoy,Perlis,2018,p5,4.3
+gdp,growth_yoy,Perlis,2018,p6,-12.3
+gdp,growth_yoy,Pulau Pinang,2018,p0,5.1
+gdp,growth_yoy,Pulau Pinang,2018,p1,-3.2
+gdp,growth_yoy,Pulau Pinang,2018,p2,8.7
+gdp,growth_yoy,Pulau Pinang,2018,p3,5.4
+gdp,growth_yoy,Pulau Pinang,2018,p4,-2.6
+gdp,growth_yoy,Pulau Pinang,2018,p5,6.1
+gdp,growth_yoy,Pulau Pinang,2018,p6,-10.5
+gdp,growth_yoy,Sabah,2018,p0,1.5
+gdp,growth_yoy,Sabah,2018,p1,-0.3
+gdp,growth_yoy,Sabah,2018,p2,-5.7
+gdp,growth_yoy,Sabah,2018,p3,2.4
+gdp,growth_yoy,Sabah,2018,p4,25.7
+gdp,growth_yoy,Sabah,2018,p5,5.6
+gdp,growth_yoy,Sabah,2018,p6,-7.1
+gdp,growth_yoy,Sarawak,2018,p0,2.2
+gdp,growth_yoy,Sarawak,2018,p1,-0.7
+gdp,growth_yoy,Sarawak,2018,p2,-1.9
+gdp,growth_yoy,Sarawak,2018,p3,2.2
+gdp,growth_yoy,Sarawak,2018,p4,1.1
+gdp,growth_yoy,Sarawak,2018,p5,6.4
+gdp,growth_yoy,Sarawak,2018,p6,-8.7
+gdp,growth_yoy,Selangor,2018,p0,7.0
+gdp,growth_yoy,Selangor,2018,p1,5.0
+gdp,growth_yoy,Selangor,2018,p2,6.6
+gdp,growth_yoy,Selangor,2018,p3,7.3
+gdp,growth_yoy,Selangor,2018,p4,6.1
+gdp,growth_yoy,Selangor,2018,p5,7.7
+gdp,growth_yoy,Selangor,2018,p6,-9.0
+gdp,growth_yoy,Terengganu,2018,p0,2.5
+gdp,growth_yoy,Terengganu,2018,p1,-2.5
+gdp,growth_yoy,Terengganu,2018,p2,5.4
+gdp,growth_yoy,Terengganu,2018,p3,3.7
+gdp,growth_yoy,Terengganu,2018,p4,-9.0
+gdp,growth_yoy,Terengganu,2018,p5,3.6
+gdp,growth_yoy,Terengganu,2018,p6,-38.9
+gdp,growth_yoy,Johor,2019,p0,2.8
+gdp,growth_yoy,Johor,2019,p1,1.0
+gdp,growth_yoy,Johor,2019,p2,14.3
+gdp,growth_yoy,Johor,2019,p3,4.7
+gdp,growth_yoy,Johor,2019,p4,-27.3
+gdp,growth_yoy,Johor,2019,p5,6.5
+gdp,growth_yoy,Johor,2019,p6,-3.8
+gdp,growth_yoy,Kedah,2019,p0,4.5
+gdp,growth_yoy,Kedah,2019,p1,3.3
+gdp,growth_yoy,Kedah,2019,p2,9.1
+gdp,growth_yoy,Kedah,2019,p3,4.7
+gdp,growth_yoy,Kedah,2019,p4,8.1
+gdp,growth_yoy,Kedah,2019,p5,4.9
+gdp,growth_yoy,Kedah,2019,p6,-20.3
+gdp,growth_yoy,Kelantan,2019,p0,5.5
+gdp,growth_yoy,Kelantan,2019,p1,7.1
+gdp,growth_yoy,Kelantan,2019,p2,15.9
+gdp,growth_yoy,Kelantan,2019,p3,1.5
+gdp,growth_yoy,Kelantan,2019,p4,18.1
+gdp,growth_yoy,Kelantan,2019,p5,4.9
+gdp,growth_yoy,Kelantan,2019,p6,15.0
+gdp,growth_yoy,Melaka,2019,p0,2.9
+gdp,growth_yoy,Melaka,2019,p1,-2.9
+gdp,growth_yoy,Melaka,2019,p2,9.6
+gdp,growth_yoy,Melaka,2019,p3,2.5
+gdp,growth_yoy,Melaka,2019,p4,-9.2
+gdp,growth_yoy,Melaka,2019,p5,6.0
+gdp,growth_yoy,Melaka,2019,p6,-66.5
+gdp,growth_yoy,Negeri Sembilan,2019,p0,5.1
+gdp,growth_yoy,Negeri Sembilan,2019,p1,7.0
+gdp,growth_yoy,Negeri Sembilan,2019,p2,5.4
+gdp,growth_yoy,Negeri Sembilan,2019,p3,2.5
+gdp,growth_yoy,Negeri Sembilan,2019,p4,-3.8
+gdp,growth_yoy,Negeri Sembilan,2019,p5,8.6
+gdp,growth_yoy,Negeri Sembilan,2019,p6,-18.6
+gdp,growth_yoy,Pahang,2019,p0,3.8
+gdp,growth_yoy,Pahang,2019,p1,3.5
+gdp,growth_yoy,Pahang,2019,p2,16.2
+gdp,growth_yoy,Pahang,2019,p3,4.7
+gdp,growth_yoy,Pahang,2019,p4,-28.0
+gdp,growth_yoy,Pahang,2019,p5,6.2
+gdp,growth_yoy,Pahang,2019,p6,-53.7
+gdp,growth_yoy,Perak,2019,p0,4.1
+gdp,growth_yoy,Perak,2019,p1,2.9
+gdp,growth_yoy,Perak,2019,p2,9.5
+gdp,growth_yoy,Perak,2019,p3,3.5
+gdp,growth_yoy,Perak,2019,p4,6.6
+gdp,growth_yoy,Perak,2019,p5,4.5
+gdp,growth_yoy,Perak,2019,p6,-70.4
+gdp,growth_yoy,Perlis,2019,p0,4.5
+gdp,growth_yoy,Perlis,2019,p1,5.8
+gdp,growth_yoy,Perlis,2019,p2,2.3
+gdp,growth_yoy,Perlis,2019,p3,1.0
+gdp,growth_yoy,Perlis,2019,p4,13.2
+gdp,growth_yoy,Perlis,2019,p5,5.0
+gdp,growth_yoy,Perlis,2019,p6,-26.7
+gdp,growth_yoy,Pulau Pinang,2019,p0,3.7
+gdp,growth_yoy,Pulau Pinang,2019,p1,5.0
+gdp,growth_yoy,Pulau Pinang,2019,p2,9.6
+gdp,growth_yoy,Pulau Pinang,2019,p3,2.7
+gdp,growth_yoy,Pulau Pinang,2019,p4,0.9
+gdp,growth_yoy,Pulau Pinang,2019,p5,5.5
+gdp,growth_yoy,Pulau Pinang,2019,p6,-33.4
+gdp,growth_yoy,Sabah,2019,p0,0.7
+gdp,growth_yoy,Sabah,2019,p1,-0.8
+gdp,growth_yoy,Sabah,2019,p2,-5.2
+gdp,growth_yoy,Sabah,2019,p3,-0.6
+gdp,growth_yoy,Sabah,2019,p4,6.2
+gdp,growth_yoy,Sabah,2019,p5,5.4
+gdp,growth_yoy,Sabah,2019,p6,-42.7
+gdp,growth_yoy,Sarawak,2019,p0,2.8
+gdp,growth_yoy,Sarawak,2019,p1,-0.2
+gdp,growth_yoy,Sarawak,2019,p2,1.3
+gdp,growth_yoy,Sarawak,2019,p3,2.9
+gdp,growth_yoy,Sarawak,2019,p4,1.7
+gdp,growth_yoy,Sarawak,2019,p5,5.3
+gdp,growth_yoy,Sarawak,2019,p6,-33.0
+gdp,growth_yoy,Selangor,2019,p0,6.7
+gdp,growth_yoy,Selangor,2019,p1,3.8
+gdp,growth_yoy,Selangor,2019,p2,16.5
+gdp,growth_yoy,Selangor,2019,p3,5.3
+gdp,growth_yoy,Selangor,2019,p4,10.8
+gdp,growth_yoy,Selangor,2019,p5,7.0
+gdp,growth_yoy,Selangor,2019,p6,8.2
+gdp,growth_yoy,Terengganu,2019,p0,3.3
+gdp,growth_yoy,Terengganu,2019,p1,5.9
+gdp,growth_yoy,Terengganu,2019,p2,9.7
+gdp,growth_yoy,Terengganu,2019,p3,0.3
+gdp,growth_yoy,Terengganu,2019,p4,0.4
+gdp,growth_yoy,Terengganu,2019,p5,5.6
+gdp,growth_yoy,Terengganu,2019,p6,-75.1
+gdp,growth_yoy,Johor,2020,p0,-4.6
+gdp,growth_yoy,Johor,2020,p1,2.8
+gdp,growth_yoy,Johor,2020,p2,-19.1
+gdp,growth_yoy,Johor,2020,p3,-3.7
+gdp,growth_yoy,Johor,2020,p4,-37.7
+gdp,growth_yoy,Johor,2020,p5,-3.2
+gdp,growth_yoy,Johor,2020,p6,-17.5
+gdp,growth_yoy,Kedah,2020,p0,-1.7
+gdp,growth_yoy,Kedah,2020,p1,-2.3
+gdp,growth_yoy,Kedah,2020,p2,-10.7
+gdp,growth_yoy,Kedah,2020,p3,1.4
+gdp,growth_yoy,Kedah,2020,p4,2.0
+gdp,growth_yoy,Kedah,2020,p5,-3.4
+gdp,growth_yoy,Kedah,2020,p6,10.7
+gdp,growth_yoy,Kelantan,2020,p0,-1.1
+gdp,growth_yoy,Kelantan,2020,p1,0.1
+gdp,growth_yoy,Kelantan,2020,p2,-18.0
+gdp,growth_yoy,Kelantan,2020,p3,-5.1
+gdp,growth_yoy,Kelantan,2020,p4,3.5
+gdp,growth_yoy,Kelantan,2020,p5,-0.9
+gdp,growth_yoy,Kelantan,2020,p6,-20.4
+gdp,growth_yoy,Melaka,2020,p0,-5.9
+gdp,growth_yoy,Melaka,2020,p1,3.4
+gdp,growth_yoy,Melaka,2020,p2,-12.7
+gdp,growth_yoy,Melaka,2020,p3,-8.5
+gdp,growth_yoy,Melaka,2020,p4,-26.9
+gdp,growth_yoy,Melaka,2020,p5,-4.5
+gdp,growth_yoy,Melaka,2020,p6,67.1
+gdp,growth_yoy,Negeri Sembilan,2020,p0,-3.5
+gdp,growth_yoy,Negeri Sembilan,2020,p1,-6.7
+gdp,growth_yoy,Negeri Sembilan,2020,p2,-15.3
+gdp,growth_yoy,Negeri Sembilan,2020,p3,-4.9
+gdp,growth_yoy,Negeri Sembilan,2020,p4,-25.6
+gdp,growth_yoy,Negeri Sembilan,2020,p5,-0.9
+gdp,growth_yoy,Negeri Sembilan,2020,p6,18.3
+gdp,growth_yoy,Pahang,2020,p0,-6.1
+gdp,growth_yoy,Pahang,2020,p1,1.2
+gdp,growth_yoy,Pahang,2020,p2,-25.1
+gdp,growth_yoy,Pahang,2020,p3,-4.1
+gdp,growth_yoy,Pahang,2020,p4,-21.7
+gdp,growth_yoy,Pahang,2020,p5,-8.7
+gdp,growth_yoy,Pahang,2020,p6,36.9
+gdp,growth_yoy,Perak,2020,p0,-2.3
+gdp,growth_yoy,Perak,2020,p1,1.0
+gdp,growth_yoy,Perak,2020,p2,-14.4
+gdp,growth_yoy,Perak,2020,p3,3.5
+gdp,growth_yoy,Perak,2020,p4,-17.4
+gdp,growth_yoy,Perak,2020,p5,-3.8
+gdp,growth_yoy,Perak,2020,p6,62.1
+gdp,growth_yoy,Perlis,2020,p0,-6.0
+gdp,growth_yoy,Perlis,2020,p1,-18.5
+gdp,growth_yoy,Perlis,2020,p2,-9.8
+gdp,growth_yoy,Perlis,2020,p3,-5.6
+gdp,growth_yoy,Perlis,2020,p4,-9.6
+gdp,growth_yoy,Perlis,2020,p5,-1.0
+gdp,growth_yoy,Perlis,2020,p6,-44.0
+gdp,growth_yoy,Pulau Pinang,2020,p0,-2.1
+gdp,growth_yoy,Pulau Pinang,2020,p1,-0.9
+gdp,growth_yoy,Pulau Pinang,2020,p2,-18.8
+gdp,growth_yoy,Pulau Pinang,2020,p3,2.8
+gdp,growth_yoy,Pulau Pinang,2020,p4,-15.5
+gdp,growth_yoy,Pulau Pinang,2020,p5,-5.5
+gdp,growth_yoy,Pulau Pinang,2020,p6,9.4
+gdp,growth_yoy,Sabah,2020,p0,-9.1
+gdp,growth_yoy,Sabah,2020,p1,-6.7
+gdp,growth_yoy,Sabah,2020,p2,-12.3
+gdp,growth_yoy,Sabah,2020,p3,-6.6
+gdp,growth_yoy,Sabah,2020,p4,-29.1
+gdp,growth_yoy,Sabah,2020,p5,-7.2
+gdp,growth_yoy,Sabah,2020,p6,43.9
+gdp,growth_yoy,Sarawak,2020,p0,-6.7
+gdp,growth_yoy,Sarawak,2020,p1,-10.1
+gdp,growth_yoy,Sarawak,2020,p2,-4.7
+gdp,growth_yoy,Sarawak,2020,p3,-8.7
+gdp,growth_yoy,Sarawak,2020,p4,-8.8
+gdp,growth_yoy,Sarawak,2020,p5,-5.3
+gdp,growth_yoy,Sarawak,2020,p6,21.8
+gdp,growth_yoy,Selangor,2020,p0,-5.3
+gdp,growth_yoy,Selangor,2020,p1,0.3
+gdp,growth_yoy,Selangor,2020,p2,-12.1
+gdp,growth_yoy,Selangor,2020,p3,-0.9
+gdp,growth_yoy,Selangor,2020,p4,-9.7
+gdp,growth_yoy,Selangor,2020,p5,-6.6
+gdp,growth_yoy,Selangor,2020,p6,-12.5
+gdp,growth_yoy,Terengganu,2020,p0,-5.6
+gdp,growth_yoy,Terengganu,2020,p1,-3.8
+gdp,growth_yoy,Terengganu,2020,p2,-12.5
+gdp,growth_yoy,Terengganu,2020,p3,-9.4
+gdp,growth_yoy,Terengganu,2020,p4,-7.3
+gdp,growth_yoy,Terengganu,2020,p5,-3.1
+gdp,growth_yoy,Terengganu,2020,p6,92.5
+gdp,growth_yoy,Johor,2021,p0,2.5
+gdp,growth_yoy,Johor,2021,p1,0.2
+gdp,growth_yoy,Johor,2021,p2,-10.7
+gdp,growth_yoy,Johor,2021,p3,5.4
+gdp,growth_yoy,Johor,2021,p4,-18.1
+gdp,growth_yoy,Johor,2021,p5,2.9
+gdp,growth_yoy,Johor,2021,p6,-4.4
+gdp,growth_yoy,Kedah,2021,p0,3.2
+gdp,growth_yoy,Kedah,2021,p1,2.7
+gdp,growth_yoy,Kedah,2021,p2,-7.8
+gdp,growth_yoy,Kedah,2021,p3,6.2
+gdp,growth_yoy,Kedah,2021,p4,-8.4
+gdp,growth_yoy,Kedah,2021,p5,1.9
+gdp,growth_yoy,Kedah,2021,p6,30.8
+gdp,growth_yoy,Kelantan,2021,p0,2.4
+gdp,growth_yoy,Kelantan,2021,p1,0.9
+gdp,growth_yoy,Kelantan,2021,p2,3.1
+gdp,growth_yoy,Kelantan,2021,p3,2.1
+gdp,growth_yoy,Kelantan,2021,p4,1.1
+gdp,growth_yoy,Kelantan,2021,p5,2.8
+gdp,growth_yoy,Kelantan,2021,p6,39.8
+gdp,growth_yoy,Melaka,2021,p0,2.1
+gdp,growth_yoy,Melaka,2021,p1,-1.4
+gdp,growth_yoy,Melaka,2021,p2,-6.6
+gdp,growth_yoy,Melaka,2021,p3,3.3
+gdp,growth_yoy,Melaka,2021,p4,-9.6
+gdp,growth_yoy,Melaka,2021,p5,2.7
+gdp,growth_yoy,Melaka,2021,p6,-43.1
+gdp,growth_yoy,Negeri Sembilan,2021,p0,3.1
+gdp,growth_yoy,Negeri Sembilan,2021,p1,-0.5
+gdp,growth_yoy,Negeri Sembilan,2021,p2,-6.7
+gdp,growth_yoy,Negeri Sembilan,2021,p3,7.2
+gdp,growth_yoy,Negeri Sembilan,2021,p4,-0.4
+gdp,growth_yoy,Negeri Sembilan,2021,p5,2.3
+gdp,growth_yoy,Negeri Sembilan,2021,p6,-29.5
+gdp,growth_yoy,Pahang,2021,p0,1.0
+gdp,growth_yoy,Pahang,2021,p1,0.0
+gdp,growth_yoy,Pahang,2021,p2,-17.3
+gdp,growth_yoy,Pahang,2021,p3,6.1
+gdp,growth_yoy,Pahang,2021,p4,18.4
+gdp,growth_yoy,Pahang,2021,p5,-1.1
+gdp,growth_yoy,Pahang,2021,p6,-32.5
+gdp,growth_yoy,Perak,2021,p0,3.6
+gdp,growth_yoy,Perak,2021,p1,3.0
+gdp,growth_yoy,Perak,2021,p2,-7.0
+gdp,growth_yoy,Perak,2021,p3,9.2
+gdp,growth_yoy,Perak,2021,p4,-6.7
+gdp,growth_yoy,Perak,2021,p5,2.6
+gdp,growth_yoy,Perak,2021,p6,-32.0
+gdp,growth_yoy,Perlis,2021,p0,1.4
+gdp,growth_yoy,Perlis,2021,p1,-5.9
+gdp,growth_yoy,Perlis,2021,p2,-5.0
+gdp,growth_yoy,Perlis,2021,p3,5.4
+gdp,growth_yoy,Perlis,2021,p4,0.1
+gdp,growth_yoy,Perlis,2021,p5,2.2
+gdp,growth_yoy,Perlis,2021,p6,89.0
+gdp,growth_yoy,Pulau Pinang,2021,p0,6.9
+gdp,growth_yoy,Pulau Pinang,2021,p1,-2.4
+gdp,growth_yoy,Pulau Pinang,2021,p2,-6.6
+gdp,growth_yoy,Pulau Pinang,2021,p3,12.4
+gdp,growth_yoy,Pulau Pinang,2021,p4,12.9
+gdp,growth_yoy,Pulau Pinang,2021,p5,2.4
+gdp,growth_yoy,Pulau Pinang,2021,p6,-5.8
+gdp,growth_yoy,Sabah,2021,p0,1.5
+gdp,growth_yoy,Sabah,2021,p1,-2.2
+gdp,growth_yoy,Sabah,2021,p2,3.2
+gdp,growth_yoy,Sabah,2021,p3,-1.8
+gdp,growth_yoy,Sabah,2021,p4,7.8
+gdp,growth_yoy,Sabah,2021,p5,2.1
+gdp,growth_yoy,Sabah,2021,p6,-11.1
+gdp,growth_yoy,Sarawak,2021,p0,3.2
+gdp,growth_yoy,Sarawak,2021,p1,-3.0
+gdp,growth_yoy,Sarawak,2021,p2,-2.5
+gdp,growth_yoy,Sarawak,2021,p3,11.0
+gdp,growth_yoy,Sarawak,2021,p4,10.0
+gdp,growth_yoy,Sarawak,2021,p5,2.5
+gdp,growth_yoy,Sarawak,2021,p6,-8.4
+gdp,growth_yoy,Selangor,2021,p0,5.3
+gdp,growth_yoy,Selangor,2021,p1,4.9
+gdp,growth_yoy,Selangor,2021,p2,-6.3
+gdp,growth_yoy,Selangor,2021,p3,13.0
+gdp,growth_yoy,Selangor,2021,p4,-6.4
+gdp,growth_yoy,Selangor,2021,p5,2.6
+gdp,growth_yoy,Selangor,2021,p6,8.9
+gdp,growth_yoy,Terengganu,2021,p0,3.7
+gdp,growth_yoy,Terengganu,2021,p1,-5.2
+gdp,growth_yoy,Terengganu,2021,p2,1.0
+gdp,growth_yoy,Terengganu,2021,p3,9.5
+gdp,growth_yoy,Terengganu,2021,p4,2.3
+gdp,growth_yoy,Terengganu,2021,p5,1.4
+gdp,growth_yoy,Terengganu,2021,p6,-47.9
+gdp,growth_yoy,Johor,2022,p0,8.5
+gdp,growth_yoy,Johor,2022,p1,3.1
+gdp,growth_yoy,Johor,2022,p2,10.5
+gdp,growth_yoy,Johor,2022,p3,5.5
+gdp,growth_yoy,Johor,2022,p4,15.9
+gdp,growth_yoy,Johor,2022,p5,11.0
+gdp,growth_yoy,Johor,2022,p6,20.8
+gdp,growth_yoy,Kedah,2022,p0,7.3
+gdp,growth_yoy,Kedah,2022,p1,0.3
+gdp,growth_yoy,Kedah,2022,p2,10.8
+gdp,growth_yoy,Kedah,2022,p3,8.1
+gdp,growth_yoy,Kedah,2022,p4,18.3
+gdp,growth_yoy,Kedah,2022,p5,8.0
+gdp,growth_yoy,Kedah,2022,p6,7.7
+gdp,growth_yoy,Kelantan,2022,p0,4.5
+gdp,growth_yoy,Kelantan,2022,p1,-3.9
+gdp,growth_yoy,Kelantan,2022,p2,11.4
+gdp,growth_yoy,Kelantan,2022,p3,3.1
+gdp,growth_yoy,Kelantan,2022,p4,19.7
+gdp,growth_yoy,Kelantan,2022,p5,6.8
+gdp,growth_yoy,Kelantan,2022,p6,36.7
+gdp,growth_yoy,Melaka,2022,p0,8.9
+gdp,growth_yoy,Melaka,2022,p1,0.6
+gdp,growth_yoy,Melaka,2022,p2,10.5
+gdp,growth_yoy,Melaka,2022,p3,6.8
+gdp,growth_yoy,Melaka,2022,p4,5.1
+gdp,growth_yoy,Melaka,2022,p5,12.4
+gdp,growth_yoy,Melaka,2022,p6,13.2
+gdp,growth_yoy,Negeri Sembilan,2022,p0,6.6
+gdp,growth_yoy,Negeri Sembilan,2022,p1,0.5
+gdp,growth_yoy,Negeri Sembilan,2022,p2,10.9
+gdp,growth_yoy,Negeri Sembilan,2022,p3,8.0
+gdp,growth_yoy,Negeri Sembilan,2022,p4,5.8
+gdp,growth_yoy,Negeri Sembilan,2022,p5,7.8
+gdp,growth_yoy,Negeri Sembilan,2022,p6,-47.8
+gdp,growth_yoy,Pahang,2022,p0,11.4
+gdp,growth_yoy,Pahang,2022,p1,6.8
+gdp,growth_yoy,Pahang,2022,p2,12.8
+gdp,growth_yoy,Pahang,2022,p3,5.8
+gdp,growth_yoy,Pahang,2022,p4,-1.0
+gdp,growth_yoy,Pahang,2022,p5,16.9
+gdp,growth_yoy,Pahang,2022,p6,0.8
+gdp,growth_yoy,Perak,2022,p0,4.6
+gdp,growth_yoy,Perak,2022,p1,-2.6
+gdp,growth_yoy,Perak,2022,p2,11.8
+gdp,growth_yoy,Perak,2022,p3,1.0
+gdp,growth_yoy,Perak,2022,p4,6.1
+gdp,growth_yoy,Perak,2022,p5,7.4
+gdp,growth_yoy,Perak,2022,p6,48.0
+gdp,growth_yoy,Perlis,2022,p0,5.9
+gdp,growth_yoy,Perlis,2022,p1,3.4
+gdp,growth_yoy,Perlis,2022,p2,9.9
+gdp,growth_yoy,Perlis,2022,p3,4.5
+gdp,growth_yoy,Perlis,2022,p4,1.1
+gdp,growth_yoy,Perlis,2022,p5,5.6
+gdp,growth_yoy,Perlis,2022,p6,68.4
+gdp,growth_yoy,Pulau Pinang,2022,p0,13.3
+gdp,growth_yoy,Pulau Pinang,2022,p1,4.7
+gdp,growth_yoy,Pulau Pinang,2022,p2,10.7
+gdp,growth_yoy,Pulau Pinang,2022,p3,15.9
+gdp,growth_yoy,Pulau Pinang,2022,p4,7.9
+gdp,growth_yoy,Pulau Pinang,2022,p5,11.5
+gdp,growth_yoy,Pulau Pinang,2022,p6,3.0
+gdp,growth_yoy,Sabah,2022,p0,3.9
+gdp,growth_yoy,Sabah,2022,p1,0.2
+gdp,growth_yoy,Sabah,2022,p2,-0.6
+gdp,growth_yoy,Sabah,2022,p3,-2.5
+gdp,growth_yoy,Sabah,2022,p4,6.2
+gdp,growth_yoy,Sabah,2022,p5,8.5
+gdp,growth_yoy,Sabah,2022,p6,12.6
+gdp,growth_yoy,Sarawak,2022,p0,6.9
+gdp,growth_yoy,Sarawak,2022,p1,1.8
+gdp,growth_yoy,Sarawak,2022,p2,7.3
+gdp,growth_yoy,Sarawak,2022,p3,5.8
+gdp,growth_yoy,Sarawak,2022,p4,4.0
+gdp,growth_yoy,Sarawak,2022,p5,9.3
+gdp,growth_yoy,Sarawak,2022,p6,20.4
+gdp,growth_yoy,Selangor,2022,p0,11.9
+gdp,growth_yoy,Selangor,2022,p1,-0.5
+gdp,growth_yoy,Selangor,2022,p2,12.6
+gdp,growth_yoy,Selangor,2022,p3,9.0
+gdp,growth_yoy,Selangor,2022,p4,4.2
+gdp,growth_yoy,Selangor,2022,p5,13.6
+gdp,growth_yoy,Selangor,2022,p6,32.1
+gdp,growth_yoy,Terengganu,2022,p0,6.0
+gdp,growth_yoy,Terengganu,2022,p1,-3.3
+gdp,growth_yoy,Terengganu,2022,p2,11.0
+gdp,growth_yoy,Terengganu,2022,p3,8.3
+gdp,growth_yoy,Terengganu,2022,p4,3.4
+gdp,growth_yoy,Terengganu,2022,p5,6.0
+gdp,growth_yoy,Terengganu,2022,p6,-48.1
+gdp,growth_yoy,Johor,2023,p0,4.5
+gdp,growth_yoy,Johor,2023,p1,-0.6
+gdp,growth_yoy,Johor,2023,p2,6.7
+gdp,growth_yoy,Johor,2023,p3,2.8
+gdp,growth_yoy,Johor,2023,p4,12.9
+gdp,growth_yoy,Johor,2023,p5,5.9
+gdp,growth_yoy,Johor,2023,p6,10.8
+gdp,growth_yoy,Kedah,2023,p0,1.8
+gdp,growth_yoy,Kedah,2023,p1,-3.2
+gdp,growth_yoy,Kedah,2023,p2,6.8
+gdp,growth_yoy,Kedah,2023,p3,-3.2
+gdp,growth_yoy,Kedah,2023,p4,32.7
+gdp,growth_yoy,Kedah,2023,p5,4.4
+gdp,growth_yoy,Kedah,2023,p6,-13.2
+gdp,growth_yoy,Kelantan,2023,p0,2.7
+gdp,growth_yoy,Kelantan,2023,p1,-0.5
+gdp,growth_yoy,Kelantan,2023,p2,8.9
+gdp,growth_yoy,Kelantan,2023,p3,-2.6
+gdp,growth_yoy,Kelantan,2023,p4,-3.0
+gdp,growth_yoy,Kelantan,2023,p5,4.1
+gdp,growth_yoy,Kelantan,2023,p6,-18.3
+gdp,growth_yoy,Melaka,2023,p0,2.8
+gdp,growth_yoy,Melaka,2023,p1,3.6
+gdp,growth_yoy,Melaka,2023,p2,6.8
+gdp,growth_yoy,Melaka,2023,p3,0.3
+gdp,growth_yoy,Melaka,2023,p4,9.8
+gdp,growth_yoy,Melaka,2023,p5,4.3
+gdp,growth_yoy,Melaka,2023,p6,-2.7
+gdp,growth_yoy,Negeri Sembilan,2023,p0,1.9
+gdp,growth_yoy,Negeri Sembilan,2023,p1,-5.7
+gdp,growth_yoy,Negeri Sembilan,2023,p2,9.5
+gdp,growth_yoy,Negeri Sembilan,2023,p3,1.2
+gdp,growth_yoy,Negeri Sembilan,2023,p4,-5.3
+gdp,growth_yoy,Negeri Sembilan,2023,p5,4.7
+gdp,growth_yoy,Negeri Sembilan,2023,p6,-69.4
+gdp,growth_yoy,Pahang,2023,p0,5.3
+gdp,growth_yoy,Pahang,2023,p1,1.8
+gdp,growth_yoy,Pahang,2023,p2,9.9
+gdp,growth_yoy,Pahang,2023,p3,2.1
+gdp,growth_yoy,Pahang,2023,p4,43.4
+gdp,growth_yoy,Pahang,2023,p5,6.2
+gdp,growth_yoy,Pahang,2023,p6,-26.3
+gdp,growth_yoy,Perak,2023,p0,2.8
+gdp,growth_yoy,Perak,2023,p1,2.1
+gdp,growth_yoy,Perak,2023,p2,10.0
+gdp,growth_yoy,Perak,2023,p3,2.2
+gdp,growth_yoy,Perak,2023,p4,-1.0
+gdp,growth_yoy,Perak,2023,p5,3.2
+gdp,growth_yoy,Perak,2023,p6,15.6
+gdp,growth_yoy,Perlis,2023,p0,2.2
+gdp,growth_yoy,Perlis,2023,p1,3.0
+gdp,growth_yoy,Perlis,2023,p2,5.6
+gdp,growth_yoy,Perlis,2023,p3,-1.0
+gdp,growth_yoy,Perlis,2023,p4,1.4
+gdp,growth_yoy,Perlis,2023,p5,2.7
+gdp,growth_yoy,Perlis,2023,p6,-11.1
+gdp,growth_yoy,Pulau Pinang,2023,p0,3.3
+gdp,growth_yoy,Pulau Pinang,2023,p1,5.6
+gdp,growth_yoy,Pulau Pinang,2023,p2,6.9
+gdp,growth_yoy,Pulau Pinang,2023,p3,-0.5
+gdp,growth_yoy,Pulau Pinang,2023,p4,24.1
+gdp,growth_yoy,Pulau Pinang,2023,p5,6.1
+gdp,growth_yoy,Pulau Pinang,2023,p6,2.3
+gdp,growth_yoy,Sabah,2023,p0,1.7
+gdp,growth_yoy,Sabah,2023,p1,0.9
+gdp,growth_yoy,Sabah,2023,p2,-4.5
+gdp,growth_yoy,Sabah,2023,p3,4.8
+gdp,growth_yoy,Sabah,2023,p4,-0.8
+gdp,growth_yoy,Sabah,2023,p5,4.7
+gdp,growth_yoy,Sabah,2023,p6,-2.6
+gdp,growth_yoy,Sarawak,2023,p0,1.5
+gdp,growth_yoy,Sarawak,2023,p1,1.7
+gdp,growth_yoy,Sarawak,2023,p2,-0.1
+gdp,growth_yoy,Sarawak,2023,p3,-3.9
+gdp,growth_yoy,Sarawak,2023,p4,9.6
+gdp,growth_yoy,Sarawak,2023,p5,5.7
+gdp,growth_yoy,Sarawak,2023,p6,-1.9
+gdp,growth_yoy,Selangor,2023,p0,5.6
+gdp,growth_yoy,Selangor,2023,p1,-7.0
+gdp,growth_yoy,Selangor,2023,p2,4.5
+gdp,growth_yoy,Selangor,2023,p3,2.1
+gdp,growth_yoy,Selangor,2023,p4,9.7
+gdp,growth_yoy,Selangor,2023,p5,6.4
+gdp,growth_yoy,Selangor,2023,p6,25.1
+gdp,growth_yoy,Terengganu,2023,p0,2.4
+gdp,growth_yoy,Terengganu,2023,p1,6.4
+gdp,growth_yoy,Terengganu,2023,p2,5.6
+gdp,growth_yoy,Terengganu,2023,p3,0.2
+gdp,growth_yoy,Terengganu,2023,p4,1.9
+gdp,growth_yoy,Terengganu,2023,p5,3.4
+gdp,growth_yoy,Terengganu,2023,p6,77.2
+gdp,growth_yoy,Johor,2024,p0,6.5
+gdp,growth_yoy,Johor,2024,p1,5.2
+gdp,growth_yoy,Johor,2024,p2,12.2
+gdp,growth_yoy,Johor,2024,p3,4.2
+gdp,growth_yoy,Johor,2024,p4,42.4
+gdp,growth_yoy,Johor,2024,p5,6.0
+gdp,growth_yoy,Johor,2024,p6,6.0
+gdp,growth_yoy,Kedah,2024,p0,4.2
+gdp,growth_yoy,Kedah,2024,p1,5.1
+gdp,growth_yoy,Kedah,2024,p2,-2.0
+gdp,growth_yoy,Kedah,2024,p3,6.6
+gdp,growth_yoy,Kedah,2024,p4,-11.7
+gdp,growth_yoy,Kedah,2024,p5,3.7
+gdp,growth_yoy,Kedah,2024,p6,7.7
+gdp,growth_yoy,Kelantan,2024,p0,3.3
+gdp,growth_yoy,Kelantan,2024,p1,1.5
+gdp,growth_yoy,Kelantan,2024,p2,9.4
+gdp,growth_yoy,Kelantan,2024,p3,2.2
+gdp,growth_yoy,Kelantan,2024,p4,18.5
+gdp,growth_yoy,Kelantan,2024,p5,3.5
+gdp,growth_yoy,Kelantan,2024,p6,-4.4
+gdp,growth_yoy,Melaka,2024,p0,4.2
+gdp,growth_yoy,Melaka,2024,p1,-2.3
+gdp,growth_yoy,Melaka,2024,p2,7.7
+gdp,growth_yoy,Melaka,2024,p3,3.8
+gdp,growth_yoy,Melaka,2024,p4,27.9
+gdp,growth_yoy,Melaka,2024,p5,4.7
+gdp,growth_yoy,Melaka,2024,p6,43.1
+gdp,growth_yoy,Negeri Sembilan,2024,p0,4.6
+gdp,growth_yoy,Negeri Sembilan,2024,p1,8.5
+gdp,growth_yoy,Negeri Sembilan,2024,p2,-4.2
+gdp,growth_yoy,Negeri Sembilan,2024,p3,3.9
+gdp,growth_yoy,Negeri Sembilan,2024,p4,7.5
+gdp,growth_yoy,Negeri Sembilan,2024,p5,4.6
+gdp,growth_yoy,Negeri Sembilan,2024,p6,26.7
+gdp,growth_yoy,Pahang,2024,p0,5.8
+gdp,growth_yoy,Pahang,2024,p1,9.3
+gdp,growth_yoy,Pahang,2024,p2,-2.7
+gdp,growth_yoy,Pahang,2024,p3,3.5
+gdp,growth_yoy,Pahang,2024,p4,8.6
+gdp,growth_yoy,Pahang,2024,p5,5.0
+gdp,growth_yoy,Pahang,2024,p6,227.7
+gdp,growth_yoy,Perak,2024,p0,4.8
+gdp,growth_yoy,Perak,2024,p1,5.1
+gdp,growth_yoy,Perak,2024,p2,-1.9
+gdp,growth_yoy,Perak,2024,p3,5.1
+gdp,growth_yoy,Perak,2024,p4,11.5
+gdp,growth_yoy,Perak,2024,p5,4.4
+gdp,growth_yoy,Perak,2024,p6,16.7
+gdp,growth_yoy,Perlis,2024,p0,3.2
+gdp,growth_yoy,Perlis,2024,p1,2.8
+gdp,growth_yoy,Perlis,2024,p2,3.6
+gdp,growth_yoy,Perlis,2024,p3,1.4
+gdp,growth_yoy,Perlis,2024,p4,12.0
+gdp,growth_yoy,Perlis,2024,p5,3.2
+gdp,growth_yoy,Perlis,2024,p6,1.3
+gdp,growth_yoy,Pulau Pinang,2024,p0,4.7
+gdp,growth_yoy,Pulau Pinang,2024,p1,-0.5
+gdp,growth_yoy,Pulau Pinang,2024,p2,6.6
+gdp,growth_yoy,Pulau Pinang,2024,p3,4.0
+gdp,growth_yoy,Pulau Pinang,2024,p4,12.5
+gdp,growth_yoy,Pulau Pinang,2024,p5,4.9
+gdp,growth_yoy,Pulau Pinang,2024,p6,19.5
+gdp,growth_yoy,Sabah,2024,p0,1.2
+gdp,growth_yoy,Sabah,2024,p1,-3.2
+gdp,growth_yoy,Sabah,2024,p2,-4.9
+gdp,growth_yoy,Sabah,2024,p3,1.2
+gdp,growth_yoy,Sabah,2024,p4,21.5
+gdp,growth_yoy,Sabah,2024,p5,4.2
+gdp,growth_yoy,Sabah,2024,p6,5.9
+gdp,growth_yoy,Sarawak,2024,p0,3.8
+gdp,growth_yoy,Sarawak,2024,p1,0.1
+gdp,growth_yoy,Sarawak,2024,p2,4.8
+gdp,growth_yoy,Sarawak,2024,p3,1.3
+gdp,growth_yoy,Sarawak,2024,p4,14.7
+gdp,growth_yoy,Sarawak,2024,p5,4.8
+gdp,growth_yoy,Sarawak,2024,p6,21.4
+gdp,growth_yoy,Selangor,2024,p0,6.4
+gdp,growth_yoy,Selangor,2024,p1,8.1
+gdp,growth_yoy,Selangor,2024,p2,12.8
+gdp,growth_yoy,Selangor,2024,p3,5.1
+gdp,growth_yoy,Selangor,2024,p4,15.8
+gdp,growth_yoy,Selangor,2024,p5,6.3
+gdp,growth_yoy,Selangor,2024,p6,5.9
+gdp,growth_yoy,Terengganu,2024,p0,4.5
+gdp,growth_yoy,Terengganu,2024,p1,3.6
+gdp,growth_yoy,Terengganu,2024,p2,14.6
+gdp,growth_yoy,Terengganu,2024,p3,3.9
+gdp,growth_yoy,Terengganu,2024,p4,17.5
+gdp,growth_yoy,Terengganu,2024,p5,4.1
+gdp,growth_yoy,Terengganu,2024,p6,159.7
+gdp,growth_yoy,Johor,2025,p0,8.0
+gdp,growth_yoy,Johor,2025,p1,1.1
+gdp,growth_yoy,Johor,2025,p2,-2.6
+gdp,growth_yoy,Johor,2025,p3,4.0
+gdp,growth_yoy,Johor,2025,p4,26.7
+gdp,growth_yoy,Johor,2025,p5,9.9
+gdp,growth_yoy,Johor,2025,p6,25.4
+gdp,growth_yoy,Kedah,2025,p0,4.1
+gdp,growth_yoy,Kedah,2025,p1,2.1
+gdp,growth_yoy,Kedah,2025,p2,-1.9
+gdp,growth_yoy,Kedah,2025,p3,5.0
+gdp,growth_yoy,Kedah,2025,p4,-0.6
+gdp,growth_yoy,Kedah,2025,p5,3.9
+gdp,growth_yoy,Kedah,2025,p6,28.2
+gdp,growth_yoy,Kelantan,2025,p0,4.1
+gdp,growth_yoy,Kelantan,2025,p1,3.6
+gdp,growth_yoy,Kelantan,2025,p2,-1.8
+gdp,growth_yoy,Kelantan,2025,p3,9.3
+gdp,growth_yoy,Kelantan,2025,p4,8.3
+gdp,growth_yoy,Kelantan,2025,p5,4.0
+gdp,growth_yoy,Kelantan,2025,p6,-12.8
+gdp,growth_yoy,Melaka,2025,p0,3.0
+gdp,growth_yoy,Melaka,2025,p1,1.8
+gdp,growth_yoy,Melaka,2025,p2,2.5
+gdp,growth_yoy,Melaka,2025,p3,1.1
+gdp,growth_yoy,Melaka,2025,p4,-4.9
+gdp,growth_yoy,Melaka,2025,p5,4.8
+gdp,growth_yoy,Melaka,2025,p6,30.8
+gdp,growth_yoy,Negeri Sembilan,2025,p0,2.6
+gdp,growth_yoy,Negeri Sembilan,2025,p1,1.2
+gdp,growth_yoy,Negeri Sembilan,2025,p2,6.9
+gdp,growth_yoy,Negeri Sembilan,2025,p3,1.9
+gdp,growth_yoy,Negeri Sembilan,2025,p4,1.2
+gdp,growth_yoy,Negeri Sembilan,2025,p5,3.0
+gdp,growth_yoy,Negeri Sembilan,2025,p6,97.5
+gdp,growth_yoy,Pahang,2025,p0,3.2
+gdp,growth_yoy,Pahang,2025,p1,2.7
+gdp,growth_yoy,Pahang,2025,p2,-4.9
+gdp,growth_yoy,Pahang,2025,p3,1.4
+gdp,growth_yoy,Pahang,2025,p4,-5.3
+gdp,growth_yoy,Pahang,2025,p5,5.0
+gdp,growth_yoy,Pahang,2025,p6,-19.4
+gdp,growth_yoy,Perak,2025,p0,5.7
+gdp,growth_yoy,Perak,2025,p1,1.2
+gdp,growth_yoy,Perak,2025,p2,7.9
+gdp,growth_yoy,Perak,2025,p3,15.2
+gdp,growth_yoy,Perak,2025,p4,8.1
+gdp,growth_yoy,Perak,2025,p5,3.4
+gdp,growth_yoy,Perak,2025,p6,196.3
+gdp,growth_yoy,Perlis,2025,p0,2.0
+gdp,growth_yoy,Perlis,2025,p1,-1.9
+gdp,growth_yoy,Perlis,2025,p2,2.7
+gdp,growth_yoy,Perlis,2025,p3,4.2
+gdp,growth_yoy,Perlis,2025,p4,-8.2
+gdp,growth_yoy,Perlis,2025,p5,3.1
+gdp,growth_yoy,Perlis,2025,p6,-0.2
+gdp,growth_yoy,Pulau Pinang,2025,p0,7.3
+gdp,growth_yoy,Pulau Pinang,2025,p1,1.8
+gdp,growth_yoy,Pulau Pinang,2025,p2,1.1
+gdp,growth_yoy,Pulau Pinang,2025,p3,10.0
+gdp,growth_yoy,Pulau Pinang,2025,p4,13.4
+gdp,growth_yoy,Pulau Pinang,2025,p5,4.1
+gdp,growth_yoy,Pulau Pinang,2025,p6,36.0
+gdp,growth_yoy,Sabah,2025,p0,5.1
+gdp,growth_yoy,Sabah,2025,p1,0.9
+gdp,growth_yoy,Sabah,2025,p2,4.9
+gdp,growth_yoy,Sabah,2025,p3,5.0
+gdp,growth_yoy,Sabah,2025,p4,28.3
+gdp,growth_yoy,Sabah,2025,p5,4.5
+gdp,growth_yoy,Sabah,2025,p6,35.2
+gdp,growth_yoy,Sarawak,2025,p0,3.6
+gdp,growth_yoy,Sarawak,2025,p1,4.3
+gdp,growth_yoy,Sarawak,2025,p2,2.7
+gdp,growth_yoy,Sarawak,2025,p3,0.1
+gdp,growth_yoy,Sarawak,2025,p4,10.9
+gdp,growth_yoy,Sarawak,2025,p5,5.4
+gdp,growth_yoy,Sarawak,2025,p6,14.7
+gdp,growth_yoy,Selangor,2025,p0,6.3
+gdp,growth_yoy,Selangor,2025,p1,4.0
+gdp,growth_yoy,Selangor,2025,p2,6.8
+gdp,growth_yoy,Selangor,2025,p3,4.1
+gdp,growth_yoy,Selangor,2025,p4,16.0
+gdp,growth_yoy,Selangor,2025,p5,6.0
+gdp,growth_yoy,Selangor,2025,p6,14.9
+gdp,growth_yoy,Terengganu,2025,p0,1.6
+gdp,growth_yoy,Terengganu,2025,p1,4.2
+gdp,growth_yoy,Terengganu,2025,p2,-2.2
+gdp,growth_yoy,Terengganu,2025,p3,-1.2
+gdp,growth_yoy,Terengganu,2025,p4,-5.8
+gdp,growth_yoy,Terengganu,2025,p5,3.6
+gdp,growth_yoy,Terengganu,2025,p6,66.6
+gdp,abs,Supra,2015,p0,51419.75
+gdp,abs,Supra,2015,p1,0.0
+gdp,abs,Supra,2015,p2,51419.75
+gdp,abs,Supra,2015,p3,0.0
+gdp,abs,Supra,2015,p4,0.0
+gdp,abs,Supra,2015,p5,0.0
+gdp,abs,Supra,2015,p6,0.0
+gdp,abs,Supra,2016,p0,50562.395
+gdp,abs,Supra,2016,p1,0.0
+gdp,abs,Supra,2016,p2,50562.395
+gdp,abs,Supra,2016,p3,0.0
+gdp,abs,Supra,2016,p4,0.0
+gdp,abs,Supra,2016,p5,0.0
+gdp,abs,Supra,2016,p6,0.0
+gdp,abs,Supra,2017,p0,46512.054
+gdp,abs,Supra,2017,p1,0.0
+gdp,abs,Supra,2017,p2,46512.054
+gdp,abs,Supra,2017,p3,0.0
+gdp,abs,Supra,2017,p4,0.0
+gdp,abs,Supra,2017,p5,0.0
+gdp,abs,Supra,2017,p6,0.0
+gdp,abs,Supra,2018,p0,46044.467
+gdp,abs,Supra,2018,p1,0.0
+gdp,abs,Supra,2018,p2,46044.467
+gdp,abs,Supra,2018,p3,0.0
+gdp,abs,Supra,2018,p4,0.0
+gdp,abs,Supra,2018,p5,0.0
+gdp,abs,Supra,2018,p6,0.0
+gdp,abs,Supra,2019,p0,45738.116
+gdp,abs,Supra,2019,p1,0.0
+gdp,abs,Supra,2019,p2,45738.116
+gdp,abs,Supra,2019,p3,0.0
+gdp,abs,Supra,2019,p4,0.0
+gdp,abs,Supra,2019,p5,0.0
+gdp,abs,Supra,2019,p6,0.0
+gdp,abs,Supra,2020,p0,40697.536
+gdp,abs,Supra,2020,p1,0.0
+gdp,abs,Supra,2020,p2,40697.536
+gdp,abs,Supra,2020,p3,0.0
+gdp,abs,Supra,2020,p4,0.0
+gdp,abs,Supra,2020,p5,0.0
+gdp,abs,Supra,2020,p6,0.0
+gdp,abs,Supra,2021,p0,41895.612
+gdp,abs,Supra,2021,p1,0.0
+gdp,abs,Supra,2021,p2,41895.612
+gdp,abs,Supra,2021,p3,0.0
+gdp,abs,Supra,2021,p4,0.0
+gdp,abs,Supra,2021,p5,0.0
+gdp,abs,Supra,2021,p6,0.0
+gdp,abs,Supra,2022,p0,42872.705
+gdp,abs,Supra,2022,p1,0.0
+gdp,abs,Supra,2022,p2,42872.705
+gdp,abs,Supra,2022,p3,0.0
+gdp,abs,Supra,2022,p4,0.0
+gdp,abs,Supra,2022,p5,0.0
+gdp,abs,Supra,2022,p6,0.0
+gdp,abs,Supra,2023,p0,44095.463
+gdp,abs,Supra,2023,p1,0.0
+gdp,abs,Supra,2023,p2,44095.463
+gdp,abs,Supra,2023,p3,0.0
+gdp,abs,Supra,2023,p4,0.0
+gdp,abs,Supra,2023,p5,0.0
+gdp,abs,Supra,2023,p6,0.0
+gdp,abs,Supra,2024,p0,44509.846
+gdp,abs,Supra,2024,p1,0.0
+gdp,abs,Supra,2024,p2,44509.846
+gdp,abs,Supra,2024,p3,0.0
+gdp,abs,Supra,2024,p4,0.0
+gdp,abs,Supra,2024,p5,0.0
+gdp,abs,Supra,2024,p6,0.0
+gdp,abs,Supra,2025,p0,43257.43
+gdp,abs,Supra,2025,p1,0.0
+gdp,abs,Supra,2025,p2,43257.43
+gdp,abs,Supra,2025,p3,0.0
+gdp,abs,Supra,2025,p4,0.0
+gdp,abs,Supra,2025,p5,0.0
+gdp,abs,Supra,2025,p6,0.0
+gdp,abs,Malaysia,2015,p0,1176941.19
+gdp,abs,Malaysia,2015,p1,97537.40299999999
+gdp,abs,Malaysia,2015,p2,103059.351
+gdp,abs,Malaysia,2015,p3,262379.41
+gdp,abs,Malaysia,2015,p4,55381.967000000004
+gdp,abs,Malaysia,2015,p5,643882.57
+gdp,abs,Malaysia,2015,p6,14698.946
+gdp,abs,Malaysia,2016,p0,1229312.497
+gdp,abs,Malaysia,2016,p1,93975.92700000001
+gdp,abs,Malaysia,2016,p2,105367.659
+gdp,abs,Malaysia,2016,p3,273898.544
+gdp,abs,Malaysia,2016,p4,59507.911
+gdp,abs,Malaysia,2016,p5,680561.319
+gdp,abs,Malaysia,2016,p6,15999.622
+gdp,abs,Malaysia,2017,p0,1300769.02
+gdp,abs,Malaysia,2017,p1,99507.147
+gdp,abs,Malaysia,2017,p2,105837.79699999999
+gdp,abs,Malaysia,2017,p3,290463.685
+gdp,abs,Malaysia,2017,p4,63521.681
+gdp,abs,Malaysia,2017,p5,723360.728
+gdp,abs,Malaysia,2017,p6,18076.346
+gdp,abs,Malaysia,2018,p0,1363766.3939999999
+gdp,abs,Malaysia,2018,p1,99635.425
+gdp,abs,Malaysia,2018,p2,103557.005
+gdp,abs,Malaysia,2018,p3,304842.658
+gdp,abs,Malaysia,2018,p4,66194.273
+gdp,abs,Malaysia,2018,p5,772989.8589999999
+gdp,abs,Malaysia,2018,p6,16545.521
+gdp,abs,Malaysia,2019,p0,1423951.964
+gdp,abs,Malaysia,2019,p1,101571.67599999999
+gdp,abs,Malaysia,2019,p2,102887.372
+gdp,abs,Malaysia,2019,p3,316282.974
+gdp,abs,Malaysia,2019,p4,66452.57
+gdp,abs,Malaysia,2019,p5,820576.478
+gdp,abs,Malaysia,2019,p6,16179.241
+gdp,abs,Malaysia,2020,p0,1346249.0899999999
+gdp,abs,Malaysia,2020,p1,99107.50899999999
+gdp,abs,Malaysia,2020,p2,92879.419
+gdp,abs,Malaysia,2020,p3,307605.608
+gdp,abs,Malaysia,2020,p4,53616.192
+gdp,abs,Malaysia,2020,p5,777692.911
+gdp,abs,Malaysia,2020,p6,15345.756000000001
+gdp,abs,Malaysia,2021,p0,1390881.951
+gdp,abs,Malaysia,2021,p1,98841.55
+gdp,abs,Malaysia,2021,p2,93717.12700000001
+gdp,abs,Malaysia,2021,p3,336724.36
+gdp,abs,Malaysia,2021,p4,50838.937
+gdp,abs,Malaysia,2021,p5,795116.296
+gdp,abs,Malaysia,2021,p6,15641.994
+gdp,abs,Malaysia,2022,p0,1514139.43
+gdp,abs,Malaysia,2022,p1,100080.663
+gdp,abs,Malaysia,2022,p2,97000.565
+gdp,abs,Malaysia,2022,p3,364123.59
+gdp,abs,Malaysia,2022,p4,53426.455
+gdp,abs,Malaysia,2022,p5,882722.579
+gdp,abs,Malaysia,2022,p6,16783.821
+gdp,abs,Malaysia,2023,p0,1570774.18
+gdp,abs,Malaysia,2023,p1,100572.153
+gdp,abs,Malaysia,2023,p2,97537.293
+gdp,abs,Malaysia,2023,p3,366813.821
+gdp,abs,Malaysia,2023,p4,56616.415
+gdp,abs,Malaysia,2023,p5,930840.21
+gdp,abs,Malaysia,2023,p6,18389.859
+gdp,abs,Malaysia,2024,p0,1651872.788
+gdp,abs,Malaysia,2024,p1,104030.152
+gdp,abs,Malaysia,2024,p2,98684.63999999998
+gdp,abs,Malaysia,2024,p3,382055.944
+gdp,abs,Malaysia,2024,p4,66593.711
+gdp,abs,Malaysia,2024,p5,980691.213
+gdp,abs,Malaysia,2024,p6,19812.308
+gdp,abs,Malaysia,2025,p0,1736953.269
+gdp,abs,Malaysia,2025,p1,106352.465
+gdp,abs,Malaysia,2025,p2,99258.454
+gdp,abs,Malaysia,2025,p3,399358.685
+gdp,abs,Malaysia,2025,p4,74709.049
+gdp,abs,Malaysia,2025,p5,1033979.791
+gdp,abs,Malaysia,2025,p6,23289.774
+gdp,growth_yoy,Malaysia,2016,p0,4.449781131374975
+gdp,growth_yoy,Malaysia,2017,p0,5.812722409833282
+gdp,growth_yoy,Malaysia,2018,p0,4.843086899471194
+gdp,growth_yoy,Malaysia,2019,p0,4.4131876445109075
+gdp,growth_yoy,Malaysia,2020,p0,-5.456846576602636
+gdp,growth_yoy,Malaysia,2021,p0,3.31534939050544
+gdp,growth_yoy,Malaysia,2022,p0,8.861821731986797
+gdp,growth_yoy,Malaysia,2023,p0,3.7403919928298723
+gdp,growth_yoy,Malaysia,2024,p0,5.162970529602151
+gdp,growth_yoy,Malaysia,2025,p0,5.150546798643685
+gdp,growth_yoy,Malaysia,2016,p1,-3.6513951473569395
+gdp,growth_yoy,Malaysia,2017,p1,5.885783919960685
+gdp,growth_yoy,Malaysia,2018,p1,0.12891335332929632
+gdp,growth_yoy,Malaysia,2019,p1,1.9433359169190867
+gdp,growth_yoy,Malaysia,2020,p1,-2.426037550074489
+gdp,growth_yoy,Malaysia,2021,p1,-0.268354035616003
+gdp,growth_yoy,Malaysia,2022,p1,1.253635743267889
+gdp,growth_yoy,Malaysia,2023,p1,0.49109386895249685
+gdp,growth_yoy,Malaysia,2024,p1,3.43832651171343
+gdp,growth_yoy,Malaysia,2025,p1,2.2323460605921275
+gdp,growth_yoy,Malaysia,2016,p2,2.2397851117847756
+gdp,growth_yoy,Malaysia,2017,p2,0.4461881420370073
+gdp,growth_yoy,Malaysia,2018,p2,-2.154988165522742
+gdp,growth_yoy,Malaysia,2019,p2,-0.6466322582426964
+gdp,growth_yoy,Malaysia,2020,p2,-9.727095566208078
+gdp,growth_yoy,Malaysia,2021,p2,0.9019307065217586
+gdp,growth_yoy,Malaysia,2022,p2,3.503562374463298
+gdp,growth_yoy,Malaysia,2023,p2,0.5533246120782875
+gdp,growth_yoy,Malaysia,2024,p2,1.1763162219398327
+gdp,growth_yoy,Malaysia,2025,p2,0.5814623228093119
+gdp,growth_yoy,Malaysia,2016,p3,4.390258366691202
+gdp,growth_yoy,Malaysia,2017,p3,6.0479113025149855
+gdp,growth_yoy,Malaysia,2018,p3,4.950351366643302
+gdp,growth_yoy,Malaysia,2019,p3,3.752859286511012
+gdp,growth_yoy,Malaysia,2020,p3,-2.7435450888355417
+gdp,growth_yoy,Malaysia,2021,p3,9.466261746437343
+gdp,growth_yoy,Malaysia,2022,p3,8.13699074222014
+gdp,growth_yoy,Malaysia,2023,p3,0.7388235955819278
+gdp,growth_yoy,Malaysia,2024,p3,4.155274999847958
+gdp,growth_yoy,Malaysia,2025,p3,4.5288500995027015
+gdp,growth_yoy,Malaysia,2016,p4,7.449977354542137
+gdp,growth_yoy,Malaysia,2017,p4,6.744935139800146
+gdp,growth_yoy,Malaysia,2018,p4,4.207369764033797
+gdp,growth_yoy,Malaysia,2019,p4,0.39021049449399214
+gdp,growth_yoy,Malaysia,2020,p4,-19.316601299242453
+gdp,growth_yoy,Malaysia,2021,p4,-5.17988110755796
+gdp,growth_yoy,Malaysia,2022,p4,5.089638282562836
+gdp,growth_yoy,Malaysia,2023,p4,5.970749884116389
+gdp,growth_yoy,Malaysia,2024,p4,17.62262057744206
+gdp,growth_yoy,Malaysia,2025,p4,12.186342941603012
+gdp,growth_yoy,Malaysia,2016,p5,5.696496645343285
+gdp,growth_yoy,Malaysia,2017,p5,6.288839492507203
+gdp,growth_yoy,Malaysia,2018,p5,6.860910342370685
+gdp,growth_yoy,Malaysia,2019,p5,6.15617636453365
+gdp,growth_yoy,Malaysia,2020,p5,-5.226029279381805
+gdp,growth_yoy,Malaysia,2021,p5,2.2403939593066413
+gdp,growth_yoy,Malaysia,2022,p5,11.018046472034593
+gdp,growth_yoy,Malaysia,2023,p5,5.451047944701992
+gdp,growth_yoy,Malaysia,2024,p5,5.355484482132544
+gdp,growth_yoy,Malaysia,2025,p5,5.4337774514147785
+gdp,growth_yoy,Malaysia,2016,p6,8.84877051728743
+gdp,growth_yoy,Malaysia,2017,p6,12.9798316485227
+gdp,growth_yoy,Malaysia,2018,p6,-8.468663965604561
+gdp,growth_yoy,Malaysia,2019,p6,-2.2137713282041727
+gdp,growth_yoy,Malaysia,2020,p6,-5.151570459949262
+gdp,growth_yoy,Malaysia,2021,p6,1.9304229781836657
+gdp,growth_yoy,Malaysia,2022,p6,7.299753471328518
+gdp,growth_yoy,Malaysia,2023,p6,9.568965255289609
+gdp,growth_yoy,Malaysia,2024,p6,7.734964145184575
+gdp,growth_yoy,Malaysia,2025,p6,17.55204895865741

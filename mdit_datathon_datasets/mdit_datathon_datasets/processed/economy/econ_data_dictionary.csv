@@ -1,0 +1,17 @@
+table,field,definition,unit,source
+panel,gdp_rm_mil,Real GDP,"RM million, constant prices (verify)",gdp_state_real_supply; Malaysia = Σstates+Supra
+panel,gdp_growth_pct,Real GDP growth YoY,%,published; Malaysia recomputed
+panel,prod_rm_per_worker,Output per employed person,RM (verify),productivity_state
+panel,share_pct,Sector share of p1–p5 GDP,%,derived
+panel,lq,Location quotient vs 16-state structure (excl. Supra),"ratio, 1 = avg",derived
+panel,gdp_index_base,GDP as % of 2019,index,derived
+panel,prod_rel_national,"Productivity vs Malaysia, same sector/year",Malaysia = 100,derived
+panel,implied_employment_000,GDP / productivity,thousand persons,derived – validate vs LFS
+features,gdp_share_national_pct,State GDP / national GDP,%,derived
+features,gdp_cagr_pct,Real GDP CAGR 2017–2025,%,derived
+features,covid_dip_pct,GDP 2020 vs 2019,%,derived
+features,recovery_index,GDP 2025 as % of 2019,index,derived
+features,growth_volatility_sd_pp,SD of YoY growth 2018–2025,pp,derived
+features,share_/lq_/cagr_/prod_rel_ pX,"Per-sector structure, growth, productivity",various (2025),derived
+features,dominant_sector / fastest_growing_major_sector,Largest sector / fastest sector with ≥5% share,code,derived
+features,evidence_label,Interpretation guardrail,text,—

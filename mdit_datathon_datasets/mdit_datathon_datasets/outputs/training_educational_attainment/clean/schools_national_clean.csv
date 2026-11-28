@@ -1,0 +1,55 @@
+state,district,stage,type,snapshot_date,schools,year,flag_low_reliability,flag_refdate_change,flag_series_break,flag_national_only_type,source_dataset
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,7776,2017,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2017-01-01,94,2017,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,IPTA,2017-01-01,20,2017,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2017-01-01,36,2017,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2017-01-01,27,2017,False,False,False,True,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,2416,2017,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2018-01-01,27,2018,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,IPTA,2018-01-01,20,2018,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2018-01-01,99,2018,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2018-01-01,36,2018,False,False,False,True,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,2433,2018,False,False,False,False,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,7774,2018,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2019-01-01,36,2019,False,False,False,True,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,7773,2019,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,IPTA,2019-01-01,20,2019,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2019-01-01,27,2019,False,False,False,True,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,2439,2019,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2019-01-01,101,2019,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2020-01-01,27,2020,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2020-01-01,103,2020,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2020-01-01,36,2020,False,False,False,True,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,7780,2020,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,IPTA,2020-01-01,20,2020,False,False,False,False,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,2440,2020,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,IPTA,2021-01-01,20,2021,False,False,False,False,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,2444,2021,False,False,False,False,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,7780,2021,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2021-01-01,36,2021,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2021-01-01,104,2021,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2021-01-01,27,2021,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2022-01-01,104,2022,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2022-01-01,36,2022,False,False,False,True,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2022-01-01,27,2022,False,False,False,True,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,2452,2022,False,False,False,False,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,7778,2022,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,IPTA,2022-01-01,20,2022,False,False,False,False,schools_district
+Malaysia,All Districts,tertiary,IPTA,2023-01-01,20,2023,False,True,False,False,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2023-01-01,27,2023,False,True,False,True,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2023-01-01,36,2023,False,True,False,True,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2023-01-01,104,2023,False,True,False,True,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,2452,2023,False,True,False,False,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,7779,2023,False,True,False,False,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2024-01-01,27,2024,False,True,False,True,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2024-01-01,36,2024,False,True,False,True,schools_district
+Malaysia,All Districts,tertiary,IPTA,2024-01-01,20,2024,False,True,False,False,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2024-01-01,104,2024,False,True,False,True,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,7776,2024,False,True,False,False,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,2457,2024,False,True,False,False,schools_district
+Malaysia,All Districts,tertiary,IPTA,2025-01-01,20,2025,False,True,False,False,schools_district
+Malaysia,All Districts,tertiary,Institut Pendidikan Guru,2025-01-01,27,2025,False,True,False,True,schools_district
+Malaysia,All Districts,tertiary,Politeknik,2025-01-01,36,2025,False,True,False,True,schools_district
+Malaysia,All Districts,tertiary,Kolej Komuniti,2025-01-01,104,2025,False,True,False,True,schools_district
+Malaysia,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,7778,2025,False,True,False,False,schools_district
+Malaysia,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,2460,2025,False,True,False,False,schools_district

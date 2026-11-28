@@ -1,0 +1,215 @@
+{
+  "audit": [
+    {
+      "dataset": "cellular_subscribers",
+      "rows": "66",
+      "dims": "['plan']",
+      "years": "2000\u20132021",
+      "n_years": "22",
+      "missing_combos": "0",
+      "duplicates": "0",
+      "null_values": "8",
+      "subscriptions_min": "2555000.0",
+      "subscriptions_max": "47202000.0",
+      "proportion_min": "nan",
+      "proportion_max": "nan"
+    },
+    {
+      "dataset": "hh_access_internet",
+      "rows": "343",
+      "dims": "['state', 'strata']",
+      "years": "2019\u20132025",
+      "n_years": "7",
+      "missing_combos": "14",
+      "duplicates": "0",
+      "null_values": "0",
+      "subscriptions_min": "nan",
+      "subscriptions_max": "nan",
+      "proportion_min": "68.5",
+      "proportion_max": "100.0"
+    },
+    {
+      "dataset": "icths_internet_device",
+      "rows": "1372",
+      "dims": "['state', 'strata', 'device']",
+      "years": "2019\u20132025",
+      "n_years": "7",
+      "missing_combos": "56",
+      "duplicates": "0",
+      "null_values": "0",
+      "subscriptions_min": "nan",
+      "subscriptions_max": "nan",
+      "proportion_min": "0.7",
+      "proportion_max": "100.0"
+    },
+    {
+      "dataset": "icths_internet_sex",
+      "rows": "216",
+      "dims": "['state', 'sex']",
+      "years": "2018\u20132025",
+      "n_years": "8",
+      "missing_combos": "192",
+      "duplicates": "0",
+      "null_values": "0",
+      "subscriptions_min": "nan",
+      "subscriptions_max": "nan",
+      "proportion_min": "78.7",
+      "proportion_max": "100.0"
+    },
+    {
+      "dataset": "icths_internet_strata",
+      "rows": "392",
+      "dims": "['state', 'strata']",
+      "years": "2018\u20132025",
+      "n_years": "8",
+      "missing_combos": "16",
+      "duplicates": "0",
+      "null_values": "0",
+      "subscriptions_min": "nan",
+      "subscriptions_max": "nan",
+      "proportion_min": "60.6",
+      "proportion_max": "100.0"
+    }
+  ],
+  "consistency_violations": {
+    "hh_strata": 0,
+    "ind_strata": 0,
+    "ind_sex": 0,
+    "dev_strata": 0
+  },
+  "device_sum_range": [
+    127.1,
+    270.1
+  ],
+  "structural_na": {
+    "rural_strata_not_published": [
+      "W.P. Kuala Lumpur",
+      "W.P. Putrajaya"
+    ]
+  },
+  "coverage_notes": {
+    "icths_internet_sex": "State rows only 2022\u20132025; national 2018\u20132025",
+    "cellular_subscribers": "Prepaid/postpaid split not published before 2004; total complete 2000\u20132021",
+    "hh_access_internet": "2019\u20132025",
+    "icths_internet_strata": "2018\u20132025",
+    "icths_internet_device": "2019\u20132025"
+  },
+  "device_multi_response": true,
+  "change_hh_access_2019_2025": {
+    "W.P. Labuan": 1.8,
+    "W.P. Putrajaya": 3.2,
+    "Terengganu": 4.2,
+    "Selangor": 4.3,
+    "Perlis": 4.7,
+    "Johor": 4.9,
+    "Sabah": 5.4,
+    "W.P. Kuala Lumpur": 5.4,
+    "Negeri Sembilan": 6.2,
+    "Sarawak": 8.3,
+    "Melaka": 8.5,
+    "Pulau Pinang": 9.7,
+    "Pahang": 10.9,
+    "Kelantan": 12.0,
+    "Perak": 13.1,
+    "Kedah": 14.1
+  },
+  "change_ind_use_2019_2025": {
+    "W.P. Putrajaya": 1.6,
+    "W.P. Labuan": 3.2,
+    "W.P. Kuala Lumpur": 6.6,
+    "Selangor": 7.7,
+    "Johor": 9.3,
+    "Pulau Pinang": 12.8,
+    "Melaka": 12.9,
+    "Perlis": 13.3,
+    "Pahang": 15.6,
+    "Perak": 16.6,
+    "Terengganu": 17.1,
+    "Negeri Sembilan": 17.4,
+    "Sabah": 18.1,
+    "Sarawak": 18.5,
+    "Kedah": 21.9,
+    "Kelantan": 23.4
+  },
+  "cv_latest": {
+    "hh_access": 0.028,
+    "hh_access_lowest_strata": 0.058,
+    "hh_access_rural": 0.057,
+    "ind_use": 0.013,
+    "dev_computer": 0.381,
+    "hh_urban_rural_gap": 1.051
+  },
+  "ceiling_states_latest": {
+    "hh_access": 14.0,
+    "hh_access_lowest_strata": 8.0,
+    "ind_use": 15.0
+  },
+  "ds_candidate_summary": [
+    {
+      "indicator": "hh_access",
+      "n_states": 16,
+      "min": 91.6,
+      "max": 100.0,
+      "range_pp": 8.4,
+      "cv": 0.028,
+      "states_>=95": 14.0,
+      "r_with_hh_access": 1.0,
+      "lowest_3": "Sabah, Sarawak, Kelantan"
+    },
+    {
+      "indicator": "hh_access_lowest_strata",
+      "n_states": 16,
+      "min": 81.1,
+      "max": 100.0,
+      "range_pp": 18.9,
+      "cv": 0.058,
+      "states_>=95": 8.0,
+      "r_with_hh_access": 0.945,
+      "lowest_3": "Sarawak, Sabah, Negeri Sembilan"
+    },
+    {
+      "indicator": "hh_access_rural",
+      "n_states": 14,
+      "min": 81.1,
+      "max": 99.1,
+      "range_pp": 18.0,
+      "cv": 0.057,
+      "states_>=95": 6.0,
+      "r_with_hh_access": 0.933,
+      "lowest_3": "Sarawak, Sabah, Negeri Sembilan"
+    },
+    {
+      "indicator": "ind_use",
+      "n_states": 16,
+      "min": 94.9,
+      "max": 100.0,
+      "range_pp": 5.1,
+      "cv": 0.013,
+      "states_>=95": 15.0,
+      "r_with_hh_access": 0.766,
+      "lowest_3": "Sarawak, Perlis, Perak"
+    },
+    {
+      "indicator": "dev_computer",
+      "n_states": 16,
+      "min": 25.5,
+      "max": 75.9,
+      "range_pp": 50.4,
+      "cv": 0.381,
+      "states_>=95": 0.0,
+      "r_with_hh_access": 0.724,
+      "lowest_3": "Terengganu, Sabah, Perlis"
+    },
+    {
+      "indicator": "hh_urban_rural_gap",
+      "n_states": 14,
+      "min": 0.6,
+      "max": 18.4,
+      "range_pp": 17.8,
+      "cv": 1.051,
+      "states_>=95": NaN,
+      "r_with_hh_access": -0.832,
+      "lowest_3": "Sarawak, Sabah, Negeri Sembilan"
+    }
+  ]
+}

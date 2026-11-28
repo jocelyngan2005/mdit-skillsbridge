@@ -1,0 +1,18 @@
+{
+  "silhouette_score": 0.5454746686312504,
+  "timestamp": "2026-11-26 15:35:05",
+  "ranking_stability": {
+    "Equal Weight": {
+      "spearman_rho": 0.974,
+      "kendall_tau": 0.9
+    },
+    "Employment First": {
+      "spearman_rho": 0.918,
+      "kendall_tau": 0.8
+    },
+    "Training & Access Emphasis": {
+      "spearman_rho": 0.912,
+      "kendall_tau": 0.783
+    }
+  }
+}

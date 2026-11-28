@@ -1,0 +1,12 @@
+column,definition,source,coverage,note
+hh_access,% households with internet access (overall),hh_access_internet,2019–2025,Primary D_s candidate
+hh_access_urban / hh_access_rural,Household access by strata,hh_access_internet,2019–2025,Rural n/a for KL & Putrajaya (fully urban)
+hh_access_lowest_strata,Household access in the lower of urban/rural strata (urban only where no rural strata),derived,2019–2025,Sensitivity D_s; defined for all 16 states
+hh_access_shortfall / hh_lowest_shortfall,100 − access (higher = greater constraint),derived,2019–2025,Scoring direction
+hh_urban_rural_gap,Urban − rural household access (pp),derived,2019–2025,Equity; n/a for fully-urban territories
+ind_use / _urban / _rural,% individuals using internet,icths_internet_strata,2018–2025,Different construct from household access
+ind_use_male / _female,% individuals using internet by sex,icths_internet_sex,States 2022–2025; national 2018–2025,Equity lens only
+ind_gender_gap,Male − female internet use (pp),derived,States 2022–2025,Positive = male advantage
+dev_computer / _mobile / _tablet / _other,% using internet via device,icths_internet_device,2019–2025,Multi-response (shares not additive)
+dev_computer_rural,Rural computer-based internet use,icths_internet_device,2019–2025,n/a for fully-urban territories
+flags,"is_national, low_reliability, fully_urban, rural_na_structural, at_ceiling_hh",derived,,Use to filter/annotate

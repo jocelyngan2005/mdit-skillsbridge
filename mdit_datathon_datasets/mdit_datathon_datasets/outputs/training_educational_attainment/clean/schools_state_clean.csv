@@ -1,0 +1,433 @@
+state,district,stage,type,snapshot_date,schools,year,flag_low_reliability,flag_refdate_change,flag_series_break,flag_national_only_type,source_dataset
+Negeri Sembilan,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,125,2017,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,350,2017,False,False,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,659,2017,False,False,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,237,2017,False,False,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,77,2017,False,False,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,541,2017,False,False,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,196,2017,False,False,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2017-01-01,2,2017,False,False,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,150,2017,False,False,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,352,2017,False,False,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,418,2017,False,False,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,175,2017,False,False,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2017-01-01,4,2017,False,False,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,277,2017,False,False,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,190,2017,False,False,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,1264,2017,False,False,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,1074,2017,False,False,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,219,2017,False,False,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,852,2017,False,False,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,248,2017,False,False,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,74,2017,False,False,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,30,2017,False,False,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,271,2017,False,False,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,127,2017,False,False,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,11,2017,True,False,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,546,2017,False,False,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,201,2017,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,14,2017,True,False,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2017-01-01,0,2017,True,False,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2017-01-01,2,2017,False,False,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,10,2017,True,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2017-01-01,2,2017,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,103,2017,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2017-01-01,0,2017,True,False,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2017-01-01,277,2017,False,False,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,906,2017,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,201,2017,False,False,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2017-01-01,1,2017,False,False,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2017-01-01,17,2017,True,False,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,10,2018,True,False,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,17,2018,True,False,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2018-01-01,4,2018,False,False,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,278,2018,False,False,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,30,2018,False,False,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,74,2018,False,False,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,128,2018,False,False,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,271,2018,False,False,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2018-01-01,0,2018,True,False,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,661,2018,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2018-01-01,2,2018,False,False,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,541,2018,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,194,2018,False,False,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,197,2018,False,False,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,104,2018,False,False,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,250,2018,False,False,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,852,2018,False,False,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,237,2018,False,False,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,77,2018,False,False,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,125,2018,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,350,2018,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,1265,2018,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,11,2018,True,False,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,280,2018,False,False,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,201,2018,False,False,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2018-01-01,2,2018,False,False,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,192,2018,False,False,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,352,2018,False,False,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,907,2018,False,False,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,151,2018,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2018-01-01,0,2018,True,False,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2018-01-01,2,2018,False,False,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,547,2018,False,False,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,177,2018,False,False,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,1074,2018,False,False,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2018-01-01,222,2018,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,14,2018,True,False,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2018-01-01,1,2018,False,False,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2018-01-01,418,2018,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,191,2019,False,False,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,542,2019,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,104,2019,False,False,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,198,2019,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2019-01-01,2,2019,False,False,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,1074,2019,False,False,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2019-01-01,0,2019,True,False,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,222,2019,False,False,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,10,2019,True,False,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,14,2019,True,False,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,271,2019,False,False,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,128,2019,False,False,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,74,2019,False,False,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,30,2019,False,False,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2019-01-01,2,2019,False,False,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,852,2019,False,False,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,250,2019,False,False,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2019-01-01,0,2019,True,False,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,907,2019,False,False,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,1265,2019,False,False,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,17,2019,True,False,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,193,2019,False,False,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,11,2019,True,False,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,282,2019,False,False,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,352,2019,False,False,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,152,2019,False,False,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,77,2019,False,False,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2019-01-01,2,2019,False,False,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,350,2019,False,False,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,177,2019,False,False,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,547,2019,False,False,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,418,2019,False,False,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,202,2019,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2019-01-01,1,2019,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,125,2019,False,False,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,238,2019,False,False,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2019-01-01,278,2019,False,False,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2019-01-01,4,2019,False,False,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2019-01-01,661,2019,False,False,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,128,2020,False,False,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2020-01-01,0,2020,True,False,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,17,2020,True,False,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,30,2020,False,False,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,74,2020,False,False,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,10,2020,True,False,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,271,2020,False,False,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2020-01-01,2,2020,False,False,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,418,2020,False,False,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,1075,2020,False,False,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,222,2020,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,16,2020,True,False,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2020-01-01,2,2020,False,False,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,177,2020,False,False,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,548,2020,False,False,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,906,2020,False,False,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,352,2020,False,False,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,152,2020,False,False,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2020-01-01,0,2020,True,False,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,11,2020,True,False,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,193,2020,False,False,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,1265,2020,False,False,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,202,2020,False,False,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,283,2020,False,False,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,77,2020,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2020-01-01,2,2020,False,False,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,238,2020,False,False,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,852,2020,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,104,2020,False,False,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,250,2020,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,278,2020,False,False,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,543,2020,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,125,2020,False,False,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2020-01-01,4,2020,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,352,2020,False,False,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2020-01-01,1,2020,False,False,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2020-01-01,198,2020,False,False,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,662,2020,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2020-01-01,191,2020,False,False,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,284,2021,False,False,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,352,2021,False,False,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,193,2021,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,16,2021,True,False,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,125,2021,False,False,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,1265,2021,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2021-01-01,2,2021,False,False,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,906,2021,False,False,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,203,2021,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,11,2021,True,False,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2021-01-01,2,2021,False,False,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,198,2021,False,False,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,543,2021,False,False,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,153,2021,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2021-01-01,0,2021,True,False,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2021-01-01,2,2021,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,104,2021,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,190,2021,False,False,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,221,2021,False,False,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,852,2021,False,False,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,663,2021,False,False,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,250,2021,False,False,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,30,2021,False,False,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,10,2021,True,False,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,129,2021,False,False,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,271,2021,False,False,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,77,2021,False,False,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,238,2021,False,False,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,74,2021,False,False,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2021-01-01,0,2021,True,False,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2021-01-01,1,2021,False,False,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,17,2021,True,False,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,1075,2021,False,False,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,418,2021,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,352,2021,False,False,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2021-01-01,548,2021,False,False,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,178,2021,False,False,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2021-01-01,4,2021,False,False,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2021-01-01,278,2021,False,False,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,279,2022,False,False,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,661,2022,False,False,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,11,2022,True,False,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2022-01-01,4,2022,False,False,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,17,2022,True,False,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,352,2022,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,11,2022,True,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2022-01-01,2,2022,False,False,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,1265,2022,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,16,2022,True,False,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,193,2022,False,False,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2022-01-01,0,2022,True,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,188,2022,False,False,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2022-01-01,2,2022,False,False,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,104,2022,False,False,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,154,2022,False,False,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2022-01-01,0,2022,True,False,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,204,2022,False,False,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,548,2022,False,False,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,1075,2022,False,False,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,198,2022,False,False,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,543,2022,False,False,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,221,2022,False,False,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,128,2022,False,False,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,253,2022,False,False,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,852,2022,False,False,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,178,2022,False,False,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,74,2022,False,False,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,30,2022,False,False,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,270,2022,False,False,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,418,2022,False,False,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,78,2022,False,False,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2022-01-01,1,2022,False,False,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,284,2022,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2022-01-01,126,2022,False,False,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2022-01-01,2,2022,False,False,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,908,2022,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,353,2022,False,False,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2022-01-01,238,2022,False,False,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2023-01-01,2,2023,False,True,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2023-01-01,2,2023,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2023-01-01,0,2023,True,True,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2023-01-01,0,2023,True,True,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2023-01-01,4,2023,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2023-01-01,2,2023,False,True,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2023-01-01,1,2023,False,True,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,253,2023,False,True,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,79,2023,False,True,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,198,2023,False,True,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,542,2023,False,True,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,177,2023,False,True,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,662,2023,False,True,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,279,2023,False,True,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,418,2023,False,True,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,238,2023,False,True,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,852,2023,False,True,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,126,2023,False,True,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,352,2023,False,True,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,353,2023,False,True,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,548,2023,False,True,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,74,2023,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,104,2023,False,True,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,30,2023,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,16,2023,True,True,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,1266,2023,False,True,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,284,2023,False,True,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,204,2023,False,True,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,194,2023,False,True,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,908,2023,False,True,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,270,2023,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,11,2023,True,True,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,126,2023,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,188,2023,False,True,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,17,2023,True,True,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2023-06-30,1075,2023,False,True,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,153,2023,False,True,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,223,2023,False,True,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2023-06-30,11,2023,True,True,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2024-01-01,4,2024,False,True,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2024-01-01,0,2024,True,True,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2024-01-01,2,2024,False,True,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2024-01-01,2,2024,False,True,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2024-01-01,0,2024,True,True,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2024-01-01,2,2024,False,True,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2024-01-01,1,2024,False,True,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,238,2024,False,True,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,661,2024,False,True,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,285,2024,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,11,2024,True,True,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,79,2024,False,True,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,281,2024,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,16,2024,True,True,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,909,2024,False,True,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,11,2024,True,True,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,418,2024,False,True,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,177,2024,False,True,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,204,2024,False,True,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,154,2024,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,187,2024,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,104,2024,False,True,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,17,2024,True,True,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,548,2024,False,True,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,352,2024,False,True,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,223,2024,False,True,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,1075,2024,False,True,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,852,2024,False,True,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,541,2024,False,True,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,198,2024,False,True,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,1266,2024,False,True,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,194,2024,False,True,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,30,2024,False,True,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,74,2024,False,True,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,269,2024,False,True,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,127,2024,False,True,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,126,2024,False,True,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2024-06-30,353,2024,False,True,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2024-06-30,253,2024,False,True,False,False,schools_district
+Terengganu,All Districts,tertiary,IPTA,2025-01-01,2,2025,False,True,False,False,schools_district
+W.P. Labuan,All Districts,tertiary,IPTA,2025-01-01,0,2025,True,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,tertiary,IPTA,2025-01-01,2,2025,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,tertiary,IPTA,2025-01-01,0,2025,True,True,False,False,schools_district
+Johor,All Districts,tertiary,IPTA,2025-01-01,2,2025,False,True,False,False,schools_district
+Kedah,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Pulau Pinang,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Perlis,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Sarawak,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Sabah,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Negeri Sembilan,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Selangor,All Districts,tertiary,IPTA,2025-01-01,4,2025,False,True,False,False,schools_district
+Kelantan,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Pahang,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Perak,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Melaka,All Districts,tertiary,IPTA,2025-01-01,1,2025,False,True,False,False,schools_district
+Sarawak,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,194,2025,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,186,2025,False,True,False,False,schools_district
+Pahang,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,541,2025,False,True,False,False,schools_district
+W.P. Kuala Lumpur,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,104,2025,False,True,False,False,schools_district
+Sarawak,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,1266,2025,False,True,False,False,schools_district
+Pahang,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,199,2025,False,True,False,False,schools_district
+Negeri Sembilan,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,353,2025,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,11,2025,True,True,False,False,schools_district
+Negeri Sembilan,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,126,2025,False,True,False,False,schools_district
+Melaka,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,238,2025,False,True,False,False,schools_district
+Johor,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,909,2025,False,True,False,False,schools_district
+W.P. Putrajaya,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,16,2025,True,True,False,False,schools_district
+Johor,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,286,2025,False,True,False,False,schools_district
+Selangor,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,664,2025,False,True,False,False,schools_district
+Melaka,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,80,2025,False,True,False,False,schools_district
+W.P. Labuan,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,11,2025,True,True,False,False,schools_district
+W.P. Labuan,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,17,2025,True,True,False,False,schools_district
+Selangor,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,281,2025,False,True,False,False,schools_district
+Kelantan,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,177,2025,False,True,False,False,schools_district
+Kelantan,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,418,2025,False,True,False,False,schools_district
+Terengganu,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,154,2025,False,True,False,False,schools_district
+Terengganu,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,352,2025,False,True,False,False,schools_district
+Perak,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,852,2025,False,True,False,False,schools_district
+Perak,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,253,2025,False,True,False,False,schools_district
+Sabah,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,223,2025,False,True,False,False,schools_district
+Sabah,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,1075,2025,False,True,False,False,schools_district
+Perlis,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,30,2025,False,True,False,False,schools_district
+Perlis,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,74,2025,False,True,False,False,schools_district
+Kedah,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,548,2025,False,True,False,False,schools_district
+Kedah,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,204,2025,False,True,False,False,schools_district
+Pulau Pinang,All Districts,secondary,Sekolah Menengah Kerajaan,2025-06-30,127,2025,False,True,False,False,schools_district
+Pulau Pinang,All Districts,primary,Sekolah Rendah Kerajaan,2025-06-30,269,2025,False,True,False,False,schools_district

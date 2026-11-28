@@ -1,0 +1,2143 @@
+dataset,series,state,year,sector,value
+prod,abs,Johor,2015,p0,64381.0
+prod,abs,Johor,2015,p1,80617.0
+prod,abs,Johor,2015,p2,92144.0
+prod,abs,Johor,2015,p3,65341.0
+prod,abs,Johor,2015,p4,27250.0
+prod,abs,Johor,2015,p5,70949.0
+prod,abs,Kedah,2015,p0,72534.0
+prod,abs,Kedah,2015,p1,71922.0
+prod,abs,Kedah,2015,p2,161413.0
+prod,abs,Kedah,2015,p3,98114.0
+prod,abs,Kedah,2015,p4,22899.0
+prod,abs,Kedah,2015,p5,68100.0
+prod,abs,Kelantan,2015,p0,60072.0
+prod,abs,Kelantan,2015,p1,80685.0
+prod,abs,Kelantan,2015,p2,106264.0
+prod,abs,Kelantan,2015,p3,43878.0
+prod,abs,Kelantan,2015,p4,14964.0
+prod,abs,Kelantan,2015,p5,61479.0
+prod,abs,Melaka,2015,p0,94704.0
+prod,abs,Melaka,2015,p1,129330.0
+prod,abs,Melaka,2015,p2,90555.0
+prod,abs,Melaka,2015,p3,151028.0
+prod,abs,Melaka,2015,p4,35238.0
+prod,abs,Melaka,2015,p5,73598.0
+prod,abs,Negeri Sembilan,2015,p0,92998.0
+prod,abs,Negeri Sembilan,2015,p1,55343.0
+prod,abs,Negeri Sembilan,2015,p2,91002.0
+prod,abs,Negeri Sembilan,2015,p3,182388.0
+prod,abs,Negeri Sembilan,2015,p4,24335.0
+prod,abs,Negeri Sembilan,2015,p5,82095.0
+prod,abs,Pahang,2015,p0,83870.0
+prod,abs,Pahang,2015,p1,58651.0
+prod,abs,Pahang,2015,p2,125143.0
+prod,abs,Pahang,2015,p3,199939.0
+prod,abs,Pahang,2015,p4,31114.0
+prod,abs,Pahang,2015,p5,91699.0
+prod,abs,Pulau Pinang,2015,p0,87488.0
+prod,abs,Pulau Pinang,2015,p1,128777.0
+prod,abs,Pulau Pinang,2015,p2,83431.0
+prod,abs,Pulau Pinang,2015,p3,110411.0
+prod,abs,Pulau Pinang,2015,p4,34026.0
+prod,abs,Pulau Pinang,2015,p5,79171.0
+prod,abs,Perak,2015,p0,73496.0
+prod,abs,Perak,2015,p1,69512.0
+prod,abs,Perak,2015,p2,76541.0
+prod,abs,Perak,2015,p3,70902.0
+prod,abs,Perak,2015,p4,31556.0
+prod,abs,Perak,2015,p5,82805.0
+prod,abs,Perlis,2015,p0,88278.0
+prod,abs,Perlis,2015,p1,218063.0
+prod,abs,Perlis,2015,p2,133679.0
+prod,abs,Perlis,2015,p3,67829.0
+prod,abs,Perlis,2015,p4,24881.0
+prod,abs,Perlis,2015,p5,84191.0
+prod,abs,Selangor,2015,p0,80128.0
+prod,abs,Selangor,2015,p1,42634.0
+prod,abs,Selangor,2015,p2,33579.0
+prod,abs,Selangor,2015,p3,105944.0
+prod,abs,Selangor,2015,p4,44417.0
+prod,abs,Selangor,2015,p5,76047.0
+prod,abs,Terengganu,2015,p0,98382.0
+prod,abs,Terengganu,2015,p1,39931.0
+prod,abs,Terengganu,2015,p2,88918.0
+prod,abs,Terengganu,2015,p3,390952.0
+prod,abs,Terengganu,2015,p4,19777.0
+prod,abs,Terengganu,2015,p5,93420.0
+prod,abs,Sabah,2015,p0,58651.0
+prod,abs,Sabah,2015,p1,23732.0
+prod,abs,Sabah,2015,p2,3824520.0
+prod,abs,Sabah,2015,p3,79964.0
+prod,abs,Sabah,2015,p4,27068.0
+prod,abs,Sabah,2015,p5,69025.0
+prod,abs,Sarawak,2015,p0,119388.0
+prod,abs,Sarawak,2015,p1,57727.0
+prod,abs,Sarawak,2015,p2,2641324.0
+prod,abs,Sarawak,2015,p3,283085.0
+prod,abs,Sarawak,2015,p4,34171.0
+prod,abs,Sarawak,2015,p5,78808.0
+prod,abs,W.P. Kuala Lumpur,2015,p0,80350.0
+prod,abs,W.P. Kuala Lumpur,2015,p1,30072.0
+prod,abs,W.P. Kuala Lumpur,2015,p2,11705.0
+prod,abs,W.P. Kuala Lumpur,2015,p3,54362.0
+prod,abs,W.P. Kuala Lumpur,2015,p4,54948.0
+prod,abs,W.P. Kuala Lumpur,2015,p5,84011.0
+prod,abs,W.P. Labuan,2015,p0,171926.0
+prod,abs,W.P. Labuan,2015,p1,157362.0
+prod,abs,W.P. Labuan,2015,p3,372360.0
+prod,abs,W.P. Labuan,2015,p4,42197.0
+prod,abs,W.P. Labuan,2015,p5,163353.0
+prod,abs,W.P. Putrajaya,2015,p0,245685.0
+prod,abs,W.P. Putrajaya,2015,p1,8537.0
+prod,abs,W.P. Putrajaya,2015,p3,8828.0
+prod,abs,W.P. Putrajaya,2015,p4,47436.0
+prod,abs,W.P. Putrajaya,2015,p5,386563.0
+prod,abs,Supra,2015,p0,5406507.0
+prod,abs,Supra,2015,p2,5406507.0
+prod,abs,Malaysia,2015,p0,84114.0
+prod,abs,Malaysia,2015,p1,51984.0
+prod,abs,Malaysia,2015,p2,1303562.0
+prod,abs,Malaysia,2015,p3,110305.0
+prod,abs,Malaysia,2015,p4,36496.0
+prod,abs,Malaysia,2015,p5,79095.0
+prod,abs,Johor,2016,p0,68373.0
+prod,abs,Johor,2016,p1,86705.0
+prod,abs,Johor,2016,p2,113701.0
+prod,abs,Johor,2016,p3,68578.0
+prod,abs,Johor,2016,p4,35899.0
+prod,abs,Johor,2016,p5,72086.0
+prod,abs,Kedah,2016,p0,74086.0
+prod,abs,Kedah,2016,p1,71267.0
+prod,abs,Kedah,2016,p2,189134.0
+prod,abs,Kedah,2016,p3,102136.0
+prod,abs,Kedah,2016,p4,26055.0
+prod,abs,Kedah,2016,p5,69153.0
+prod,abs,Kelantan,2016,p0,63016.0
+prod,abs,Kelantan,2016,p1,93819.0
+prod,abs,Kelantan,2016,p2,121930.0
+prod,abs,Kelantan,2016,p3,45985.0
+prod,abs,Kelantan,2016,p4,18313.0
+prod,abs,Kelantan,2016,p5,62824.0
+prod,abs,Melaka,2016,p0,97213.0
+prod,abs,Melaka,2016,p1,138380.0
+prod,abs,Melaka,2016,p2,109333.0
+prod,abs,Melaka,2016,p3,155461.0
+prod,abs,Melaka,2016,p4,37237.0
+prod,abs,Melaka,2016,p5,74996.0
+prod,abs,Negeri Sembilan,2016,p0,95858.0
+prod,abs,Negeri Sembilan,2016,p1,56760.0
+prod,abs,Negeri Sembilan,2016,p2,112135.0
+prod,abs,Negeri Sembilan,2016,p3,185880.0
+prod,abs,Negeri Sembilan,2016,p4,26729.0
+prod,abs,Negeri Sembilan,2016,p5,83755.0
+prod,abs,Pahang,2016,p0,87015.0
+prod,abs,Pahang,2016,p1,59340.0
+prod,abs,Pahang,2016,p2,104726.0
+prod,abs,Pahang,2016,p3,206754.0
+prod,abs,Pahang,2016,p4,41504.0
+prod,abs,Pahang,2016,p5,93361.0
+prod,abs,Pulau Pinang,2016,p0,90305.0
+prod,abs,Pulau Pinang,2016,p1,124097.0
+prod,abs,Pulau Pinang,2016,p2,90394.0
+prod,abs,Pulau Pinang,2016,p3,116448.0
+prod,abs,Pulau Pinang,2016,p4,35796.0
+prod,abs,Pulau Pinang,2016,p5,80955.0
+prod,abs,Perak,2016,p0,76226.0
+prod,abs,Perak,2016,p1,72408.0
+prod,abs,Perak,2016,p2,89389.0
+prod,abs,Perak,2016,p3,75249.0
+prod,abs,Perak,2016,p4,34275.0
+prod,abs,Perak,2016,p5,84391.0
+prod,abs,Perlis,2016,p0,89266.0
+prod,abs,Perlis,2016,p1,224440.0
+prod,abs,Perlis,2016,p2,123341.0
+prod,abs,Perlis,2016,p3,67789.0
+prod,abs,Perlis,2016,p4,28020.0
+prod,abs,Perlis,2016,p5,83949.0
+prod,abs,Selangor,2016,p0,82039.0
+prod,abs,Selangor,2016,p1,44033.0
+prod,abs,Selangor,2016,p2,44862.0
+prod,abs,Selangor,2016,p3,109042.0
+prod,abs,Selangor,2016,p4,43792.0
+prod,abs,Selangor,2016,p5,77606.0
+prod,abs,Terengganu,2016,p0,100437.0
+prod,abs,Terengganu,2016,p1,40084.0
+prod,abs,Terengganu,2016,p2,97028.0
+prod,abs,Terengganu,2016,p3,422244.0
+prod,abs,Terengganu,2016,p4,20886.0
+prod,abs,Terengganu,2016,p5,90709.0
+prod,abs,Sabah,2016,p0,62029.0
+prod,abs,Sabah,2016,p1,22284.0
+prod,abs,Sabah,2016,p2,4424802.0
+prod,abs,Sabah,2016,p3,75625.0
+prod,abs,Sabah,2016,p4,26867.0
+prod,abs,Sabah,2016,p5,69609.0
+prod,abs,Sarawak,2016,p0,121187.0
+prod,abs,Sarawak,2016,p1,58006.0
+prod,abs,Sarawak,2016,p2,2655350.0
+prod,abs,Sarawak,2016,p3,297719.0
+prod,abs,Sarawak,2016,p4,31978.0
+prod,abs,Sarawak,2016,p5,81421.0
+prod,abs,W.P. Kuala Lumpur,2016,p0,82915.0
+prod,abs,W.P. Kuala Lumpur,2016,p1,30134.0
+prod,abs,W.P. Kuala Lumpur,2016,p2,12352.0
+prod,abs,W.P. Kuala Lumpur,2016,p3,55276.0
+prod,abs,W.P. Kuala Lumpur,2016,p4,60762.0
+prod,abs,W.P. Kuala Lumpur,2016,p5,86235.0
+prod,abs,W.P. Labuan,2016,p0,178507.0
+prod,abs,W.P. Labuan,2016,p1,140159.0
+prod,abs,W.P. Labuan,2016,p3,404144.0
+prod,abs,W.P. Labuan,2016,p4,35692.0
+prod,abs,W.P. Labuan,2016,p5,169275.0
+prod,abs,W.P. Putrajaya,2016,p0,252891.0
+prod,abs,W.P. Putrajaya,2016,p1,7938.0
+prod,abs,W.P. Putrajaya,2016,p3,9139.0
+prod,abs,W.P. Putrajaya,2016,p4,58400.0
+prod,abs,W.P. Putrajaya,2016,p5,376640.0
+prod,abs,Supra,2016,p0,5437656.0
+prod,abs,Supra,2016,p2,5437656.0
+prod,abs,Malaysia,2016,p0,86694.0
+prod,abs,Malaysia,2016,p1,52940.0
+prod,abs,Malaysia,2016,p2,1380564.0
+prod,abs,Malaysia,2016,p3,114548.0
+prod,abs,Malaysia,2016,p4,39714.0
+prod,abs,Malaysia,2016,p5,80645.0
+prod,abs,Johor,2017,p0,71092.0
+prod,abs,Johor,2017,p1,86285.0
+prod,abs,Johor,2017,p2,123451.0
+prod,abs,Johor,2017,p3,72444.0
+prod,abs,Johor,2017,p4,34743.0
+prod,abs,Johor,2017,p5,74999.0
+prod,abs,Kedah,2017,p0,75554.0
+prod,abs,Kedah,2017,p1,70466.0
+prod,abs,Kedah,2017,p2,201534.0
+prod,abs,Kedah,2017,p3,103169.0
+prod,abs,Kedah,2017,p4,23767.0
+prod,abs,Kedah,2017,p5,71669.0
+prod,abs,Kelantan,2017,p0,63347.0
+prod,abs,Kelantan,2017,p1,83421.0
+prod,abs,Kelantan,2017,p2,133047.0
+prod,abs,Kelantan,2017,p3,50166.0
+prod,abs,Kelantan,2017,p4,16786.0
+prod,abs,Kelantan,2017,p5,64479.0
+prod,abs,Melaka,2017,p0,103494.0
+prod,abs,Melaka,2017,p1,151378.0
+prod,abs,Melaka,2017,p2,108675.0
+prod,abs,Melaka,2017,p3,161976.0
+prod,abs,Melaka,2017,p4,62252.0
+prod,abs,Melaka,2017,p5,77760.0
+prod,abs,Negeri Sembilan,2017,p0,98952.0
+prod,abs,Negeri Sembilan,2017,p1,61967.0
+prod,abs,Negeri Sembilan,2017,p2,116062.0
+prod,abs,Negeri Sembilan,2017,p3,183424.0
+prod,abs,Negeri Sembilan,2017,p4,31036.0
+prod,abs,Negeri Sembilan,2017,p5,86696.0
+prod,abs,Pahang,2017,p0,92192.0
+prod,abs,Pahang,2017,p1,63832.0
+prod,abs,Pahang,2017,p2,84635.0
+prod,abs,Pahang,2017,p3,209574.0
+prod,abs,Pahang,2017,p4,50170.0
+prod,abs,Pahang,2017,p5,98095.0
+prod,abs,Pulau Pinang,2017,p0,93110.0
+prod,abs,Pulau Pinang,2017,p1,116536.0
+prod,abs,Pulau Pinang,2017,p2,87421.0
+prod,abs,Pulau Pinang,2017,p3,119493.0
+prod,abs,Pulau Pinang,2017,p4,32442.0
+prod,abs,Pulau Pinang,2017,p5,84107.0
+prod,abs,Perak,2017,p0,78981.0
+prod,abs,Perak,2017,p1,76865.0
+prod,abs,Perak,2017,p2,89821.0
+prod,abs,Perak,2017,p3,80033.0
+prod,abs,Perak,2017,p4,26583.0
+prod,abs,Perak,2017,p5,87349.0
+prod,abs,Perlis,2017,p0,90963.0
+prod,abs,Perlis,2017,p1,272267.0
+prod,abs,Perlis,2017,p2,125986.0
+prod,abs,Perlis,2017,p3,70369.0
+prod,abs,Perlis,2017,p4,17135.0
+prod,abs,Perlis,2017,p5,84261.0
+prod,abs,Selangor,2017,p0,86004.0
+prod,abs,Selangor,2017,p1,45771.0
+prod,abs,Selangor,2017,p2,45733.0
+prod,abs,Selangor,2017,p3,114883.0
+prod,abs,Selangor,2017,p4,47419.0
+prod,abs,Selangor,2017,p5,81096.0
+prod,abs,Terengganu,2017,p0,104188.0
+prod,abs,Terengganu,2017,p1,42602.0
+prod,abs,Terengganu,2017,p2,96632.0
+prod,abs,Terengganu,2017,p3,428953.0
+prod,abs,Terengganu,2017,p4,29292.0
+prod,abs,Terengganu,2017,p5,92511.0
+prod,abs,Sabah,2017,p0,65880.0
+prod,abs,Sabah,2017,p1,22759.0
+prod,abs,Sabah,2017,p2,4768084.0
+prod,abs,Sabah,2017,p3,81732.0
+prod,abs,Sabah,2017,p4,25913.0
+prod,abs,Sabah,2017,p5,72444.0
+prod,abs,Sarawak,2017,p0,124055.0
+prod,abs,Sarawak,2017,p1,56757.0
+prod,abs,Sarawak,2017,p2,2602110.0
+prod,abs,Sarawak,2017,p3,302683.0
+prod,abs,Sarawak,2017,p4,37558.0
+prod,abs,Sarawak,2017,p5,85043.0
+prod,abs,W.P. Kuala Lumpur,2017,p0,87861.0
+prod,abs,W.P. Kuala Lumpur,2017,p1,30127.0
+prod,abs,W.P. Kuala Lumpur,2017,p2,12431.0
+prod,abs,W.P. Kuala Lumpur,2017,p3,55593.0
+prod,abs,W.P. Kuala Lumpur,2017,p4,66949.0
+prod,abs,W.P. Kuala Lumpur,2017,p5,90823.0
+prod,abs,W.P. Labuan,2017,p0,187150.0
+prod,abs,W.P. Labuan,2017,p1,271072.0
+prod,abs,W.P. Labuan,2017,p3,411960.0
+prod,abs,W.P. Labuan,2017,p4,38283.0
+prod,abs,W.P. Labuan,2017,p5,174698.0
+prod,abs,W.P. Putrajaya,2017,p0,262286.0
+prod,abs,W.P. Putrajaya,2017,p1,9205.0
+prod,abs,W.P. Putrajaya,2017,p3,15295.0
+prod,abs,W.P. Putrajaya,2017,p4,66628.0
+prod,abs,W.P. Putrajaya,2017,p5,377334.0
+prod,abs,Supra,2017,p0,4989519.0
+prod,abs,Supra,2017,p2,4989519.0
+prod,abs,Malaysia,2017,p0,89964.0
+prod,abs,Malaysia,2017,p1,54102.0
+prod,abs,Malaysia,2017,p2,1313956.0
+prod,abs,Malaysia,2017,p3,119011.0
+prod,abs,Malaysia,2017,p4,42422.0
+prod,abs,Malaysia,2017,p5,84102.0
+prod,abs,Johor,2018,p0,73401.0
+prod,abs,Johor,2018,p1,83837.0
+prod,abs,Johor,2018,p2,141725.0
+prod,abs,Johor,2018,p3,74790.0
+prod,abs,Johor,2018,p4,39899.0
+prod,abs,Johor,2018,p5,76975.0
+prod,abs,Kedah,2018,p0,76257.0
+prod,abs,Kedah,2018,p1,66684.0
+prod,abs,Kedah,2018,p2,220752.0
+prod,abs,Kedah,2018,p3,102265.0
+prod,abs,Kedah,2018,p4,25670.0
+prod,abs,Kedah,2018,p5,73774.0
+prod,abs,Kelantan,2018,p0,63848.0
+prod,abs,Kelantan,2018,p1,82501.0
+prod,abs,Kelantan,2018,p2,167144.0
+prod,abs,Kelantan,2018,p3,50041.0
+prod,abs,Kelantan,2018,p4,10373.0
+prod,abs,Kelantan,2018,p5,66020.0
+prod,abs,Melaka,2018,p0,104886.0
+prod,abs,Melaka,2018,p1,150455.0
+prod,abs,Melaka,2018,p2,123468.0
+prod,abs,Melaka,2018,p3,165378.0
+prod,abs,Melaka,2018,p4,54185.0
+prod,abs,Melaka,2018,p5,79952.0
+prod,abs,Negeri Sembilan,2018,p0,100363.0
+prod,abs,Negeri Sembilan,2018,p1,59273.0
+prod,abs,Negeri Sembilan,2018,p2,126548.0
+prod,abs,Negeri Sembilan,2018,p3,183931.0
+prod,abs,Negeri Sembilan,2018,p4,34208.0
+prod,abs,Negeri Sembilan,2018,p5,89256.0
+prod,abs,Pahang,2018,p0,92594.0
+prod,abs,Pahang,2018,p1,62187.0
+prod,abs,Pahang,2018,p2,90028.0
+prod,abs,Pahang,2018,p3,211510.0
+prod,abs,Pahang,2018,p4,38572.0
+prod,abs,Pahang,2018,p5,101426.0
+prod,abs,Pulau Pinang,2018,p0,94507.0
+prod,abs,Pulau Pinang,2018,p1,99689.0
+prod,abs,Pulau Pinang,2018,p2,97273.0
+prod,abs,Pulau Pinang,2018,p3,121846.0
+prod,abs,Pulau Pinang,2018,p4,30166.0
+prod,abs,Pulau Pinang,2018,p5,86476.0
+prod,abs,Perak,2018,p0,81565.0
+prod,abs,Perak,2018,p1,78131.0
+prod,abs,Perak,2018,p2,98400.0
+prod,abs,Perak,2018,p3,81885.0
+prod,abs,Perak,2018,p4,28152.0
+prod,abs,Perak,2018,p5,90822.0
+prod,abs,Perlis,2018,p0,89655.0
+prod,abs,Perlis,2018,p1,214676.0
+prod,abs,Perlis,2018,p2,141523.0
+prod,abs,Perlis,2018,p3,72214.0
+prod,abs,Perlis,2018,p4,21932.0
+prod,abs,Perlis,2018,p5,83680.0
+prod,abs,Selangor,2018,p0,89267.0
+prod,abs,Selangor,2018,p1,45752.0
+prod,abs,Selangor,2018,p2,51848.0
+prod,abs,Selangor,2018,p3,119855.0
+prod,abs,Selangor,2018,p4,49651.0
+prod,abs,Selangor,2018,p5,84469.0
+prod,abs,Terengganu,2018,p0,103937.0
+prod,abs,Terengganu,2018,p1,40591.0
+prod,abs,Terengganu,2018,p2,104534.0
+prod,abs,Terengganu,2018,p3,439028.0
+prod,abs,Terengganu,2018,p4,26064.0
+prod,abs,Terengganu,2018,p5,92732.0
+prod,abs,Sabah,2018,p0,66317.0
+prod,abs,Sabah,2018,p1,23234.0
+prod,abs,Sabah,2018,p2,4882716.0
+prod,abs,Sabah,2018,p3,82486.0
+prod,abs,Sabah,2018,p4,31324.0
+prod,abs,Sabah,2018,p5,73474.0
+prod,abs,Sarawak,2018,p0,125498.0
+prod,abs,Sarawak,2018,p1,58451.0
+prod,abs,Sarawak,2018,p2,2729397.0
+prod,abs,Sarawak,2018,p3,300486.0
+prod,abs,Sarawak,2018,p4,37550.0
+prod,abs,Sarawak,2018,p5,87529.0
+prod,abs,W.P. Kuala Lumpur,2018,p0,91534.0
+prod,abs,W.P. Kuala Lumpur,2018,p1,30294.0
+prod,abs,W.P. Kuala Lumpur,2018,p2,13263.0
+prod,abs,W.P. Kuala Lumpur,2018,p3,55611.0
+prod,abs,W.P. Kuala Lumpur,2018,p4,68770.0
+prod,abs,W.P. Kuala Lumpur,2018,p5,94974.0
+prod,abs,W.P. Labuan,2018,p0,192993.0
+prod,abs,W.P. Labuan,2018,p1,200796.0
+prod,abs,W.P. Labuan,2018,p3,434397.0
+prod,abs,W.P. Labuan,2018,p4,44415.0
+prod,abs,W.P. Labuan,2018,p5,181128.0
+prod,abs,W.P. Putrajaya,2018,p0,280903.0
+prod,abs,W.P. Putrajaya,2018,p1,8203.0
+prod,abs,W.P. Putrajaya,2018,p3,19015.0
+prod,abs,W.P. Putrajaya,2018,p4,81088.0
+prod,abs,W.P. Putrajaya,2018,p5,388238.0
+prod,abs,Supra,2018,p0,5283622.0
+prod,abs,Supra,2018,p2,5283622.0
+prod,abs,Malaysia,2018,p0,92083.0
+prod,abs,Malaysia,2018,p1,54040.0
+prod,abs,Malaysia,2018,p2,1367042.0
+prod,abs,Malaysia,2018,p3,121860.0
+prod,abs,Malaysia,2018,p4,43859.0
+prod,abs,Malaysia,2018,p5,87050.0
+prod,abs,Johor,2019,p0,74177.0
+prod,abs,Johor,2019,p1,81992.0
+prod,abs,Johor,2019,p2,161808.0
+prod,abs,Johor,2019,p3,76843.0
+prod,abs,Johor,2019,p4,31456.0
+prod,abs,Johor,2019,p5,78888.0
+prod,abs,Kedah,2019,p0,77666.0
+prod,abs,Kedah,2019,p1,66962.0
+prod,abs,Kedah,2019,p2,237519.0
+prod,abs,Kedah,2019,p3,103855.0
+prod,abs,Kedah,2019,p4,27897.0
+prod,abs,Kedah,2019,p5,75246.0
+prod,abs,Kelantan,2019,p0,66633.0
+prod,abs,Kelantan,2019,p1,90423.0
+prod,abs,Kelantan,2019,p2,192001.0
+prod,abs,Kelantan,2019,p3,49632.0
+prod,abs,Kelantan,2019,p4,12700.0
+prod,abs,Kelantan,2019,p5,67562.0
+prod,abs,Melaka,2019,p0,105672.0
+prod,abs,Melaka,2019,p1,144339.0
+prod,abs,Melaka,2019,p2,132630.0
+prod,abs,Melaka,2019,p3,167813.0
+prod,abs,Melaka,2019,p4,49332.0
+prod,abs,Melaka,2019,p5,82383.0
+prod,abs,Negeri Sembilan,2019,p0,104233.0
+prod,abs,Negeri Sembilan,2019,p1,64984.0
+prod,abs,Negeri Sembilan,2019,p2,133303.0
+prod,abs,Negeri Sembilan,2019,p3,182894.0
+prod,abs,Negeri Sembilan,2019,p4,34384.0
+prod,abs,Negeri Sembilan,2019,p5,94508.0
+prod,abs,Pahang,2019,p0,95136.0
+prod,abs,Pahang,2019,p1,64449.0
+prod,abs,Pahang,2019,p2,104242.0
+prod,abs,Pahang,2019,p3,217596.0
+prod,abs,Pahang,2019,p4,29524.0
+prod,abs,Pahang,2019,p5,104261.0
+prod,abs,Pulau Pinang,2019,p0,95581.0
+prod,abs,Pulau Pinang,2019,p1,100235.0
+prod,abs,Pulau Pinang,2019,p2,103190.0
+prod,abs,Pulau Pinang,2019,p3,121617.0
+prod,abs,Pulau Pinang,2019,p4,31086.0
+prod,abs,Pulau Pinang,2019,p5,88484.0
+prod,abs,Perak,2019,p0,83542.0
+prod,abs,Perak,2019,p1,78858.0
+prod,abs,Perak,2019,p2,107365.0
+prod,abs,Perak,2019,p3,83059.0
+prod,abs,Perak,2019,p4,31514.0
+prod,abs,Perak,2019,p5,92658.0
+prod,abs,Perlis,2019,p0,92369.0
+prod,abs,Perlis,2019,p1,292647.0
+prod,abs,Perlis,2019,p2,144659.0
+prod,abs,Perlis,2019,p3,71674.0
+prod,abs,Perlis,2019,p4,25872.0
+prod,abs,Perlis,2019,p5,83498.0
+prod,abs,Selangor,2019,p0,93167.0
+prod,abs,Selangor,2019,p1,49364.0
+prod,abs,Selangor,2019,p2,60658.0
+prod,abs,Selangor,2019,p3,124107.0
+prod,abs,Selangor,2019,p4,56670.0
+prod,abs,Selangor,2019,p5,87280.0
+prod,abs,Terengganu,2019,p0,104273.0
+prod,abs,Terengganu,2019,p1,41831.0
+prod,abs,Terengganu,2019,p2,111200.0
+prod,abs,Terengganu,2019,p3,427402.0
+prod,abs,Terengganu,2019,p4,26405.0
+prod,abs,Terengganu,2019,p5,94157.0
+prod,abs,Sabah,2019,p0,65170.0
+prod,abs,Sabah,2019,p1,22608.0
+prod,abs,Sabah,2019,p2,4796912.0
+prod,abs,Sabah,2019,p3,80043.0
+prod,abs,Sabah,2019,p4,33091.0
+prod,abs,Sabah,2019,p5,74665.0
+prod,abs,Sarawak,2019,p0,125860.0
+prod,abs,Sarawak,2019,p1,55996.0
+prod,abs,Sarawak,2019,p2,2820342.0
+prod,abs,Sarawak,2019,p3,306817.0
+prod,abs,Sarawak,2019,p4,38033.0
+prod,abs,Sarawak,2019,p5,89821.0
+prod,abs,W.P. Kuala Lumpur,2019,p0,95069.0
+prod,abs,W.P. Kuala Lumpur,2019,p1,30281.0
+prod,abs,W.P. Kuala Lumpur,2019,p2,13678.0
+prod,abs,W.P. Kuala Lumpur,2019,p3,56076.0
+prod,abs,W.P. Kuala Lumpur,2019,p4,73792.0
+prod,abs,W.P. Kuala Lumpur,2019,p5,98319.0
+prod,abs,W.P. Labuan,2019,p0,199183.0
+prod,abs,W.P. Labuan,2019,p1,217217.0
+prod,abs,W.P. Labuan,2019,p3,445539.0
+prod,abs,W.P. Labuan,2019,p4,52846.0
+prod,abs,W.P. Labuan,2019,p5,189021.0
+prod,abs,W.P. Putrajaya,2019,p0,287170.0
+prod,abs,W.P. Putrajaya,2019,p1,8450.0
+prod,abs,W.P. Putrajaya,2019,p3,19265.0
+prod,abs,W.P. Putrajaya,2019,p4,92504.0
+prod,abs,W.P. Putrajaya,2019,p5,377990.0
+prod,abs,Supra,2019,p0,5387421.0
+prod,abs,Supra,2019,p2,5387421.0
+prod,abs,Malaysia,2019,p0,94138.0
+prod,abs,Malaysia,2019,p1,54225.0
+prod,abs,Malaysia,2019,p2,1363562.0
+prod,abs,Malaysia,2019,p3,123881.0
+prod,abs,Malaysia,2019,p4,45421.0
+prod,abs,Malaysia,2019,p5,89568.0
+prod,abs,Johor,2020,p0,70038.0
+prod,abs,Johor,2020,p1,80149.0
+prod,abs,Johor,2020,p2,133358.0
+prod,abs,Johor,2020,p3,73512.0
+prod,abs,Johor,2020,p4,20594.0
+prod,abs,Johor,2020,p5,75047.0
+prod,abs,Kedah,2020,p0,76833.0
+prod,abs,Kedah,2020,p1,67655.0
+prod,abs,Kedah,2020,p2,213282.0
+prod,abs,Kedah,2020,p3,105569.0
+prod,abs,Kedah,2020,p4,29248.0
+prod,abs,Kedah,2020,p5,72641.0
+prod,abs,Kelantan,2020,p0,66994.0
+prod,abs,Kelantan,2020,p1,91144.0
+prod,abs,Kelantan,2020,p2,159079.0
+prod,abs,Kelantan,2020,p3,48322.0
+prod,abs,Kelantan,2020,p4,14003.0
+prod,abs,Kelantan,2020,p5,67830.0
+prod,abs,Melaka,2020,p0,99788.0
+prod,abs,Melaka,2020,p1,136199.0
+prod,abs,Melaka,2020,p2,115757.0
+prod,abs,Melaka,2020,p3,161495.0
+prod,abs,Melaka,2020,p4,36221.0
+prod,abs,Melaka,2020,p5,78391.0
+prod,abs,Negeri Sembilan,2020,p0,99563.0
+prod,abs,Negeri Sembilan,2020,p1,57903.0
+prod,abs,Negeri Sembilan,2020,p2,114974.0
+prod,abs,Negeri Sembilan,2020,p3,170900.0
+prod,abs,Negeri Sembilan,2020,p4,26320.0
+prod,abs,Negeri Sembilan,2020,p5,92979.0
+prod,abs,Pahang,2020,p0,89565.0
+prod,abs,Pahang,2020,p1,63711.0
+prod,abs,Pahang,2020,p2,85401.0
+prod,abs,Pahang,2020,p3,208737.0
+prod,abs,Pahang,2020,p4,24830.0
+prod,abs,Pahang,2020,p5,95683.0
+prod,abs,Pulau Pinang,2020,p0,91716.0
+prod,abs,Pulau Pinang,2020,p1,89071.0
+prod,abs,Pulau Pinang,2020,p2,82695.0
+prod,abs,Pulau Pinang,2020,p3,119138.0
+prod,abs,Pulau Pinang,2020,p4,27084.0
+prod,abs,Pulau Pinang,2020,p5,82986.0
+prod,abs,Perak,2020,p0,80417.0
+prod,abs,Perak,2020,p1,70468.0
+prod,abs,Perak,2020,p2,92627.0
+prod,abs,Perak,2020,p3,86743.0
+prod,abs,Perak,2020,p4,26648.0
+prod,abs,Perak,2020,p5,89376.0
+prod,abs,Perlis,2020,p0,83577.0
+prod,abs,Perlis,2020,p1,169061.0
+prod,abs,Perlis,2020,p2,133012.0
+prod,abs,Perlis,2020,p3,69644.0
+prod,abs,Perlis,2020,p4,25045.0
+prod,abs,Perlis,2020,p5,80372.0
+prod,abs,Selangor,2020,p0,87544.0
+prod,abs,Selangor,2020,p1,43924.0
+prod,abs,Selangor,2020,p2,54573.0
+prod,abs,Selangor,2020,p3,123134.0
+prod,abs,Selangor,2020,p4,52950.0
+prod,abs,Selangor,2020,p5,80477.0
+prod,abs,Terengganu,2020,p0,98467.0
+prod,abs,Terengganu,2020,p1,38438.0
+prod,abs,Terengganu,2020,p2,96369.0
+prod,abs,Terengganu,2020,p3,386168.0
+prod,abs,Terengganu,2020,p4,25874.0
+prod,abs,Terengganu,2020,p5,91818.0
+prod,abs,Sabah,2020,p0,63336.0
+prod,abs,Sabah,2020,p1,23090.0
+prod,abs,Sabah,2020,p2,4294723.0
+prod,abs,Sabah,2020,p3,78380.0
+prod,abs,Sabah,2020,p4,28020.0
+prod,abs,Sabah,2020,p5,71118.0
+prod,abs,Sarawak,2020,p0,120649.0
+prod,abs,Sarawak,2020,p1,52188.0
+prod,abs,Sarawak,2020,p2,2692421.0
+prod,abs,Sarawak,2020,p3,293897.0
+prod,abs,Sarawak,2020,p4,37079.0
+prod,abs,Sarawak,2020,p5,85933.0
+prod,abs,W.P. Kuala Lumpur,2020,p0,87986.0
+prod,abs,W.P. Kuala Lumpur,2020,p1,30287.0
+prod,abs,W.P. Kuala Lumpur,2020,p2,12837.0
+prod,abs,W.P. Kuala Lumpur,2020,p3,55311.0
+prod,abs,W.P. Kuala Lumpur,2020,p4,55787.0
+prod,abs,W.P. Kuala Lumpur,2020,p5,91954.0
+prod,abs,W.P. Labuan,2020,p0,198720.0
+prod,abs,W.P. Labuan,2020,p1,215202.0
+prod,abs,W.P. Labuan,2020,p3,448868.0
+prod,abs,W.P. Labuan,2020,p4,47986.0
+prod,abs,W.P. Labuan,2020,p5,188573.0
+prod,abs,W.P. Putrajaya,2020,p0,275700.0
+prod,abs,W.P. Putrajaya,2020,p1,8981.0
+prod,abs,W.P. Putrajaya,2020,p3,17050.0
+prod,abs,W.P. Putrajaya,2020,p4,52347.0
+prod,abs,W.P. Putrajaya,2020,p5,364368.0
+prod,abs,Supra,2020,p0,4828707.0
+prod,abs,Supra,2020,p2,4828707.0
+prod,abs,Malaysia,2020,p0,89179.0
+prod,abs,Malaysia,2020,p1,53116.0
+prod,abs,Malaysia,2020,p2,1259637.0
+prod,abs,Malaysia,2020,p3,120550.0
+prod,abs,Malaysia,2020,p4,38322.0
+prod,abs,Malaysia,2020,p5,84480.0
+prod,abs,Johor,2021,p0,71085.0
+prod,abs,Johor,2021,p1,78056.0
+prod,abs,Johor,2021,p2,116512.0
+prod,abs,Johor,2021,p3,75812.0
+prod,abs,Johor,2021,p4,18616.0
+prod,abs,Johor,2021,p5,75605.0
+prod,abs,Kedah,2021,p0,78504.0
+prod,abs,Kedah,2021,p1,76702.0
+prod,abs,Kedah,2021,p2,190132.0
+prod,abs,Kedah,2021,p3,108111.0
+prod,abs,Kedah,2021,p4,24390.0
+prod,abs,Kedah,2021,p5,73008.0
+prod,abs,Kelantan,2021,p0,68524.0
+prod,abs,Kelantan,2021,p1,97463.0
+prod,abs,Kelantan,2021,p2,159297.0
+prod,abs,Kelantan,2021,p3,49709.0
+prod,abs,Kelantan,2021,p4,13907.0
+prod,abs,Kelantan,2021,p5,68809.0
+prod,abs,Melaka,2021,p0,100704.0
+prod,abs,Melaka,2021,p1,139715.0
+prod,abs,Melaka,2021,p2,103893.0
+prod,abs,Melaka,2021,p3,164771.0
+prod,abs,Melaka,2021,p4,32339.0
+prod,abs,Melaka,2021,p5,79152.0
+prod,abs,Negeri Sembilan,2021,p0,102322.0
+prod,abs,Negeri Sembilan,2021,p1,64031.0
+prod,abs,Negeri Sembilan,2021,p2,105021.0
+prod,abs,Negeri Sembilan,2021,p3,177832.0
+prod,abs,Negeri Sembilan,2021,p4,25251.0
+prod,abs,Negeri Sembilan,2021,p5,94203.0
+prod,abs,Pahang,2021,p0,89884.0
+prod,abs,Pahang,2021,p1,63455.0
+prod,abs,Pahang,2021,p2,70509.0
+prod,abs,Pahang,2021,p3,214636.0
+prod,abs,Pahang,2021,p4,30243.0
+prod,abs,Pahang,2021,p5,93704.0
+prod,abs,Pulau Pinang,2021,p0,95722.0
+prod,abs,Pulau Pinang,2021,p1,79213.0
+prod,abs,Pulau Pinang,2021,p2,73400.0
+prod,abs,Pulau Pinang,2021,p3,129788.0
+prod,abs,Pulau Pinang,2021,p4,29445.0
+prod,abs,Pulau Pinang,2021,p5,83691.0
+prod,abs,Perak,2021,p0,82445.0
+prod,abs,Perak,2021,p1,72549.0
+prod,abs,Perak,2021,p2,86182.0
+prod,abs,Perak,2021,p3,92694.0
+prod,abs,Perak,2021,p4,24843.0
+prod,abs,Perak,2021,p5,90672.0
+prod,abs,Perlis,2021,p0,82617.0
+prod,abs,Perlis,2021,p1,142113.0
+prod,abs,Perlis,2021,p2,123687.0
+prod,abs,Perlis,2021,p3,74930.0
+prod,abs,Perlis,2021,p4,25791.0
+prod,abs,Perlis,2021,p5,80013.0
+prod,abs,Selangor,2021,p0,90684.0
+prod,abs,Selangor,2021,p1,46556.0
+prod,abs,Selangor,2021,p2,50312.0
+prod,abs,Selangor,2021,p3,135156.0
+prod,abs,Selangor,2021,p4,49890.0
+prod,abs,Selangor,2021,p5,81235.0
+prod,abs,Terengganu,2021,p0,101249.0
+prod,abs,Terengganu,2021,p1,37639.0
+prod,abs,Terengganu,2021,p2,92708.0
+prod,abs,Terengganu,2021,p3,408506.0
+prod,abs,Terengganu,2021,p4,25800.0
+prod,abs,Terengganu,2021,p5,91761.0
+prod,abs,Sabah,2021,p0,63431.0
+prod,abs,Sabah,2021,p1,22272.0
+prod,abs,Sabah,2021,p2,4286748.0
+prod,abs,Sabah,2021,p3,75421.0
+prod,abs,Sabah,2021,p4,30189.0
+prod,abs,Sabah,2021,p5,71652.0
+prod,abs,Sarawak,2021,p0,122268.0
+prod,abs,Sarawak,2021,p1,48601.0
+prod,abs,Sarawak,2021,p2,2605328.0
+prod,abs,Sarawak,2021,p3,321352.0
+prod,abs,Sarawak,2021,p4,40894.0
+prod,abs,Sarawak,2021,p5,87184.0
+prod,abs,W.P. Kuala Lumpur,2021,p0,87889.0
+prod,abs,W.P. Kuala Lumpur,2021,p1,30296.0
+prod,abs,W.P. Kuala Lumpur,2021,p2,12407.0
+prod,abs,W.P. Kuala Lumpur,2021,p3,56093.0
+prod,abs,W.P. Kuala Lumpur,2021,p4,48984.0
+prod,abs,W.P. Kuala Lumpur,2021,p5,92561.0
+prod,abs,W.P. Labuan,2021,p0,197676.0
+prod,abs,W.P. Labuan,2021,p1,271044.0
+prod,abs,W.P. Labuan,2021,p3,427390.0
+prod,abs,W.P. Labuan,2021,p4,44544.0
+prod,abs,W.P. Labuan,2021,p5,188081.0
+prod,abs,W.P. Putrajaya,2021,p0,288918.0
+prod,abs,W.P. Putrajaya,2021,p1,8277.0
+prod,abs,W.P. Putrajaya,2021,p3,18727.0
+prod,abs,W.P. Putrajaya,2021,p4,54051.0
+prod,abs,W.P. Putrajaya,2021,p5,375507.0
+prod,abs,Supra,2021,p0,4807642.0
+prod,abs,Supra,2021,p2,4807642.0
+prod,abs,Malaysia,2021,p0,90968.0
+prod,abs,Malaysia,2021,p1,52756.0
+prod,abs,Malaysia,2021,p2,1249966.0
+prod,abs,Malaysia,2021,p3,128618.0
+prod,abs,Malaysia,2021,p4,36696.0
+prod,abs,Malaysia,2021,p5,85150.0
+prod,abs,Johor,2022,p0,75287.0
+prod,abs,Johor,2022,p1,82338.0
+prod,abs,Johor,2022,p2,126594.0
+prod,abs,Johor,2022,p3,76984.0
+prod,abs,Johor,2022,p4,22226.0
+prod,abs,Johor,2022,p5,80826.0
+prod,abs,Kedah,2022,p0,81473.0
+prod,abs,Kedah,2022,p1,74848.0
+prod,abs,Kedah,2022,p2,204572.0
+prod,abs,Kedah,2022,p3,110025.0
+prod,abs,Kedah,2022,p4,30912.0
+prod,abs,Kedah,2022,p5,76046.0
+prod,abs,Kelantan,2022,p0,70143.0
+prod,abs,Kelantan,2022,p1,100123.0
+prod,abs,Kelantan,2022,p2,173114.0
+prod,abs,Kelantan,2022,p3,49210.0
+prod,abs,Kelantan,2022,p4,14547.0
+prod,abs,Kelantan,2022,p5,70916.0
+prod,abs,Melaka,2022,p0,106006.0
+prod,abs,Melaka,2022,p1,141579.0
+prod,abs,Melaka,2022,p2,110840.0
+prod,abs,Melaka,2022,p3,169945.0
+prod,abs,Melaka,2022,p4,33929.0
+prod,abs,Melaka,2022,p5,85587.0
+prod,abs,Negeri Sembilan,2022,p0,105843.0
+prod,abs,Negeri Sembilan,2022,p1,63997.0
+prod,abs,Negeri Sembilan,2022,p2,114464.0
+prod,abs,Negeri Sembilan,2022,p3,181905.0
+prod,abs,Negeri Sembilan,2022,p4,27365.0
+prod,abs,Negeri Sembilan,2022,p5,97992.0
+prod,abs,Pahang,2022,p0,98519.0
+prod,abs,Pahang,2022,p1,68919.0
+prod,abs,Pahang,2022,p2,79619.0
+prod,abs,Pahang,2022,p3,211447.0
+prod,abs,Pahang,2022,p4,31531.0
+prod,abs,Pahang,2022,p5,105548.0
+prod,abs,Pulau Pinang,2022,p0,104450.0
+prod,abs,Pulau Pinang,2022,p1,85554.0
+prod,abs,Pulau Pinang,2022,p2,77634.0
+prod,abs,Pulau Pinang,2022,p3,144039.0
+prod,abs,Pulau Pinang,2022,p4,31914.0
+prod,abs,Pulau Pinang,2022,p5,89490.0
+prod,abs,Perak,2022,p0,84595.0
+prod,abs,Perak,2022,p1,73166.0
+prod,abs,Perak,2022,p2,96402.0
+prod,abs,Perak,2022,p3,89987.0
+prod,abs,Perak,2022,p4,27346.0
+prod,abs,Perak,2022,p5,93965.0
+prod,abs,Perlis,2022,p0,85935.0
+prod,abs,Perlis,2022,p1,194283.0
+prod,abs,Perlis,2022,p2,133728.0
+prod,abs,Perlis,2022,p3,74114.0
+prod,abs,Perlis,2022,p4,26866.0
+prod,abs,Perlis,2022,p5,80135.0
+prod,abs,Selangor,2022,p0,98279.0
+prod,abs,Selangor,2022,p1,52399.0
+prod,abs,Selangor,2022,p2,55940.0
+prod,abs,Selangor,2022,p3,142265.0
+prod,abs,Selangor,2022,p4,51803.0
+prod,abs,Selangor,2022,p5,88538.0
+prod,abs,Terengganu,2022,p0,104590.0
+prod,abs,Terengganu,2022,p1,36624.0
+prod,abs,Terengganu,2022,p2,98497.0
+prod,abs,Terengganu,2022,p3,426584.0
+prod,abs,Terengganu,2022,p4,27057.0
+prod,abs,Terengganu,2022,p5,93072.0
+prod,abs,Sabah,2022,p0,64106.0
+prod,abs,Sabah,2022,p1,21749.0
+prod,abs,Sabah,2022,p2,4381405.0
+prod,abs,Sabah,2022,p3,76388.0
+prod,abs,Sabah,2022,p4,31381.0
+prod,abs,Sabah,2022,p5,74593.0
+prod,abs,Sarawak,2022,p0,127628.0
+prod,abs,Sarawak,2022,p1,49126.0
+prod,abs,Sarawak,2022,p2,2767073.0
+prod,abs,Sarawak,2022,p3,329638.0
+prod,abs,Sarawak,2022,p4,42787.0
+prod,abs,Sarawak,2022,p5,91969.0
+prod,abs,W.P. Kuala Lumpur,2022,p0,93090.0
+prod,abs,W.P. Kuala Lumpur,2022,p1,29715.0
+prod,abs,W.P. Kuala Lumpur,2022,p2,13074.0
+prod,abs,W.P. Kuala Lumpur,2022,p3,57085.0
+prod,abs,W.P. Kuala Lumpur,2022,p4,48393.0
+prod,abs,W.P. Kuala Lumpur,2022,p5,99514.0
+prod,abs,W.P. Labuan,2022,p0,198069.0
+prod,abs,W.P. Labuan,2022,p1,207919.0
+prod,abs,W.P. Labuan,2022,p3,412249.0
+prod,abs,W.P. Labuan,2022,p4,47684.0
+prod,abs,W.P. Labuan,2022,p5,189394.0
+prod,abs,W.P. Putrajaya,2022,p0,304674.0
+prod,abs,W.P. Putrajaya,2022,p1,10192.0
+prod,abs,W.P. Putrajaya,2022,p3,22892.0
+prod,abs,W.P. Putrajaya,2022,p4,59842.0
+prod,abs,W.P. Putrajaya,2022,p5,381594.0
+prod,abs,Supra,2022,p0,4980234.0
+prod,abs,Supra,2022,p2,4980234.0
+prod,abs,Malaysia,2022,p0,96211.0
+prod,abs,Malaysia,2022,p1,53826.0
+prod,abs,Malaysia,2022,p2,1277878.0
+prod,abs,Malaysia,2022,p3,133937.0
+prod,abs,Malaysia,2022,p4,38668.0
+prod,abs,Malaysia,2022,p5,91002.0
+prod,abs,Johor,2023,p0,76922.0
+prod,abs,Johor,2023,p1,84655.0
+prod,abs,Johor,2023,p2,133856.0
+prod,abs,Johor,2023,p3,77541.0
+prod,abs,Johor,2023,p4,26268.0
+prod,abs,Johor,2023,p5,81702.0
+prod,abs,Kedah,2023,p0,80890.0
+prod,abs,Kedah,2023,p1,76756.0
+prod,abs,Kedah,2023,p2,213909.0
+prod,abs,Kedah,2023,p3,102687.0
+prod,abs,Kedah,2023,p4,38586.0
+prod,abs,Kedah,2023,p5,76840.0
+prod,abs,Kelantan,2023,p0,70289.0
+prod,abs,Kelantan,2023,p1,97734.0
+prod,abs,Kelantan,2023,p2,185286.0
+prod,abs,Kelantan,2023,p3,47122.0
+prod,abs,Kelantan,2023,p4,15811.0
+prod,abs,Kelantan,2023,p5,71540.0
+prod,abs,Melaka,2023,p0,106930.0
+prod,abs,Melaka,2023,p1,150724.0
+prod,abs,Melaka,2023,p2,115254.0
+prod,abs,Melaka,2023,p3,170382.0
+prod,abs,Melaka,2023,p4,36174.0
+prod,abs,Melaka,2023,p5,86362.0
+prod,abs,Negeri Sembilan,2023,p0,105096.0
+prod,abs,Negeri Sembilan,2023,p1,60028.0
+prod,abs,Negeri Sembilan,2023,p2,124161.0
+prod,abs,Negeri Sembilan,2023,p3,176374.0
+prod,abs,Negeri Sembilan,2023,p4,25788.0
+prod,abs,Negeri Sembilan,2023,p5,99627.0
+prod,abs,Pahang,2023,p0,101356.0
+prod,abs,Pahang,2023,p1,68933.0
+prod,abs,Pahang,2023,p2,86987.0
+prod,abs,Pahang,2023,p3,206838.0
+prod,abs,Pahang,2023,p4,46510.0
+prod,abs,Pahang,2023,p5,108513.0
+prod,abs,Pulau Pinang,2023,p0,103643.0
+prod,abs,Pulau Pinang,2023,p1,81783.0
+prod,abs,Pulau Pinang,2023,p2,79966.0
+prod,abs,Pulau Pinang,2023,p3,136672.0
+prod,abs,Pulau Pinang,2023,p4,38135.0
+prod,abs,Pulau Pinang,2023,p5,91712.0
+prod,abs,Perak,2023,p0,85402.0
+prod,abs,Perak,2023,p1,77194.0
+prod,abs,Perak,2023,p2,104616.0
+prod,abs,Perak,2023,p3,90019.0
+prod,abs,Perak,2023,p4,25976.0
+prod,abs,Perak,2023,p5,94176.0
+prod,abs,Perlis,2023,p0,85450.0
+prod,abs,Perlis,2023,p1,219874.0
+prod,abs,Perlis,2023,p2,139991.0
+prod,abs,Perlis,2023,p3,74101.0
+prod,abs,Perlis,2023,p4,28604.0
+prod,abs,Perlis,2023,p5,78233.0
+prod,abs,Selangor,2023,p0,100233.0
+prod,abs,Selangor,2023,p1,45376.0
+prod,abs,Selangor,2023,p2,58197.0
+prod,abs,Selangor,2023,p3,141168.0
+prod,abs,Selangor,2023,p4,55774.0
+prod,abs,Selangor,2023,p5,90732.0
+prod,abs,Terengganu,2023,p0,104350.0
+prod,abs,Terengganu,2023,p1,38616.0
+prod,abs,Terengganu,2023,p2,100426.0
+prod,abs,Terengganu,2023,p3,413107.0
+prod,abs,Terengganu,2023,p4,27895.0
+prod,abs,Terengganu,2023,p5,92637.0
+prod,abs,Sabah,2023,p0,63232.0
+prod,abs,Sabah,2023,p1,21460.0
+prod,abs,Sabah,2023,p2,4247765.0
+prod,abs,Sabah,2023,p3,77103.0
+prod,abs,Sabah,2023,p4,29859.0
+prod,abs,Sabah,2023,p5,75329.0
+prod,abs,Sarawak,2023,p0,126174.0
+prod,abs,Sarawak,2023,p1,49365.0
+prod,abs,Sarawak,2023,p2,2788993.0
+prod,abs,Sarawak,2023,p3,309976.0
+prod,abs,Sarawak,2023,p4,45111.0
+prod,abs,Sarawak,2023,p5,93922.0
+prod,abs,W.P. Kuala Lumpur,2023,p0,93767.0
+prod,abs,W.P. Kuala Lumpur,2023,p1,29703.0
+prod,abs,W.P. Kuala Lumpur,2023,p2,13544.0
+prod,abs,W.P. Kuala Lumpur,2023,p3,57865.0
+prod,abs,W.P. Kuala Lumpur,2023,p4,42949.0
+prod,abs,W.P. Kuala Lumpur,2023,p5,101220.0
+prod,abs,W.P. Labuan,2023,p0,195804.0
+prod,abs,W.P. Labuan,2023,p1,235959.0
+prod,abs,W.P. Labuan,2023,p3,408047.0
+prod,abs,W.P. Labuan,2023,p4,48054.0
+prod,abs,W.P. Labuan,2023,p5,186329.0
+prod,abs,W.P. Putrajaya,2023,p0,312968.0
+prod,abs,W.P. Putrajaya,2023,p1,11121.0
+prod,abs,W.P. Putrajaya,2023,p3,25546.0
+prod,abs,W.P. Putrajaya,2023,p4,48332.0
+prod,abs,W.P. Putrajaya,2023,p5,390205.0
+prod,abs,Supra,2023,p0,5090711.0
+prod,abs,Supra,2023,p2,5090711.0
+prod,abs,Malaysia,2023,p0,96953.0
+prod,abs,Malaysia,2023,p1,53680.0
+prod,abs,Malaysia,2023,p2,1278721.0
+prod,abs,Malaysia,2023,p3,131156.0
+prod,abs,Malaysia,2023,p4,40522.0
+prod,abs,Malaysia,2023,p5,92551.0
+prod,abs,Johor,2024,p0,81214.0
+prod,abs,Johor,2024,p1,89057.0
+prod,abs,Johor,2024,p2,149160.0
+prod,abs,Johor,2024,p3,80692.0
+prod,abs,Johor,2024,p4,40341.0
+prod,abs,Johor,2024,p5,84174.0
+prod,abs,Kedah,2024,p0,83295.0
+prod,abs,Kedah,2024,p1,84397.0
+prod,abs,Kedah,2024,p2,205880.0
+prod,abs,Kedah,2024,p3,106476.0
+prod,abs,Kedah,2024,p4,32492.0
+prod,abs,Kedah,2024,p5,78687.0
+prod,abs,Kelantan,2024,p0,71838.0
+prod,abs,Kelantan,2024,p1,100430.0
+prod,abs,Kelantan,2024,p2,199740.0
+prod,abs,Kelantan,2024,p3,47597.0
+prod,abs,Kelantan,2024,p4,18767.0
+prod,abs,Kelantan,2024,p5,72765.0
+prod,abs,Melaka,2024,p0,110840.0
+prod,abs,Melaka,2024,p1,161725.0
+prod,abs,Melaka,2024,p2,121250.0
+prod,abs,Melaka,2024,p3,174103.0
+prod,abs,Melaka,2024,p4,43813.0
+prod,abs,Melaka,2024,p5,89754.0
+prod,abs,Negeri Sembilan,2024,p0,108180.0
+prod,abs,Negeri Sembilan,2024,p1,61245.0
+prod,abs,Negeri Sembilan,2024,p2,118113.0
+prod,abs,Negeri Sembilan,2024,p3,180424.0
+prod,abs,Negeri Sembilan,2024,p4,27491.0
+prod,abs,Negeri Sembilan,2024,p5,103182.0
+prod,abs,Pahang,2024,p0,107189.0
+prod,abs,Pahang,2024,p1,77847.0
+prod,abs,Pahang,2024,p2,86050.0
+prod,abs,Pahang,2024,p3,206128.0
+prod,abs,Pahang,2024,p4,51982.0
+prod,abs,Pahang,2024,p5,111895.0
+prod,abs,Pulau Pinang,2024,p0,106852.0
+prod,abs,Pulau Pinang,2024,p1,86262.0
+prod,abs,Pulau Pinang,2024,p2,82469.0
+prod,abs,Pulau Pinang,2024,p3,139707.0
+prod,abs,Pulau Pinang,2024,p4,42019.0
+prod,abs,Pulau Pinang,2024,p5,94646.0
+prod,abs,Perak,2024,p0,88634.0
+prod,abs,Perak,2024,p1,80303.0
+prod,abs,Perak,2024,p2,103977.0
+prod,abs,Perak,2024,p3,93989.0
+prod,abs,Perak,2024,p4,29046.0
+prod,abs,Perak,2024,p5,97136.0
+prod,abs,Perlis,2024,p0,85501.0
+prod,abs,Perlis,2024,p1,176563.0
+prod,abs,Perlis,2024,p2,144077.0
+prod,abs,Perlis,2024,p3,76120.0
+prod,abs,Perlis,2024,p4,35189.0
+prod,abs,Perlis,2024,p5,78685.0
+prod,abs,Selangor,2024,p0,104510.0
+prod,abs,Selangor,2024,p1,42743.0
+prod,abs,Selangor,2024,p2,65549.0
+prod,abs,Selangor,2024,p3,147997.0
+prod,abs,Selangor,2024,p4,62547.0
+prod,abs,Selangor,2024,p5,94529.0
+prod,abs,Terengganu,2024,p0,108135.0
+prod,abs,Terengganu,2024,p1,40945.0
+prod,abs,Terengganu,2024,p2,111523.0
+prod,abs,Terengganu,2024,p3,434612.0
+prod,abs,Terengganu,2024,p4,33119.0
+prod,abs,Terengganu,2024,p5,93995.0
+prod,abs,Sabah,2024,p0,62809.0
+prod,abs,Sabah,2024,p1,20300.0
+prod,abs,Sabah,2024,p2,4112808.0
+prod,abs,Sabah,2024,p3,73687.0
+prod,abs,Sabah,2024,p4,36829.0
+prod,abs,Sabah,2024,p5,77347.0
+prod,abs,Sarawak,2024,p0,130910.0
+prod,abs,Sarawak,2024,p1,51320.0
+prod,abs,Sarawak,2024,p2,2879473.0
+prod,abs,Sarawak,2024,p3,316311.0
+prod,abs,Sarawak,2024,p4,50137.0
+prod,abs,Sarawak,2024,p5,96981.0
+prod,abs,W.P. Kuala Lumpur,2024,p0,98004.0
+prod,abs,W.P. Kuala Lumpur,2024,p1,29749.0
+prod,abs,W.P. Kuala Lumpur,2024,p2,14033.0
+prod,abs,W.P. Kuala Lumpur,2024,p3,59482.0
+prod,abs,W.P. Kuala Lumpur,2024,p4,51098.0
+prod,abs,W.P. Kuala Lumpur,2024,p5,105139.0
+prod,abs,W.P. Labuan,2024,p0,202106.0
+prod,abs,W.P. Labuan,2024,p1,230358.0
+prod,abs,W.P. Labuan,2024,p3,419476.0
+prod,abs,W.P. Labuan,2024,p4,45953.0
+prod,abs,W.P. Labuan,2024,p5,194343.0
+prod,abs,W.P. Putrajaya,2024,p0,326335.0
+prod,abs,W.P. Putrajaya,2024,p1,11259.0
+prod,abs,W.P. Putrajaya,2024,p3,28290.0
+prod,abs,W.P. Putrajaya,2024,p4,57716.0
+prod,abs,W.P. Putrajaya,2024,p5,395736.0
+prod,abs,Supra,2024,p0,5141890.0
+prod,abs,Supra,2024,p2,5141890.0
+prod,abs,Malaysia,2024,p0,100570.0
+prod,abs,Malaysia,2024,p1,55300.0
+prod,abs,Malaysia,2024,p2,1291209.0
+prod,abs,Malaysia,2024,p3,135351.0
+prod,abs,Malaysia,2024,p4,47357.0
+prod,abs,Malaysia,2024,p5,95784.0
+prod,abs,Johor,2025,p0,86568.0
+prod,abs,Johor,2025,p1,88063.0
+prod,abs,Johor,2025,p2,143647.0
+prod,abs,Johor,2025,p3,84039.0
+prod,abs,Johor,2025,p4,50023.0
+prod,abs,Johor,2025,p5,90906.0
+prod,abs,Kedah,2025,p0,84494.0
+prod,abs,Kedah,2025,p1,74363.0
+prod,abs,Kedah,2025,p2,197483.0
+prod,abs,Kedah,2025,p3,109189.0
+prod,abs,Kedah,2025,p4,31799.0
+prod,abs,Kedah,2025,p5,81433.0
+prod,abs,Kelantan,2025,p0,74239.0
+prod,abs,Kelantan,2025,p1,102735.0
+prod,abs,Kelantan,2025,p2,192515.0
+prod,abs,Kelantan,2025,p3,53127.0
+prod,abs,Kelantan,2025,p4,21065.0
+prod,abs,Kelantan,2025,p5,74655.0
+prod,abs,Melaka,2025,p0,113134.0
+prod,abs,Melaka,2025,p1,156059.0
+prod,abs,Melaka,2025,p2,120967.0
+prod,abs,Melaka,2025,p3,175831.0
+prod,abs,Melaka,2025,p4,43115.0
+prod,abs,Melaka,2025,p5,92997.0
+prod,abs,Negeri Sembilan,2025,p0,110230.0
+prod,abs,Negeri Sembilan,2025,p1,64248.0
+prod,abs,Negeri Sembilan,2025,p2,124845.0
+prod,abs,Negeri Sembilan,2025,p3,181201.0
+prod,abs,Negeri Sembilan,2025,p4,27473.0
+prod,abs,Negeri Sembilan,2025,p5,105020.0
+prod,abs,Pahang,2025,p0,109558.0
+prod,abs,Pahang,2025,p1,78475.0
+prod,abs,Pahang,2025,p2,83688.0
+prod,abs,Pahang,2025,p3,211027.0
+prod,abs,Pahang,2025,p4,51254.0
+prod,abs,Pahang,2025,p5,115578.0
+prod,abs,Pulau Pinang,2025,p0,112219.0
+prod,abs,Pulau Pinang,2025,p1,82562.0
+prod,abs,Pulau Pinang,2025,p2,80371.0
+prod,abs,Pulau Pinang,2025,p3,151383.0
+prod,abs,Pulau Pinang,2025,p4,46078.0
+prod,abs,Pulau Pinang,2025,p5,96424.0
+prod,abs,Perak,2025,p0,92421.0
+prod,abs,Perak,2025,p1,77477.0
+prod,abs,Perak,2025,p2,110909.0
+prod,abs,Perak,2025,p3,108583.0
+prod,abs,Perak,2025,p4,31224.0
+prod,abs,Perak,2025,p5,99442.0
+prod,abs,Perlis,2025,p0,86483.0
+prod,abs,Perlis,2025,p1,206271.0
+prod,abs,Perlis,2025,p2,146393.0
+prod,abs,Perlis,2025,p3,82021.0
+prod,abs,Perlis,2025,p4,30396.0
+prod,abs,Perlis,2025,p5,79054.0
+prod,abs,Selangor,2025,p0,110015.0
+prod,abs,Selangor,2025,p1,47696.0
+prod,abs,Selangor,2025,p2,69570.0
+prod,abs,Selangor,2025,p3,153572.0
+prod,abs,Selangor,2025,p4,74331.0
+prod,abs,Selangor,2025,p5,98341.0
+prod,abs,Terengganu,2025,p0,108193.0
+prod,abs,Terengganu,2025,p1,41389.0
+prod,abs,Terengganu,2025,p2,105859.0
+prod,abs,Terengganu,2025,p3,429107.0
+prod,abs,Terengganu,2025,p4,31416.0
+prod,abs,Terengganu,2025,p5,95772.0
+prod,abs,Sabah,2025,p0,65967.0
+prod,abs,Sabah,2025,p1,21134.0
+prod,abs,Sabah,2025,p2,4207082.0
+prod,abs,Sabah,2025,p3,73641.0
+prod,abs,Sabah,2025,p4,46994.0
+prod,abs,Sabah,2025,p5,78886.0
+prod,abs,Sarawak,2025,p0,134942.0
+prod,abs,Sarawak,2025,p1,54449.0
+prod,abs,Sarawak,2025,p2,2932786.0
+prod,abs,Sarawak,2025,p3,319886.0
+prod,abs,Sarawak,2025,p4,54319.0
+prod,abs,Sarawak,2025,p5,100684.0
+prod,abs,W.P. Kuala Lumpur,2025,p0,101610.0
+prod,abs,W.P. Kuala Lumpur,2025,p1,29416.0
+prod,abs,W.P. Kuala Lumpur,2025,p2,14344.0
+prod,abs,W.P. Kuala Lumpur,2025,p3,61229.0
+prod,abs,W.P. Kuala Lumpur,2025,p4,51689.0
+prod,abs,W.P. Kuala Lumpur,2025,p5,109344.0
+prod,abs,W.P. Labuan,2025,p0,202742.0
+prod,abs,W.P. Labuan,2025,p1,234383.0
+prod,abs,W.P. Labuan,2025,p3,419860.0
+prod,abs,W.P. Labuan,2025,p4,46746.0
+prod,abs,W.P. Labuan,2025,p5,195143.0
+prod,abs,W.P. Putrajaya,2025,p0,337569.0
+prod,abs,W.P. Putrajaya,2025,p1,8546.0
+prod,abs,W.P. Putrajaya,2025,p3,30021.0
+prod,abs,W.P. Putrajaya,2025,p4,62322.0
+prod,abs,W.P. Putrajaya,2025,p5,401942.0
+prod,abs,Supra,2025,p0,5016139.0
+prod,abs,Supra,2025,p2,5016139.0
+prod,abs,Malaysia,2025,p0,104556.0
+prod,abs,Malaysia,2025,p1,56573.0
+prod,abs,Malaysia,2025,p2,1290563.0
+prod,abs,Malaysia,2025,p3,140732.0
+prod,abs,Malaysia,2025,p4,52753.0
+prod,abs,Malaysia,2025,p5,99403.0
+prod,growth_yoy,Johor,2016,p0,6.2
+prod,growth_yoy,Johor,2016,p1,7.6
+prod,growth_yoy,Johor,2016,p2,23.4
+prod,growth_yoy,Johor,2016,p3,5.0
+prod,growth_yoy,Johor,2016,p4,31.7
+prod,growth_yoy,Johor,2016,p5,1.6
+prod,growth_yoy,Kedah,2016,p0,2.1
+prod,growth_yoy,Kedah,2016,p1,-0.9
+prod,growth_yoy,Kedah,2016,p2,17.2
+prod,growth_yoy,Kedah,2016,p3,4.1
+prod,growth_yoy,Kedah,2016,p4,13.8
+prod,growth_yoy,Kedah,2016,p5,1.5
+prod,growth_yoy,Kelantan,2016,p0,4.9
+prod,growth_yoy,Kelantan,2016,p1,16.3
+prod,growth_yoy,Kelantan,2016,p2,14.7
+prod,growth_yoy,Kelantan,2016,p3,4.8
+prod,growth_yoy,Kelantan,2016,p4,22.4
+prod,growth_yoy,Kelantan,2016,p5,2.2
+prod,growth_yoy,Melaka,2016,p0,2.6
+prod,growth_yoy,Melaka,2016,p1,7.0
+prod,growth_yoy,Melaka,2016,p2,20.7
+prod,growth_yoy,Melaka,2016,p3,2.9
+prod,growth_yoy,Melaka,2016,p4,5.7
+prod,growth_yoy,Melaka,2016,p5,1.9
+prod,growth_yoy,Negeri Sembilan,2016,p0,3.1
+prod,growth_yoy,Negeri Sembilan,2016,p1,2.6
+prod,growth_yoy,Negeri Sembilan,2016,p2,23.2
+prod,growth_yoy,Negeri Sembilan,2016,p3,1.9
+prod,growth_yoy,Negeri Sembilan,2016,p4,9.8
+prod,growth_yoy,Negeri Sembilan,2016,p5,2.0
+prod,growth_yoy,Pahang,2016,p0,3.7
+prod,growth_yoy,Pahang,2016,p1,1.2
+prod,growth_yoy,Pahang,2016,p2,-16.3
+prod,growth_yoy,Pahang,2016,p3,3.4
+prod,growth_yoy,Pahang,2016,p4,33.4
+prod,growth_yoy,Pahang,2016,p5,1.8
+prod,growth_yoy,Pulau Pinang,2016,p0,3.2
+prod,growth_yoy,Pulau Pinang,2016,p1,-3.6
+prod,growth_yoy,Pulau Pinang,2016,p2,8.3
+prod,growth_yoy,Pulau Pinang,2016,p3,5.5
+prod,growth_yoy,Pulau Pinang,2016,p4,5.2
+prod,growth_yoy,Pulau Pinang,2016,p5,2.3
+prod,growth_yoy,Perak,2016,p0,3.7
+prod,growth_yoy,Perak,2016,p1,4.2
+prod,growth_yoy,Perak,2016,p2,16.8
+prod,growth_yoy,Perak,2016,p3,6.1
+prod,growth_yoy,Perak,2016,p4,8.6
+prod,growth_yoy,Perak,2016,p5,1.9
+prod,growth_yoy,Perlis,2016,p0,1.1
+prod,growth_yoy,Perlis,2016,p1,2.9
+prod,growth_yoy,Perlis,2016,p2,-7.7
+prod,growth_yoy,Perlis,2016,p3,-0.1
+prod,growth_yoy,Perlis,2016,p4,12.6
+prod,growth_yoy,Perlis,2016,p5,-0.3
+prod,growth_yoy,Selangor,2016,p0,2.4
+prod,growth_yoy,Selangor,2016,p1,3.3
+prod,growth_yoy,Selangor,2016,p2,33.6
+prod,growth_yoy,Selangor,2016,p3,2.9
+prod,growth_yoy,Selangor,2016,p4,-1.4
+prod,growth_yoy,Selangor,2016,p5,2.1
+prod,growth_yoy,Terengganu,2016,p0,2.1
+prod,growth_yoy,Terengganu,2016,p1,0.4
+prod,growth_yoy,Terengganu,2016,p2,9.1
+prod,growth_yoy,Terengganu,2016,p3,8.0
+prod,growth_yoy,Terengganu,2016,p4,5.6
+prod,growth_yoy,Terengganu,2016,p5,-2.9
+prod,growth_yoy,Sabah,2016,p0,5.8
+prod,growth_yoy,Sabah,2016,p1,-6.1
+prod,growth_yoy,Sabah,2016,p2,15.7
+prod,growth_yoy,Sabah,2016,p3,-5.4
+prod,growth_yoy,Sabah,2016,p4,-0.7
+prod,growth_yoy,Sabah,2016,p5,0.8
+prod,growth_yoy,Sarawak,2016,p0,1.5
+prod,growth_yoy,Sarawak,2016,p1,0.5
+prod,growth_yoy,Sarawak,2016,p2,0.5
+prod,growth_yoy,Sarawak,2016,p3,5.2
+prod,growth_yoy,Sarawak,2016,p4,-6.4
+prod,growth_yoy,Sarawak,2016,p5,3.3
+prod,growth_yoy,W.P. Kuala Lumpur,2016,p0,3.2
+prod,growth_yoy,W.P. Kuala Lumpur,2016,p1,0.2
+prod,growth_yoy,W.P. Kuala Lumpur,2016,p2,5.5
+prod,growth_yoy,W.P. Kuala Lumpur,2016,p3,1.7
+prod,growth_yoy,W.P. Kuala Lumpur,2016,p4,10.6
+prod,growth_yoy,W.P. Kuala Lumpur,2016,p5,2.6
+prod,growth_yoy,W.P. Labuan,2016,p0,3.8
+prod,growth_yoy,W.P. Labuan,2016,p1,-10.9
+prod,growth_yoy,W.P. Labuan,2016,p3,8.5
+prod,growth_yoy,W.P. Labuan,2016,p4,-15.4
+prod,growth_yoy,W.P. Labuan,2016,p5,3.6
+prod,growth_yoy,W.P. Putrajaya,2016,p0,2.9
+prod,growth_yoy,W.P. Putrajaya,2016,p1,-7.0
+prod,growth_yoy,W.P. Putrajaya,2016,p3,3.5
+prod,growth_yoy,W.P. Putrajaya,2016,p4,23.1
+prod,growth_yoy,W.P. Putrajaya,2016,p5,-2.6
+prod,growth_yoy,Supra,2016,p0,0.6
+prod,growth_yoy,Supra,2016,p2,0.6
+prod,growth_yoy,Malaysia,2016,p0,3.1
+prod,growth_yoy,Malaysia,2016,p1,1.8
+prod,growth_yoy,Malaysia,2016,p2,5.9
+prod,growth_yoy,Malaysia,2016,p3,3.8
+prod,growth_yoy,Malaysia,2016,p4,8.8
+prod,growth_yoy,Malaysia,2016,p5,2.0
+prod,growth_yoy,Johor,2017,p0,4.0
+prod,growth_yoy,Johor,2017,p1,-0.5
+prod,growth_yoy,Johor,2017,p2,8.6
+prod,growth_yoy,Johor,2017,p3,5.6
+prod,growth_yoy,Johor,2017,p4,-3.2
+prod,growth_yoy,Johor,2017,p5,4.0
+prod,growth_yoy,Kedah,2017,p0,2.0
+prod,growth_yoy,Kedah,2017,p1,-1.1
+prod,growth_yoy,Kedah,2017,p2,6.6
+prod,growth_yoy,Kedah,2017,p3,1.0
+prod,growth_yoy,Kedah,2017,p4,-8.8
+prod,growth_yoy,Kedah,2017,p5,3.6
+prod,growth_yoy,Kelantan,2017,p0,0.5
+prod,growth_yoy,Kelantan,2017,p1,-11.1
+prod,growth_yoy,Kelantan,2017,p2,9.1
+prod,growth_yoy,Kelantan,2017,p3,9.1
+prod,growth_yoy,Kelantan,2017,p4,-8.3
+prod,growth_yoy,Kelantan,2017,p5,2.6
+prod,growth_yoy,Melaka,2017,p0,6.5
+prod,growth_yoy,Melaka,2017,p1,9.4
+prod,growth_yoy,Melaka,2017,p2,-0.6
+prod,growth_yoy,Melaka,2017,p3,4.2
+prod,growth_yoy,Melaka,2017,p4,67.2
+prod,growth_yoy,Melaka,2017,p5,3.7
+prod,growth_yoy,Negeri Sembilan,2017,p0,3.2
+prod,growth_yoy,Negeri Sembilan,2017,p1,9.2
+prod,growth_yoy,Negeri Sembilan,2017,p2,3.5
+prod,growth_yoy,Negeri Sembilan,2017,p3,-1.3
+prod,growth_yoy,Negeri Sembilan,2017,p4,16.1
+prod,growth_yoy,Negeri Sembilan,2017,p5,3.5
+prod,growth_yoy,Pahang,2017,p0,5.9
+prod,growth_yoy,Pahang,2017,p1,7.6
+prod,growth_yoy,Pahang,2017,p2,-19.2
+prod,growth_yoy,Pahang,2017,p3,1.4
+prod,growth_yoy,Pahang,2017,p4,20.9
+prod,growth_yoy,Pahang,2017,p5,5.1
+prod,growth_yoy,Pulau Pinang,2017,p0,3.1
+prod,growth_yoy,Pulau Pinang,2017,p1,-6.1
+prod,growth_yoy,Pulau Pinang,2017,p2,-3.3
+prod,growth_yoy,Pulau Pinang,2017,p3,2.6
+prod,growth_yoy,Pulau Pinang,2017,p4,-9.4
+prod,growth_yoy,Pulau Pinang,2017,p5,3.9
+prod,growth_yoy,Perak,2017,p0,3.6
+prod,growth_yoy,Perak,2017,p1,6.2
+prod,growth_yoy,Perak,2017,p2,0.5
+prod,growth_yoy,Perak,2017,p3,6.4
+prod,growth_yoy,Perak,2017,p4,-22.4
+prod,growth_yoy,Perak,2017,p5,3.5
+prod,growth_yoy,Perlis,2017,p0,1.9
+prod,growth_yoy,Perlis,2017,p1,21.3
+prod,growth_yoy,Perlis,2017,p2,2.1
+prod,growth_yoy,Perlis,2017,p3,3.8
+prod,growth_yoy,Perlis,2017,p4,-38.8
+prod,growth_yoy,Perlis,2017,p5,0.4
+prod,growth_yoy,Selangor,2017,p0,4.8
+prod,growth_yoy,Selangor,2017,p1,3.9
+prod,growth_yoy,Selangor,2017,p2,1.9
+prod,growth_yoy,Selangor,2017,p3,5.4
+prod,growth_yoy,Selangor,2017,p4,8.3
+prod,growth_yoy,Selangor,2017,p5,4.5
+prod,growth_yoy,Terengganu,2017,p0,3.7
+prod,growth_yoy,Terengganu,2017,p1,6.3
+prod,growth_yoy,Terengganu,2017,p2,-0.4
+prod,growth_yoy,Terengganu,2017,p3,1.6
+prod,growth_yoy,Terengganu,2017,p4,40.2
+prod,growth_yoy,Terengganu,2017,p5,2.0
+prod,growth_yoy,Sabah,2017,p0,6.2
+prod,growth_yoy,Sabah,2017,p1,2.1
+prod,growth_yoy,Sabah,2017,p2,7.8
+prod,growth_yoy,Sabah,2017,p3,8.1
+prod,growth_yoy,Sabah,2017,p4,-3.6
+prod,growth_yoy,Sabah,2017,p5,4.1
+prod,growth_yoy,Sarawak,2017,p0,2.4
+prod,growth_yoy,Sarawak,2017,p1,-2.2
+prod,growth_yoy,Sarawak,2017,p2,-2.0
+prod,growth_yoy,Sarawak,2017,p3,1.7
+prod,growth_yoy,Sarawak,2017,p4,17.4
+prod,growth_yoy,Sarawak,2017,p5,4.4
+prod,growth_yoy,W.P. Kuala Lumpur,2017,p0,6.0
+prod,growth_yoy,W.P. Kuala Lumpur,2017,p1,-0.0
+prod,growth_yoy,W.P. Kuala Lumpur,2017,p2,0.6
+prod,growth_yoy,W.P. Kuala Lumpur,2017,p3,0.6
+prod,growth_yoy,W.P. Kuala Lumpur,2017,p4,10.2
+prod,growth_yoy,W.P. Kuala Lumpur,2017,p5,5.3
+prod,growth_yoy,W.P. Labuan,2017,p0,4.8
+prod,growth_yoy,W.P. Labuan,2017,p1,93.4
+prod,growth_yoy,W.P. Labuan,2017,p3,1.9
+prod,growth_yoy,W.P. Labuan,2017,p4,7.3
+prod,growth_yoy,W.P. Labuan,2017,p5,3.2
+prod,growth_yoy,W.P. Putrajaya,2017,p0,3.7
+prod,growth_yoy,W.P. Putrajaya,2017,p1,16.0
+prod,growth_yoy,W.P. Putrajaya,2017,p3,67.4
+prod,growth_yoy,W.P. Putrajaya,2017,p4,14.1
+prod,growth_yoy,W.P. Putrajaya,2017,p5,0.2
+prod,growth_yoy,Supra,2017,p0,-8.2
+prod,growth_yoy,Supra,2017,p2,-8.2
+prod,growth_yoy,Malaysia,2017,p0,3.8
+prod,growth_yoy,Malaysia,2017,p1,2.2
+prod,growth_yoy,Malaysia,2017,p2,-4.8
+prod,growth_yoy,Malaysia,2017,p3,3.9
+prod,growth_yoy,Malaysia,2017,p4,6.8
+prod,growth_yoy,Malaysia,2017,p5,4.3
+prod,growth_yoy,Johor,2018,p0,3.2
+prod,growth_yoy,Johor,2018,p1,-2.8
+prod,growth_yoy,Johor,2018,p2,14.8
+prod,growth_yoy,Johor,2018,p3,3.2
+prod,growth_yoy,Johor,2018,p4,14.8
+prod,growth_yoy,Johor,2018,p5,2.6
+prod,growth_yoy,Kedah,2018,p0,0.9
+prod,growth_yoy,Kedah,2018,p1,-5.4
+prod,growth_yoy,Kedah,2018,p2,9.5
+prod,growth_yoy,Kedah,2018,p3,-0.9
+prod,growth_yoy,Kedah,2018,p4,8.0
+prod,growth_yoy,Kedah,2018,p5,2.9
+prod,growth_yoy,Kelantan,2018,p0,0.8
+prod,growth_yoy,Kelantan,2018,p1,-1.1
+prod,growth_yoy,Kelantan,2018,p2,25.6
+prod,growth_yoy,Kelantan,2018,p3,-0.2
+prod,growth_yoy,Kelantan,2018,p4,-38.2
+prod,growth_yoy,Kelantan,2018,p5,2.4
+prod,growth_yoy,Melaka,2018,p0,1.3
+prod,growth_yoy,Melaka,2018,p1,-0.6
+prod,growth_yoy,Melaka,2018,p2,13.6
+prod,growth_yoy,Melaka,2018,p3,2.1
+prod,growth_yoy,Melaka,2018,p4,-13.0
+prod,growth_yoy,Melaka,2018,p5,2.8
+prod,growth_yoy,Negeri Sembilan,2018,p0,1.4
+prod,growth_yoy,Negeri Sembilan,2018,p1,-4.3
+prod,growth_yoy,Negeri Sembilan,2018,p2,9.0
+prod,growth_yoy,Negeri Sembilan,2018,p3,0.3
+prod,growth_yoy,Negeri Sembilan,2018,p4,10.2
+prod,growth_yoy,Negeri Sembilan,2018,p5,3.0
+prod,growth_yoy,Pahang,2018,p0,0.4
+prod,growth_yoy,Pahang,2018,p1,-2.6
+prod,growth_yoy,Pahang,2018,p2,6.4
+prod,growth_yoy,Pahang,2018,p3,0.9
+prod,growth_yoy,Pahang,2018,p4,-23.1
+prod,growth_yoy,Pahang,2018,p5,3.4
+prod,growth_yoy,Pulau Pinang,2018,p0,1.5
+prod,growth_yoy,Pulau Pinang,2018,p1,-14.5
+prod,growth_yoy,Pulau Pinang,2018,p2,11.3
+prod,growth_yoy,Pulau Pinang,2018,p3,2.0
+prod,growth_yoy,Pulau Pinang,2018,p4,-7.0
+prod,growth_yoy,Pulau Pinang,2018,p5,2.8
+prod,growth_yoy,Perak,2018,p0,3.3
+prod,growth_yoy,Perak,2018,p1,1.6
+prod,growth_yoy,Perak,2018,p2,9.6
+prod,growth_yoy,Perak,2018,p3,2.3
+prod,growth_yoy,Perak,2018,p4,5.9
+prod,growth_yoy,Perak,2018,p5,4.0
+prod,growth_yoy,Perlis,2018,p0,-1.4
+prod,growth_yoy,Perlis,2018,p1,-21.2
+prod,growth_yoy,Perlis,2018,p2,12.3
+prod,growth_yoy,Perlis,2018,p3,2.6
+prod,growth_yoy,Perlis,2018,p4,28.0
+prod,growth_yoy,Perlis,2018,p5,-0.7
+prod,growth_yoy,Selangor,2018,p0,3.8
+prod,growth_yoy,Selangor,2018,p1,-0.0
+prod,growth_yoy,Selangor,2018,p2,13.4
+prod,growth_yoy,Selangor,2018,p3,4.3
+prod,growth_yoy,Selangor,2018,p4,4.7
+prod,growth_yoy,Selangor,2018,p5,4.2
+prod,growth_yoy,Terengganu,2018,p0,-0.2
+prod,growth_yoy,Terengganu,2018,p1,-4.7
+prod,growth_yoy,Terengganu,2018,p2,8.2
+prod,growth_yoy,Terengganu,2018,p3,2.3
+prod,growth_yoy,Terengganu,2018,p4,-11.0
+prod,growth_yoy,Terengganu,2018,p5,0.2
+prod,growth_yoy,Sabah,2018,p0,0.7
+prod,growth_yoy,Sabah,2018,p1,2.1
+prod,growth_yoy,Sabah,2018,p2,2.4
+prod,growth_yoy,Sabah,2018,p3,0.9
+prod,growth_yoy,Sabah,2018,p4,20.9
+prod,growth_yoy,Sabah,2018,p5,1.4
+prod,growth_yoy,Sarawak,2018,p0,1.2
+prod,growth_yoy,Sarawak,2018,p1,3.0
+prod,growth_yoy,Sarawak,2018,p2,4.9
+prod,growth_yoy,Sarawak,2018,p3,-0.7
+prod,growth_yoy,Sarawak,2018,p4,-0.0
+prod,growth_yoy,Sarawak,2018,p5,2.9
+prod,growth_yoy,W.P. Kuala Lumpur,2018,p0,4.2
+prod,growth_yoy,W.P. Kuala Lumpur,2018,p1,0.6
+prod,growth_yoy,W.P. Kuala Lumpur,2018,p2,6.7
+prod,growth_yoy,W.P. Kuala Lumpur,2018,p3,0.0
+prod,growth_yoy,W.P. Kuala Lumpur,2018,p4,2.7
+prod,growth_yoy,W.P. Kuala Lumpur,2018,p5,4.6
+prod,growth_yoy,W.P. Labuan,2018,p0,3.1
+prod,growth_yoy,W.P. Labuan,2018,p1,-25.9
+prod,growth_yoy,W.P. Labuan,2018,p3,5.4
+prod,growth_yoy,W.P. Labuan,2018,p4,16.0
+prod,growth_yoy,W.P. Labuan,2018,p5,3.7
+prod,growth_yoy,W.P. Putrajaya,2018,p0,7.1
+prod,growth_yoy,W.P. Putrajaya,2018,p1,-10.9
+prod,growth_yoy,W.P. Putrajaya,2018,p3,24.3
+prod,growth_yoy,W.P. Putrajaya,2018,p4,21.7
+prod,growth_yoy,W.P. Putrajaya,2018,p5,2.9
+prod,growth_yoy,Supra,2018,p0,5.9
+prod,growth_yoy,Supra,2018,p2,5.9
+prod,growth_yoy,Malaysia,2018,p0,2.4
+prod,growth_yoy,Malaysia,2018,p1,-0.1
+prod,growth_yoy,Malaysia,2018,p2,4.0
+prod,growth_yoy,Malaysia,2018,p3,2.4
+prod,growth_yoy,Malaysia,2018,p4,3.4
+prod,growth_yoy,Malaysia,2018,p5,3.5
+prod,growth_yoy,Johor,2019,p0,1.1
+prod,growth_yoy,Johor,2019,p1,-2.2
+prod,growth_yoy,Johor,2019,p2,14.2
+prod,growth_yoy,Johor,2019,p3,2.7
+prod,growth_yoy,Johor,2019,p4,-21.2
+prod,growth_yoy,Johor,2019,p5,2.5
+prod,growth_yoy,Kedah,2019,p0,1.8
+prod,growth_yoy,Kedah,2019,p1,0.4
+prod,growth_yoy,Kedah,2019,p2,7.6
+prod,growth_yoy,Kedah,2019,p3,1.6
+prod,growth_yoy,Kedah,2019,p4,8.7
+prod,growth_yoy,Kedah,2019,p5,2.0
+prod,growth_yoy,Kelantan,2019,p0,4.4
+prod,growth_yoy,Kelantan,2019,p1,9.6
+prod,growth_yoy,Kelantan,2019,p2,14.9
+prod,growth_yoy,Kelantan,2019,p3,-0.8
+prod,growth_yoy,Kelantan,2019,p4,22.4
+prod,growth_yoy,Kelantan,2019,p5,2.3
+prod,growth_yoy,Melaka,2019,p0,0.7
+prod,growth_yoy,Melaka,2019,p1,-4.1
+prod,growth_yoy,Melaka,2019,p2,7.4
+prod,growth_yoy,Melaka,2019,p3,1.5
+prod,growth_yoy,Melaka,2019,p4,-9.0
+prod,growth_yoy,Melaka,2019,p5,3.0
+prod,growth_yoy,Negeri Sembilan,2019,p0,3.9
+prod,growth_yoy,Negeri Sembilan,2019,p1,9.6
+prod,growth_yoy,Negeri Sembilan,2019,p2,5.3
+prod,growth_yoy,Negeri Sembilan,2019,p3,-0.6
+prod,growth_yoy,Negeri Sembilan,2019,p4,0.5
+prod,growth_yoy,Negeri Sembilan,2019,p5,5.9
+prod,growth_yoy,Pahang,2019,p0,2.7
+prod,growth_yoy,Pahang,2019,p1,3.6
+prod,growth_yoy,Pahang,2019,p2,15.8
+prod,growth_yoy,Pahang,2019,p3,2.9
+prod,growth_yoy,Pahang,2019,p4,-23.5
+prod,growth_yoy,Pahang,2019,p5,2.8
+prod,growth_yoy,Pulau Pinang,2019,p0,1.1
+prod,growth_yoy,Pulau Pinang,2019,p1,0.5
+prod,growth_yoy,Pulau Pinang,2019,p2,6.1
+prod,growth_yoy,Pulau Pinang,2019,p3,-0.2
+prod,growth_yoy,Pulau Pinang,2019,p4,3.0
+prod,growth_yoy,Pulau Pinang,2019,p5,2.3
+prod,growth_yoy,Perak,2019,p0,2.4
+prod,growth_yoy,Perak,2019,p1,0.9
+prod,growth_yoy,Perak,2019,p2,9.1
+prod,growth_yoy,Perak,2019,p3,1.4
+prod,growth_yoy,Perak,2019,p4,11.9
+prod,growth_yoy,Perak,2019,p5,2.0
+prod,growth_yoy,Perlis,2019,p0,3.0
+prod,growth_yoy,Perlis,2019,p1,36.3
+prod,growth_yoy,Perlis,2019,p2,2.2
+prod,growth_yoy,Perlis,2019,p3,-0.7
+prod,growth_yoy,Perlis,2019,p4,18.0
+prod,growth_yoy,Perlis,2019,p5,-0.2
+prod,growth_yoy,Selangor,2019,p0,4.4
+prod,growth_yoy,Selangor,2019,p1,7.9
+prod,growth_yoy,Selangor,2019,p2,17.0
+prod,growth_yoy,Selangor,2019,p3,3.5
+prod,growth_yoy,Selangor,2019,p4,14.1
+prod,growth_yoy,Selangor,2019,p5,3.3
+prod,growth_yoy,Terengganu,2019,p0,0.3
+prod,growth_yoy,Terengganu,2019,p1,3.1
+prod,growth_yoy,Terengganu,2019,p2,6.4
+prod,growth_yoy,Terengganu,2019,p3,-2.6
+prod,growth_yoy,Terengganu,2019,p4,1.3
+prod,growth_yoy,Terengganu,2019,p5,1.5
+prod,growth_yoy,Sabah,2019,p0,-1.7
+prod,growth_yoy,Sabah,2019,p1,-2.7
+prod,growth_yoy,Sabah,2019,p2,-1.8
+prod,growth_yoy,Sabah,2019,p3,-3.0
+prod,growth_yoy,Sabah,2019,p4,5.6
+prod,growth_yoy,Sabah,2019,p5,1.6
+prod,growth_yoy,Sarawak,2019,p0,0.3
+prod,growth_yoy,Sarawak,2019,p1,-4.2
+prod,growth_yoy,Sarawak,2019,p2,3.3
+prod,growth_yoy,Sarawak,2019,p3,2.1
+prod,growth_yoy,Sarawak,2019,p4,1.3
+prod,growth_yoy,Sarawak,2019,p5,2.6
+prod,growth_yoy,W.P. Kuala Lumpur,2019,p0,3.9
+prod,growth_yoy,W.P. Kuala Lumpur,2019,p1,-0.0
+prod,growth_yoy,W.P. Kuala Lumpur,2019,p2,3.1
+prod,growth_yoy,W.P. Kuala Lumpur,2019,p3,0.8
+prod,growth_yoy,W.P. Kuala Lumpur,2019,p4,7.3
+prod,growth_yoy,W.P. Kuala Lumpur,2019,p5,3.5
+prod,growth_yoy,W.P. Labuan,2019,p0,3.2
+prod,growth_yoy,W.P. Labuan,2019,p1,8.2
+prod,growth_yoy,W.P. Labuan,2019,p3,2.6
+prod,growth_yoy,W.P. Labuan,2019,p4,19.0
+prod,growth_yoy,W.P. Labuan,2019,p5,4.4
+prod,growth_yoy,W.P. Putrajaya,2019,p0,2.2
+prod,growth_yoy,W.P. Putrajaya,2019,p1,3.0
+prod,growth_yoy,W.P. Putrajaya,2019,p3,1.3
+prod,growth_yoy,W.P. Putrajaya,2019,p4,14.1
+prod,growth_yoy,W.P. Putrajaya,2019,p5,-2.6
+prod,growth_yoy,Supra,2019,p0,2.0
+prod,growth_yoy,Supra,2019,p2,2.0
+prod,growth_yoy,Malaysia,2019,p0,2.2
+prod,growth_yoy,Malaysia,2019,p1,0.3
+prod,growth_yoy,Malaysia,2019,p2,-0.3
+prod,growth_yoy,Malaysia,2019,p3,1.7
+prod,growth_yoy,Malaysia,2019,p4,3.6
+prod,growth_yoy,Malaysia,2019,p5,2.9
+prod,growth_yoy,Johor,2020,p0,-5.6
+prod,growth_yoy,Johor,2020,p1,-2.2
+prod,growth_yoy,Johor,2020,p2,-17.6
+prod,growth_yoy,Johor,2020,p3,-4.3
+prod,growth_yoy,Johor,2020,p4,-34.5
+prod,growth_yoy,Johor,2020,p5,-4.9
+prod,growth_yoy,Kedah,2020,p0,-1.1
+prod,growth_yoy,Kedah,2020,p1,1.0
+prod,growth_yoy,Kedah,2020,p2,-10.2
+prod,growth_yoy,Kedah,2020,p3,1.7
+prod,growth_yoy,Kedah,2020,p4,4.8
+prod,growth_yoy,Kedah,2020,p5,-3.5
+prod,growth_yoy,Kelantan,2020,p0,0.5
+prod,growth_yoy,Kelantan,2020,p1,0.8
+prod,growth_yoy,Kelantan,2020,p2,-17.1
+prod,growth_yoy,Kelantan,2020,p3,-2.6
+prod,growth_yoy,Kelantan,2020,p4,10.3
+prod,growth_yoy,Kelantan,2020,p5,0.4
+prod,growth_yoy,Melaka,2020,p0,-5.6
+prod,growth_yoy,Melaka,2020,p1,-5.6
+prod,growth_yoy,Melaka,2020,p2,-12.7
+prod,growth_yoy,Melaka,2020,p3,-3.8
+prod,growth_yoy,Melaka,2020,p4,-26.6
+prod,growth_yoy,Melaka,2020,p5,-4.8
+prod,growth_yoy,Negeri Sembilan,2020,p0,-4.5
+prod,growth_yoy,Negeri Sembilan,2020,p1,-10.9
+prod,growth_yoy,Negeri Sembilan,2020,p2,-13.7
+prod,growth_yoy,Negeri Sembilan,2020,p3,-6.6
+prod,growth_yoy,Negeri Sembilan,2020,p4,-23.5
+prod,growth_yoy,Negeri Sembilan,2020,p5,-1.6
+prod,growth_yoy,Pahang,2020,p0,-5.9
+prod,growth_yoy,Pahang,2020,p1,-1.1
+prod,growth_yoy,Pahang,2020,p2,-18.1
+prod,growth_yoy,Pahang,2020,p3,-4.1
+prod,growth_yoy,Pahang,2020,p4,-15.9
+prod,growth_yoy,Pahang,2020,p5,-8.2
+prod,growth_yoy,Pulau Pinang,2020,p0,-4.0
+prod,growth_yoy,Pulau Pinang,2020,p1,-11.1
+prod,growth_yoy,Pulau Pinang,2020,p2,-19.9
+prod,growth_yoy,Pulau Pinang,2020,p3,-2.0
+prod,growth_yoy,Pulau Pinang,2020,p4,-12.9
+prod,growth_yoy,Pulau Pinang,2020,p5,-6.2
+prod,growth_yoy,Perak,2020,p0,-3.7
+prod,growth_yoy,Perak,2020,p1,-10.6
+prod,growth_yoy,Perak,2020,p2,-13.7
+prod,growth_yoy,Perak,2020,p3,4.4
+prod,growth_yoy,Perak,2020,p4,-15.4
+prod,growth_yoy,Perak,2020,p5,-3.5
+prod,growth_yoy,Perlis,2020,p0,-9.5
+prod,growth_yoy,Perlis,2020,p1,-42.2
+prod,growth_yoy,Perlis,2020,p2,-8.1
+prod,growth_yoy,Perlis,2020,p3,-2.8
+prod,growth_yoy,Perlis,2020,p4,-3.2
+prod,growth_yoy,Perlis,2020,p5,-3.7
+prod,growth_yoy,Selangor,2020,p0,-6.0
+prod,growth_yoy,Selangor,2020,p1,-11.0
+prod,growth_yoy,Selangor,2020,p2,-10.0
+prod,growth_yoy,Selangor,2020,p3,-0.8
+prod,growth_yoy,Selangor,2020,p4,-6.6
+prod,growth_yoy,Selangor,2020,p5,-7.8
+prod,growth_yoy,Terengganu,2020,p0,-5.6
+prod,growth_yoy,Terengganu,2020,p1,-8.1
+prod,growth_yoy,Terengganu,2020,p2,-13.3
+prod,growth_yoy,Terengganu,2020,p3,-9.6
+prod,growth_yoy,Terengganu,2020,p4,-2.0
+prod,growth_yoy,Terengganu,2020,p5,-2.5
+prod,growth_yoy,Sabah,2020,p0,-2.8
+prod,growth_yoy,Sabah,2020,p1,2.1
+prod,growth_yoy,Sabah,2020,p2,-10.5
+prod,growth_yoy,Sabah,2020,p3,-2.1
+prod,growth_yoy,Sabah,2020,p4,-15.3
+prod,growth_yoy,Sabah,2020,p5,-4.8
+prod,growth_yoy,Sarawak,2020,p0,-4.1
+prod,growth_yoy,Sarawak,2020,p1,-6.8
+prod,growth_yoy,Sarawak,2020,p2,-4.5
+prod,growth_yoy,Sarawak,2020,p3,-4.2
+prod,growth_yoy,Sarawak,2020,p4,-2.5
+prod,growth_yoy,Sarawak,2020,p5,-4.3
+prod,growth_yoy,W.P. Kuala Lumpur,2020,p0,-7.5
+prod,growth_yoy,W.P. Kuala Lumpur,2020,p1,0.0
+prod,growth_yoy,W.P. Kuala Lumpur,2020,p2,-6.1
+prod,growth_yoy,W.P. Kuala Lumpur,2020,p3,-1.4
+prod,growth_yoy,W.P. Kuala Lumpur,2020,p4,-24.4
+prod,growth_yoy,W.P. Kuala Lumpur,2020,p5,-6.5
+prod,growth_yoy,W.P. Labuan,2020,p0,-0.2
+prod,growth_yoy,W.P. Labuan,2020,p1,-0.9
+prod,growth_yoy,W.P. Labuan,2020,p3,0.7
+prod,growth_yoy,W.P. Labuan,2020,p4,-9.2
+prod,growth_yoy,W.P. Labuan,2020,p5,-0.2
+prod,growth_yoy,W.P. Putrajaya,2020,p0,-4.0
+prod,growth_yoy,W.P. Putrajaya,2020,p1,6.3
+prod,growth_yoy,W.P. Putrajaya,2020,p3,-11.5
+prod,growth_yoy,W.P. Putrajaya,2020,p4,-43.4
+prod,growth_yoy,W.P. Putrajaya,2020,p5,-3.6
+prod,growth_yoy,Supra,2020,p0,-10.4
+prod,growth_yoy,Supra,2020,p2,-10.4
+prod,growth_yoy,Malaysia,2020,p0,-5.3
+prod,growth_yoy,Malaysia,2020,p1,-2.0
+prod,growth_yoy,Malaysia,2020,p2,-7.6
+prod,growth_yoy,Malaysia,2020,p3,-2.7
+prod,growth_yoy,Malaysia,2020,p4,-15.6
+prod,growth_yoy,Malaysia,2020,p5,-5.7
+prod,growth_yoy,Johor,2021,p0,1.5
+prod,growth_yoy,Johor,2021,p1,-2.6
+prod,growth_yoy,Johor,2021,p2,-12.6
+prod,growth_yoy,Johor,2021,p3,3.1
+prod,growth_yoy,Johor,2021,p4,-9.6
+prod,growth_yoy,Johor,2021,p5,0.7
+prod,growth_yoy,Kedah,2021,p0,2.2
+prod,growth_yoy,Kedah,2021,p1,13.4
+prod,growth_yoy,Kedah,2021,p2,-10.9
+prod,growth_yoy,Kedah,2021,p3,2.4
+prod,growth_yoy,Kedah,2021,p4,-16.6
+prod,growth_yoy,Kedah,2021,p5,0.5
+prod,growth_yoy,Kelantan,2021,p0,2.3
+prod,growth_yoy,Kelantan,2021,p1,6.9
+prod,growth_yoy,Kelantan,2021,p2,0.1
+prod,growth_yoy,Kelantan,2021,p3,2.9
+prod,growth_yoy,Kelantan,2021,p4,-0.7
+prod,growth_yoy,Kelantan,2021,p5,1.4
+prod,growth_yoy,Melaka,2021,p0,0.9
+prod,growth_yoy,Melaka,2021,p1,2.6
+prod,growth_yoy,Melaka,2021,p2,-10.2
+prod,growth_yoy,Melaka,2021,p3,2.0
+prod,growth_yoy,Melaka,2021,p4,-10.7
+prod,growth_yoy,Melaka,2021,p5,1.0
+prod,growth_yoy,Negeri Sembilan,2021,p0,2.8
+prod,growth_yoy,Negeri Sembilan,2021,p1,10.6
+prod,growth_yoy,Negeri Sembilan,2021,p2,-8.7
+prod,growth_yoy,Negeri Sembilan,2021,p3,4.1
+prod,growth_yoy,Negeri Sembilan,2021,p4,-4.1
+prod,growth_yoy,Negeri Sembilan,2021,p5,1.3
+prod,growth_yoy,Pahang,2021,p0,0.4
+prod,growth_yoy,Pahang,2021,p1,-0.4
+prod,growth_yoy,Pahang,2021,p2,-17.4
+prod,growth_yoy,Pahang,2021,p3,2.8
+prod,growth_yoy,Pahang,2021,p4,21.8
+prod,growth_yoy,Pahang,2021,p5,-2.1
+prod,growth_yoy,Pulau Pinang,2021,p0,4.4
+prod,growth_yoy,Pulau Pinang,2021,p1,-11.1
+prod,growth_yoy,Pulau Pinang,2021,p2,-11.2
+prod,growth_yoy,Pulau Pinang,2021,p3,8.9
+prod,growth_yoy,Pulau Pinang,2021,p4,8.7
+prod,growth_yoy,Pulau Pinang,2021,p5,0.8
+prod,growth_yoy,Perak,2021,p0,2.5
+prod,growth_yoy,Perak,2021,p1,3.0
+prod,growth_yoy,Perak,2021,p2,-7.0
+prod,growth_yoy,Perak,2021,p3,6.9
+prod,growth_yoy,Perak,2021,p4,-6.8
+prod,growth_yoy,Perak,2021,p5,1.5
+prod,growth_yoy,Perlis,2021,p0,-1.1
+prod,growth_yoy,Perlis,2021,p1,-15.9
+prod,growth_yoy,Perlis,2021,p2,-7.0
+prod,growth_yoy,Perlis,2021,p3,7.6
+prod,growth_yoy,Perlis,2021,p4,3.0
+prod,growth_yoy,Perlis,2021,p5,-0.4
+prod,growth_yoy,Selangor,2021,p0,3.6
+prod,growth_yoy,Selangor,2021,p1,6.0
+prod,growth_yoy,Selangor,2021,p2,-7.8
+prod,growth_yoy,Selangor,2021,p3,9.8
+prod,growth_yoy,Selangor,2021,p4,-5.8
+prod,growth_yoy,Selangor,2021,p5,0.9
+prod,growth_yoy,Terengganu,2021,p0,2.8
+prod,growth_yoy,Terengganu,2021,p1,-2.1
+prod,growth_yoy,Terengganu,2021,p2,-3.8
+prod,growth_yoy,Terengganu,2021,p3,5.8
+prod,growth_yoy,Terengganu,2021,p4,-0.3
+prod,growth_yoy,Terengganu,2021,p5,-0.1
+prod,growth_yoy,Sabah,2021,p0,0.1
+prod,growth_yoy,Sabah,2021,p1,-3.5
+prod,growth_yoy,Sabah,2021,p2,-0.2
+prod,growth_yoy,Sabah,2021,p3,-3.8
+prod,growth_yoy,Sabah,2021,p4,7.7
+prod,growth_yoy,Sabah,2021,p5,0.8
+prod,growth_yoy,Sarawak,2021,p0,1.3
+prod,growth_yoy,Sarawak,2021,p1,-6.9
+prod,growth_yoy,Sarawak,2021,p2,-3.2
+prod,growth_yoy,Sarawak,2021,p3,9.3
+prod,growth_yoy,Sarawak,2021,p4,10.3
+prod,growth_yoy,Sarawak,2021,p5,1.5
+prod,growth_yoy,W.P. Kuala Lumpur,2021,p0,-0.1
+prod,growth_yoy,W.P. Kuala Lumpur,2021,p1,0.0
+prod,growth_yoy,W.P. Kuala Lumpur,2021,p2,-3.3
+prod,growth_yoy,W.P. Kuala Lumpur,2021,p3,1.4
+prod,growth_yoy,W.P. Kuala Lumpur,2021,p4,-12.2
+prod,growth_yoy,W.P. Kuala Lumpur,2021,p5,0.7
+prod,growth_yoy,W.P. Labuan,2021,p0,-0.5
+prod,growth_yoy,W.P. Labuan,2021,p1,25.9
+prod,growth_yoy,W.P. Labuan,2021,p3,-4.8
+prod,growth_yoy,W.P. Labuan,2021,p4,-7.2
+prod,growth_yoy,W.P. Labuan,2021,p5,-0.3
+prod,growth_yoy,W.P. Putrajaya,2021,p0,4.8
+prod,growth_yoy,W.P. Putrajaya,2021,p1,-7.8
+prod,growth_yoy,W.P. Putrajaya,2021,p3,9.8
+prod,growth_yoy,W.P. Putrajaya,2021,p4,3.3
+prod,growth_yoy,W.P. Putrajaya,2021,p5,3.1
+prod,growth_yoy,Supra,2021,p0,-0.4
+prod,growth_yoy,Supra,2021,p2,-0.4
+prod,growth_yoy,Malaysia,2021,p0,2.0
+prod,growth_yoy,Malaysia,2021,p1,-0.7
+prod,growth_yoy,Malaysia,2021,p2,-0.8
+prod,growth_yoy,Malaysia,2021,p3,6.7
+prod,growth_yoy,Malaysia,2021,p4,-4.2
+prod,growth_yoy,Malaysia,2021,p5,0.8
+prod,growth_yoy,Johor,2022,p0,5.9
+prod,growth_yoy,Johor,2022,p1,5.5
+prod,growth_yoy,Johor,2022,p2,8.7
+prod,growth_yoy,Johor,2022,p3,1.5
+prod,growth_yoy,Johor,2022,p4,19.4
+prod,growth_yoy,Johor,2022,p5,6.9
+prod,growth_yoy,Kedah,2022,p0,3.8
+prod,growth_yoy,Kedah,2022,p1,-2.4
+prod,growth_yoy,Kedah,2022,p2,7.6
+prod,growth_yoy,Kedah,2022,p3,1.8
+prod,growth_yoy,Kedah,2022,p4,26.7
+prod,growth_yoy,Kedah,2022,p5,4.2
+prod,growth_yoy,Kelantan,2022,p0,2.4
+prod,growth_yoy,Kelantan,2022,p1,2.7
+prod,growth_yoy,Kelantan,2022,p2,8.7
+prod,growth_yoy,Kelantan,2022,p3,-1.0
+prod,growth_yoy,Kelantan,2022,p4,4.6
+prod,growth_yoy,Kelantan,2022,p5,3.1
+prod,growth_yoy,Melaka,2022,p0,5.3
+prod,growth_yoy,Melaka,2022,p1,1.3
+prod,growth_yoy,Melaka,2022,p2,6.7
+prod,growth_yoy,Melaka,2022,p3,3.1
+prod,growth_yoy,Melaka,2022,p4,4.9
+prod,growth_yoy,Melaka,2022,p5,8.1
+prod,growth_yoy,Negeri Sembilan,2022,p0,3.4
+prod,growth_yoy,Negeri Sembilan,2022,p1,-0.1
+prod,growth_yoy,Negeri Sembilan,2022,p2,9.0
+prod,growth_yoy,Negeri Sembilan,2022,p3,2.3
+prod,growth_yoy,Negeri Sembilan,2022,p4,8.4
+prod,growth_yoy,Negeri Sembilan,2022,p5,4.0
+prod,growth_yoy,Pahang,2022,p0,9.6
+prod,growth_yoy,Pahang,2022,p1,8.6
+prod,growth_yoy,Pahang,2022,p2,12.9
+prod,growth_yoy,Pahang,2022,p3,-1.5
+prod,growth_yoy,Pahang,2022,p4,4.3
+prod,growth_yoy,Pahang,2022,p5,12.6
+prod,growth_yoy,Pulau Pinang,2022,p0,9.1
+prod,growth_yoy,Pulau Pinang,2022,p1,8.0
+prod,growth_yoy,Pulau Pinang,2022,p2,5.8
+prod,growth_yoy,Pulau Pinang,2022,p3,11.0
+prod,growth_yoy,Pulau Pinang,2022,p4,8.4
+prod,growth_yoy,Pulau Pinang,2022,p5,6.9
+prod,growth_yoy,Perak,2022,p0,2.6
+prod,growth_yoy,Perak,2022,p1,0.9
+prod,growth_yoy,Perak,2022,p2,11.9
+prod,growth_yoy,Perak,2022,p3,-2.9
+prod,growth_yoy,Perak,2022,p4,10.1
+prod,growth_yoy,Perak,2022,p5,3.6
+prod,growth_yoy,Perlis,2022,p0,4.0
+prod,growth_yoy,Perlis,2022,p1,36.7
+prod,growth_yoy,Perlis,2022,p2,8.1
+prod,growth_yoy,Perlis,2022,p3,-1.1
+prod,growth_yoy,Perlis,2022,p4,4.2
+prod,growth_yoy,Perlis,2022,p5,0.2
+prod,growth_yoy,Selangor,2022,p0,8.4
+prod,growth_yoy,Selangor,2022,p1,12.6
+prod,growth_yoy,Selangor,2022,p2,11.2
+prod,growth_yoy,Selangor,2022,p3,5.3
+prod,growth_yoy,Selangor,2022,p4,3.8
+prod,growth_yoy,Selangor,2022,p5,9.0
+prod,growth_yoy,Terengganu,2022,p0,3.3
+prod,growth_yoy,Terengganu,2022,p1,-2.7
+prod,growth_yoy,Terengganu,2022,p2,6.2
+prod,growth_yoy,Terengganu,2022,p3,4.4
+prod,growth_yoy,Terengganu,2022,p4,4.9
+prod,growth_yoy,Terengganu,2022,p5,1.4
+prod,growth_yoy,Sabah,2022,p0,1.1
+prod,growth_yoy,Sabah,2022,p1,-2.3
+prod,growth_yoy,Sabah,2022,p2,2.2
+prod,growth_yoy,Sabah,2022,p3,1.3
+prod,growth_yoy,Sabah,2022,p4,3.9
+prod,growth_yoy,Sabah,2022,p5,4.1
+prod,growth_yoy,Sarawak,2022,p0,4.4
+prod,growth_yoy,Sarawak,2022,p1,1.1
+prod,growth_yoy,Sarawak,2022,p2,6.2
+prod,growth_yoy,Sarawak,2022,p3,2.6
+prod,growth_yoy,Sarawak,2022,p4,4.6
+prod,growth_yoy,Sarawak,2022,p5,5.5
+prod,growth_yoy,W.P. Kuala Lumpur,2022,p0,5.9
+prod,growth_yoy,W.P. Kuala Lumpur,2022,p1,-1.9
+prod,growth_yoy,W.P. Kuala Lumpur,2022,p2,5.4
+prod,growth_yoy,W.P. Kuala Lumpur,2022,p3,1.8
+prod,growth_yoy,W.P. Kuala Lumpur,2022,p4,-1.2
+prod,growth_yoy,W.P. Kuala Lumpur,2022,p5,7.5
+prod,growth_yoy,W.P. Labuan,2022,p0,0.2
+prod,growth_yoy,W.P. Labuan,2022,p1,-23.3
+prod,growth_yoy,W.P. Labuan,2022,p3,-3.5
+prod,growth_yoy,W.P. Labuan,2022,p4,7.0
+prod,growth_yoy,W.P. Labuan,2022,p5,0.7
+prod,growth_yoy,W.P. Putrajaya,2022,p0,5.5
+prod,growth_yoy,W.P. Putrajaya,2022,p1,23.1
+prod,growth_yoy,W.P. Putrajaya,2022,p3,22.2
+prod,growth_yoy,W.P. Putrajaya,2022,p4,10.7
+prod,growth_yoy,W.P. Putrajaya,2022,p5,1.6
+prod,growth_yoy,Supra,2022,p0,3.6
+prod,growth_yoy,Supra,2022,p2,3.6
+prod,growth_yoy,Malaysia,2022,p0,5.8
+prod,growth_yoy,Malaysia,2022,p1,2.0
+prod,growth_yoy,Malaysia,2022,p2,2.2
+prod,growth_yoy,Malaysia,2022,p3,4.1
+prod,growth_yoy,Malaysia,2022,p4,5.4
+prod,growth_yoy,Malaysia,2022,p5,6.9
+prod,growth_yoy,Johor,2023,p0,2.2
+prod,growth_yoy,Johor,2023,p1,2.8
+prod,growth_yoy,Johor,2023,p2,5.7
+prod,growth_yoy,Johor,2023,p3,0.7
+prod,growth_yoy,Johor,2023,p4,18.2
+prod,growth_yoy,Johor,2023,p5,1.1
+prod,growth_yoy,Kedah,2023,p0,-0.7
+prod,growth_yoy,Kedah,2023,p1,2.5
+prod,growth_yoy,Kedah,2023,p2,4.6
+prod,growth_yoy,Kedah,2023,p3,-6.7
+prod,growth_yoy,Kedah,2023,p4,24.8
+prod,growth_yoy,Kedah,2023,p5,1.0
+prod,growth_yoy,Kelantan,2023,p0,0.2
+prod,growth_yoy,Kelantan,2023,p1,-2.4
+prod,growth_yoy,Kelantan,2023,p2,7.0
+prod,growth_yoy,Kelantan,2023,p3,-4.2
+prod,growth_yoy,Kelantan,2023,p4,8.7
+prod,growth_yoy,Kelantan,2023,p5,0.9
+prod,growth_yoy,Melaka,2023,p0,0.9
+prod,growth_yoy,Melaka,2023,p1,6.5
+prod,growth_yoy,Melaka,2023,p2,4.0
+prod,growth_yoy,Melaka,2023,p3,0.3
+prod,growth_yoy,Melaka,2023,p4,6.6
+prod,growth_yoy,Melaka,2023,p5,0.9
+prod,growth_yoy,Negeri Sembilan,2023,p0,-0.7
+prod,growth_yoy,Negeri Sembilan,2023,p1,-6.2
+prod,growth_yoy,Negeri Sembilan,2023,p2,8.5
+prod,growth_yoy,Negeri Sembilan,2023,p3,-3.0
+prod,growth_yoy,Negeri Sembilan,2023,p4,-5.8
+prod,growth_yoy,Negeri Sembilan,2023,p5,1.7
+prod,growth_yoy,Pahang,2023,p0,2.9
+prod,growth_yoy,Pahang,2023,p1,0.0
+prod,growth_yoy,Pahang,2023,p2,9.3
+prod,growth_yoy,Pahang,2023,p3,-2.2
+prod,growth_yoy,Pahang,2023,p4,47.5
+prod,growth_yoy,Pahang,2023,p5,2.8
+prod,growth_yoy,Pulau Pinang,2023,p0,-0.8
+prod,growth_yoy,Pulau Pinang,2023,p1,-4.4
+prod,growth_yoy,Pulau Pinang,2023,p2,3.0
+prod,growth_yoy,Pulau Pinang,2023,p3,-5.1
+prod,growth_yoy,Pulau Pinang,2023,p4,19.5
+prod,growth_yoy,Pulau Pinang,2023,p5,2.5
+prod,growth_yoy,Perak,2023,p0,1.0
+prod,growth_yoy,Perak,2023,p1,5.5
+prod,growth_yoy,Perak,2023,p2,8.5
+prod,growth_yoy,Perak,2023,p3,0.0
+prod,growth_yoy,Perak,2023,p4,-5.0
+prod,growth_yoy,Perak,2023,p5,0.2
+prod,growth_yoy,Perlis,2023,p0,-0.6
+prod,growth_yoy,Perlis,2023,p1,13.2
+prod,growth_yoy,Perlis,2023,p2,4.7
+prod,growth_yoy,Perlis,2023,p3,-0.0
+prod,growth_yoy,Perlis,2023,p4,6.5
+prod,growth_yoy,Perlis,2023,p5,-2.4
+prod,growth_yoy,Selangor,2023,p0,2.0
+prod,growth_yoy,Selangor,2023,p1,-13.4
+prod,growth_yoy,Selangor,2023,p2,4.0
+prod,growth_yoy,Selangor,2023,p3,-0.8
+prod,growth_yoy,Selangor,2023,p4,7.7
+prod,growth_yoy,Selangor,2023,p5,2.5
+prod,growth_yoy,Terengganu,2023,p0,-0.2
+prod,growth_yoy,Terengganu,2023,p1,5.4
+prod,growth_yoy,Terengganu,2023,p2,2.0
+prod,growth_yoy,Terengganu,2023,p3,-3.2
+prod,growth_yoy,Terengganu,2023,p4,3.1
+prod,growth_yoy,Terengganu,2023,p5,-0.5
+prod,growth_yoy,Sabah,2023,p0,-1.4
+prod,growth_yoy,Sabah,2023,p1,-1.3
+prod,growth_yoy,Sabah,2023,p2,-3.1
+prod,growth_yoy,Sabah,2023,p3,0.9
+prod,growth_yoy,Sabah,2023,p4,-4.9
+prod,growth_yoy,Sabah,2023,p5,1.0
+prod,growth_yoy,Sarawak,2023,p0,-1.1
+prod,growth_yoy,Sarawak,2023,p1,0.5
+prod,growth_yoy,Sarawak,2023,p2,0.8
+prod,growth_yoy,Sarawak,2023,p3,-6.0
+prod,growth_yoy,Sarawak,2023,p4,5.4
+prod,growth_yoy,Sarawak,2023,p5,2.1
+prod,growth_yoy,W.P. Kuala Lumpur,2023,p0,0.7
+prod,growth_yoy,W.P. Kuala Lumpur,2023,p1,-0.0
+prod,growth_yoy,W.P. Kuala Lumpur,2023,p2,3.6
+prod,growth_yoy,W.P. Kuala Lumpur,2023,p3,1.4
+prod,growth_yoy,W.P. Kuala Lumpur,2023,p4,-11.2
+prod,growth_yoy,W.P. Kuala Lumpur,2023,p5,1.7
+prod,growth_yoy,W.P. Labuan,2023,p0,-1.1
+prod,growth_yoy,W.P. Labuan,2023,p1,13.5
+prod,growth_yoy,W.P. Labuan,2023,p3,-1.0
+prod,growth_yoy,W.P. Labuan,2023,p4,0.8
+prod,growth_yoy,W.P. Labuan,2023,p5,-1.6
+prod,growth_yoy,W.P. Putrajaya,2023,p0,2.7
+prod,growth_yoy,W.P. Putrajaya,2023,p1,9.1
+prod,growth_yoy,W.P. Putrajaya,2023,p3,11.6
+prod,growth_yoy,W.P. Putrajaya,2023,p4,-19.2
+prod,growth_yoy,W.P. Putrajaya,2023,p5,2.3
+prod,growth_yoy,Supra,2023,p0,2.2
+prod,growth_yoy,Supra,2023,p2,2.2
+prod,growth_yoy,Malaysia,2023,p0,0.8
+prod,growth_yoy,Malaysia,2023,p1,-0.3
+prod,growth_yoy,Malaysia,2023,p2,0.1
+prod,growth_yoy,Malaysia,2023,p3,-2.1
+prod,growth_yoy,Malaysia,2023,p4,4.8
+prod,growth_yoy,Malaysia,2023,p5,1.7
+prod,growth_yoy,Johor,2024,p0,5.6
+prod,growth_yoy,Johor,2024,p1,5.2
+prod,growth_yoy,Johor,2024,p2,11.4
+prod,growth_yoy,Johor,2024,p3,4.1
+prod,growth_yoy,Johor,2024,p4,53.6
+prod,growth_yoy,Johor,2024,p5,3.0
+prod,growth_yoy,Kedah,2024,p0,3.0
+prod,growth_yoy,Kedah,2024,p1,10.0
+prod,growth_yoy,Kedah,2024,p2,-3.8
+prod,growth_yoy,Kedah,2024,p3,3.7
+prod,growth_yoy,Kedah,2024,p4,-15.8
+prod,growth_yoy,Kedah,2024,p5,2.4
+prod,growth_yoy,Kelantan,2024,p0,2.2
+prod,growth_yoy,Kelantan,2024,p1,2.8
+prod,growth_yoy,Kelantan,2024,p2,7.8
+prod,growth_yoy,Kelantan,2024,p3,1.0
+prod,growth_yoy,Kelantan,2024,p4,18.7
+prod,growth_yoy,Kelantan,2024,p5,1.7
+prod,growth_yoy,Melaka,2024,p0,3.7
+prod,growth_yoy,Melaka,2024,p1,7.3
+prod,growth_yoy,Melaka,2024,p2,5.2
+prod,growth_yoy,Melaka,2024,p3,2.2
+prod,growth_yoy,Melaka,2024,p4,21.1
+prod,growth_yoy,Melaka,2024,p5,3.9
+prod,growth_yoy,Negeri Sembilan,2024,p0,2.9
+prod,growth_yoy,Negeri Sembilan,2024,p1,2.0
+prod,growth_yoy,Negeri Sembilan,2024,p2,-4.9
+prod,growth_yoy,Negeri Sembilan,2024,p3,2.3
+prod,growth_yoy,Negeri Sembilan,2024,p4,6.6
+prod,growth_yoy,Negeri Sembilan,2024,p5,3.6
+prod,growth_yoy,Pahang,2024,p0,5.8
+prod,growth_yoy,Pahang,2024,p1,12.9
+prod,growth_yoy,Pahang,2024,p2,-1.1
+prod,growth_yoy,Pahang,2024,p3,-0.3
+prod,growth_yoy,Pahang,2024,p4,11.8
+prod,growth_yoy,Pahang,2024,p5,3.1
+prod,growth_yoy,Pulau Pinang,2024,p0,3.1
+prod,growth_yoy,Pulau Pinang,2024,p1,5.5
+prod,growth_yoy,Pulau Pinang,2024,p2,3.1
+prod,growth_yoy,Pulau Pinang,2024,p3,2.2
+prod,growth_yoy,Pulau Pinang,2024,p4,10.2
+prod,growth_yoy,Pulau Pinang,2024,p5,3.2
+prod,growth_yoy,Perak,2024,p0,3.8
+prod,growth_yoy,Perak,2024,p1,4.0
+prod,growth_yoy,Perak,2024,p2,-0.6
+prod,growth_yoy,Perak,2024,p3,4.4
+prod,growth_yoy,Perak,2024,p4,11.8
+prod,growth_yoy,Perak,2024,p5,3.1
+prod,growth_yoy,Perlis,2024,p0,0.1
+prod,growth_yoy,Perlis,2024,p1,-19.7
+prod,growth_yoy,Perlis,2024,p2,2.9
+prod,growth_yoy,Perlis,2024,p3,2.7
+prod,growth_yoy,Perlis,2024,p4,23.0
+prod,growth_yoy,Perlis,2024,p5,0.6
+prod,growth_yoy,Selangor,2024,p0,4.3
+prod,growth_yoy,Selangor,2024,p1,-5.8
+prod,growth_yoy,Selangor,2024,p2,12.6
+prod,growth_yoy,Selangor,2024,p3,4.8
+prod,growth_yoy,Selangor,2024,p4,12.1
+prod,growth_yoy,Selangor,2024,p5,4.2
+prod,growth_yoy,Terengganu,2024,p0,3.6
+prod,growth_yoy,Terengganu,2024,p1,6.0
+prod,growth_yoy,Terengganu,2024,p2,11.0
+prod,growth_yoy,Terengganu,2024,p3,5.2
+prod,growth_yoy,Terengganu,2024,p4,18.7
+prod,growth_yoy,Terengganu,2024,p5,1.5
+prod,growth_yoy,Sabah,2024,p0,-0.7
+prod,growth_yoy,Sabah,2024,p1,-5.4
+prod,growth_yoy,Sabah,2024,p2,-3.2
+prod,growth_yoy,Sabah,2024,p3,-4.4
+prod,growth_yoy,Sabah,2024,p4,23.3
+prod,growth_yoy,Sabah,2024,p5,2.7
+prod,growth_yoy,Sarawak,2024,p0,3.8
+prod,growth_yoy,Sarawak,2024,p1,4.0
+prod,growth_yoy,Sarawak,2024,p2,3.2
+prod,growth_yoy,Sarawak,2024,p3,2.0
+prod,growth_yoy,Sarawak,2024,p4,11.1
+prod,growth_yoy,Sarawak,2024,p5,3.3
+prod,growth_yoy,W.P. Kuala Lumpur,2024,p0,4.5
+prod,growth_yoy,W.P. Kuala Lumpur,2024,p1,0.2
+prod,growth_yoy,W.P. Kuala Lumpur,2024,p2,3.6
+prod,growth_yoy,W.P. Kuala Lumpur,2024,p3,2.8
+prod,growth_yoy,W.P. Kuala Lumpur,2024,p4,19.0
+prod,growth_yoy,W.P. Kuala Lumpur,2024,p5,3.9
+prod,growth_yoy,W.P. Labuan,2024,p0,3.2
+prod,growth_yoy,W.P. Labuan,2024,p1,-2.4
+prod,growth_yoy,W.P. Labuan,2024,p3,2.8
+prod,growth_yoy,W.P. Labuan,2024,p4,-4.4
+prod,growth_yoy,W.P. Labuan,2024,p5,4.3
+prod,growth_yoy,W.P. Putrajaya,2024,p0,4.3
+prod,growth_yoy,W.P. Putrajaya,2024,p1,1.2
+prod,growth_yoy,W.P. Putrajaya,2024,p3,10.7
+prod,growth_yoy,W.P. Putrajaya,2024,p4,19.4
+prod,growth_yoy,W.P. Putrajaya,2024,p5,1.4
+prod,growth_yoy,Supra,2024,p0,1.0
+prod,growth_yoy,Supra,2024,p2,1.0
+prod,growth_yoy,Malaysia,2024,p0,3.7
+prod,growth_yoy,Malaysia,2024,p1,3.0
+prod,growth_yoy,Malaysia,2024,p2,1.0
+prod,growth_yoy,Malaysia,2024,p3,3.2
+prod,growth_yoy,Malaysia,2024,p4,16.9
+prod,growth_yoy,Malaysia,2024,p5,3.5
+prod,growth_yoy,Johor,2025,p0,6.6
+prod,growth_yoy,Johor,2025,p1,-1.1
+prod,growth_yoy,Johor,2025,p2,-3.7
+prod,growth_yoy,Johor,2025,p3,4.1
+prod,growth_yoy,Johor,2025,p4,24.0
+prod,growth_yoy,Johor,2025,p5,8.0
+prod,growth_yoy,Kedah,2025,p0,1.4
+prod,growth_yoy,Kedah,2025,p1,-11.9
+prod,growth_yoy,Kedah,2025,p2,-4.1
+prod,growth_yoy,Kedah,2025,p3,2.5
+prod,growth_yoy,Kedah,2025,p4,-2.1
+prod,growth_yoy,Kedah,2025,p5,3.5
+prod,growth_yoy,Kelantan,2025,p0,3.3
+prod,growth_yoy,Kelantan,2025,p1,2.3
+prod,growth_yoy,Kelantan,2025,p2,-3.6
+prod,growth_yoy,Kelantan,2025,p3,11.6
+prod,growth_yoy,Kelantan,2025,p4,12.2
+prod,growth_yoy,Kelantan,2025,p5,2.6
+prod,growth_yoy,Melaka,2025,p0,2.1
+prod,growth_yoy,Melaka,2025,p1,-3.5
+prod,growth_yoy,Melaka,2025,p2,-0.2
+prod,growth_yoy,Melaka,2025,p3,1.0
+prod,growth_yoy,Melaka,2025,p4,-1.6
+prod,growth_yoy,Melaka,2025,p5,3.6
+prod,growth_yoy,Negeri Sembilan,2025,p0,1.9
+prod,growth_yoy,Negeri Sembilan,2025,p1,4.9
+prod,growth_yoy,Negeri Sembilan,2025,p2,5.7
+prod,growth_yoy,Negeri Sembilan,2025,p3,0.4
+prod,growth_yoy,Negeri Sembilan,2025,p4,-0.1
+prod,growth_yoy,Negeri Sembilan,2025,p5,1.8
+prod,growth_yoy,Pahang,2025,p0,2.2
+prod,growth_yoy,Pahang,2025,p1,0.8
+prod,growth_yoy,Pahang,2025,p2,-2.7
+prod,growth_yoy,Pahang,2025,p3,2.4
+prod,growth_yoy,Pahang,2025,p4,-1.4
+prod,growth_yoy,Pahang,2025,p5,3.3
+prod,growth_yoy,Pulau Pinang,2025,p0,5.0
+prod,growth_yoy,Pulau Pinang,2025,p1,-4.3
+prod,growth_yoy,Pulau Pinang,2025,p2,-2.5
+prod,growth_yoy,Pulau Pinang,2025,p3,8.4
+prod,growth_yoy,Pulau Pinang,2025,p4,9.7
+prod,growth_yoy,Pulau Pinang,2025,p5,1.9
+prod,growth_yoy,Perak,2025,p0,4.3
+prod,growth_yoy,Perak,2025,p1,-3.5
+prod,growth_yoy,Perak,2025,p2,6.7
+prod,growth_yoy,Perak,2025,p3,15.5
+prod,growth_yoy,Perak,2025,p4,7.5
+prod,growth_yoy,Perak,2025,p5,2.4
+prod,growth_yoy,Perlis,2025,p0,1.1
+prod,growth_yoy,Perlis,2025,p1,16.8
+prod,growth_yoy,Perlis,2025,p2,1.6
+prod,growth_yoy,Perlis,2025,p3,7.8
+prod,growth_yoy,Perlis,2025,p4,-13.6
+prod,growth_yoy,Perlis,2025,p5,0.5
+prod,growth_yoy,Selangor,2025,p0,5.3
+prod,growth_yoy,Selangor,2025,p1,11.6
+prod,growth_yoy,Selangor,2025,p2,6.1
+prod,growth_yoy,Selangor,2025,p3,3.8
+prod,growth_yoy,Selangor,2025,p4,18.8
+prod,growth_yoy,Selangor,2025,p5,4.0
+prod,growth_yoy,Terengganu,2025,p0,0.1
+prod,growth_yoy,Terengganu,2025,p1,1.1
+prod,growth_yoy,Terengganu,2025,p2,-5.1
+prod,growth_yoy,Terengganu,2025,p3,-1.3
+prod,growth_yoy,Terengganu,2025,p4,-5.1
+prod,growth_yoy,Terengganu,2025,p5,1.9
+prod,growth_yoy,Sabah,2025,p0,5.0
+prod,growth_yoy,Sabah,2025,p1,4.1
+prod,growth_yoy,Sabah,2025,p2,2.3
+prod,growth_yoy,Sabah,2025,p3,-0.1
+prod,growth_yoy,Sabah,2025,p4,27.6
+prod,growth_yoy,Sabah,2025,p5,2.0
+prod,growth_yoy,Sarawak,2025,p0,3.1
+prod,growth_yoy,Sarawak,2025,p1,6.1
+prod,growth_yoy,Sarawak,2025,p2,1.9
+prod,growth_yoy,Sarawak,2025,p3,1.1
+prod,growth_yoy,Sarawak,2025,p4,8.3
+prod,growth_yoy,Sarawak,2025,p5,3.8
+prod,growth_yoy,W.P. Kuala Lumpur,2025,p0,3.7
+prod,growth_yoy,W.P. Kuala Lumpur,2025,p1,-1.1
+prod,growth_yoy,W.P. Kuala Lumpur,2025,p2,2.2
+prod,growth_yoy,W.P. Kuala Lumpur,2025,p3,2.9
+prod,growth_yoy,W.P. Kuala Lumpur,2025,p4,1.2
+prod,growth_yoy,W.P. Kuala Lumpur,2025,p5,4.0
+prod,growth_yoy,W.P. Labuan,2025,p0,0.3
+prod,growth_yoy,W.P. Labuan,2025,p1,1.7
+prod,growth_yoy,W.P. Labuan,2025,p3,0.1
+prod,growth_yoy,W.P. Labuan,2025,p4,1.7
+prod,growth_yoy,W.P. Labuan,2025,p5,0.4
+prod,growth_yoy,W.P. Putrajaya,2025,p0,3.4
+prod,growth_yoy,W.P. Putrajaya,2025,p1,-24.1
+prod,growth_yoy,W.P. Putrajaya,2025,p3,6.1
+prod,growth_yoy,W.P. Putrajaya,2025,p4,8.0
+prod,growth_yoy,W.P. Putrajaya,2025,p5,1.6
+prod,growth_yoy,Supra,2025,p0,-2.4
+prod,growth_yoy,Supra,2025,p2,-2.4
+prod,growth_yoy,Malaysia,2025,p0,4.0
+prod,growth_yoy,Malaysia,2025,p1,2.3
+prod,growth_yoy,Malaysia,2025,p2,-0.1
+prod,growth_yoy,Malaysia,2025,p3,4.0
+prod,growth_yoy,Malaysia,2025,p4,11.4
+prod,growth_yoy,Malaysia,2025,p5,3.8

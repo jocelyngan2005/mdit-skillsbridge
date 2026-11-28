@@ -1,0 +1,7 @@
+indicator,n_states,min,max,range_pp,cv,states_>=95,r_with_hh_access,lowest_3
+hh_access,16,91.6,100.0,8.4,0.028,14.0,1.0,"Sabah, Sarawak, Kelantan"
+hh_access_lowest_strata,16,81.1,100.0,18.9,0.058,8.0,0.945,"Sarawak, Sabah, Negeri Sembilan"
+hh_access_rural,14,81.1,99.1,18.0,0.057,6.0,0.933,"Sarawak, Sabah, Negeri Sembilan"
+ind_use,16,94.9,100.0,5.1,0.013,15.0,0.766,"Sarawak, Perlis, Perak"
+dev_computer,16,25.5,75.9,50.4,0.381,0.0,0.724,"Terengganu, Sabah, Perlis"
+hh_urban_rural_gap,14,0.6,18.4,17.8,1.051,,-0.832,"Sarawak, Sabah, Negeri Sembilan"

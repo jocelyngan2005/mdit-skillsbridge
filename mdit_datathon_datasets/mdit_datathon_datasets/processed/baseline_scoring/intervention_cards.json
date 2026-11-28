@@ -1,0 +1,210 @@
+[
+  {
+    "State": "Johor",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.11)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.20)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "Kedah",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.33)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.23)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Mfg).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Mfg industry standards."
+  },
+  {
+    "State": "Kelantan",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.29)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.39)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "Melaka",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.26)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.08)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "Negeri Sembilan",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.46)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.28)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "Pahang",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.26)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.11)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "Perak",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.41)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.39)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Mfg).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Mfg industry standards."
+  },
+  {
+    "State": "Perlis",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.34)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.46)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "Pulau Pinang",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.05)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.13)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Mfg) and fastest-growing sector (Mfg).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Mfg industry standards."
+  },
+  {
+    "State": "Sabah",
+    "Archetype Profile": "Infrastructure-Challenged Frontier State",
+    "Core Recommendation": "Infrastructure-led Digital and Educational Capacity Building",
+    "Underlying Evidence": [
+      "Severe digital access constraint (D_s norm = 0.92)",
+      "High school completion shortfall (T_s shortfall = 3.7%)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes basic physical infrastructure limits are the primary bottleneck to remote program delivery.",
+    "Missing Information / Limitations": "Lacks sub-district broadband speed/quality logs and local road access datasets.",
+    "Next Responsible Action": "Coordinate with MCMC and state ministry to bundle satellite broadband deployment with modular TVET centers."
+  },
+  {
+    "State": "Sarawak",
+    "Archetype Profile": "Infrastructure-Challenged Frontier State",
+    "Core Recommendation": "Infrastructure-led Digital and Educational Capacity Building",
+    "Underlying Evidence": [
+      "Severe digital access constraint (D_s norm = 1.00)",
+      "High school completion shortfall (T_s shortfall = 3.7%)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes basic physical infrastructure limits are the primary bottleneck to remote program delivery.",
+    "Missing Information / Limitations": "Lacks sub-district broadband speed/quality logs and local road access datasets.",
+    "Next Responsible Action": "Coordinate with MCMC and state ministry to bundle satellite broadband deployment with modular TVET centers."
+  },
+  {
+    "State": "Selangor",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.12)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.15)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Mfg).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Mfg industry standards."
+  },
+  {
+    "State": "Terengganu",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.34)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.28)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "W.P. Kuala Lumpur",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.00)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.25)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on Services industry standards."
+  },
+  {
+    "State": "W.P. Labuan",
+    "Archetype Profile": "High-Friction Specialized Territory",
+    "Core Recommendation": "Industry-Linkage & Specialized Training Networks",
+    "Underlying Evidence": [
+      "Extremely high employment need (U-rate = 6.3%)",
+      "Critical local physical tertiary training gap (T_s constraint norm = 1.00)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (Services).",
+    "Key Assumptions": "Assumes localized labor demand exists in specialized fields but lacks structured pipeline matching.",
+    "Missing Information / Limitations": "Lacks direct real-time employer vacancy data and cross-border commute tracking.",
+    "Next Responsible Action": "Establish dedicated regional talent matching agreements with neighboring mainland economic hubs (Sabah)."
+  },
+  {
+    "State": "W.P. Putrajaya",
+    "Archetype Profile": "Moderate-Need Integrated State",
+    "Core Recommendation": "Upskilling, Curriculum Alignment & Private Partnership Integration",
+    "Underlying Evidence": [
+      "Strong baseline digital access (D_s norm = 0.00)",
+      "Moderate-to-low localized employment constraints (E_s norm = 0.00)"
+    ],
+    "Economic/Industry Alignment": "Focus investments towards the dominant sector (Services) and fastest-growing sector (nan).",
+    "Key Assumptions": "Assumes structural skills mismatch rather than absolute job scarcity or access limits.",
+    "Missing Information / Limitations": "Lacks granular corporate training spending logs and private academy program counts.",
+    "Next Responsible Action": "Initiate public-private academy curriculum audits focused on nan industry standards."
+  }
+]

@@ -1,0 +1,11 @@
+field,unit,definition
+series_basis,label,pre-Census-2020 (2017–19) vs Census-2020 (2020+); do not compare levels across
+pop_15_24,persons,15-19 + 20-24; sex=both; ethnicity=overall (incl. non-citizens)
+pop_15_24_citizen,persons,pop_15_24 minus other_noncitizen 15-24
+pop_15_24_idx,index,pop_15_24 relative to 2020=100; blank before 2020
+pop_*_yoy_pct,%,Blank in 2020 (rebasing) and for districts after boundary change
+trend_comparable,flag,District trend valid (False for Sabah/Sarawak from 2025)
+income_median,RM/month nominal,HIES; carried forward from income_ref_year
+cagr_2019_2024_pct,%/yr nominal,Median income growth between regular survey rounds
+avg_hh_size_approx,persons,pop_total / households (approx.; includes institutional pop)
+low_reliability,flag,Small territories – rates unstable
