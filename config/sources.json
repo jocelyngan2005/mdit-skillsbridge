@@ -1,0 +1,195 @@
+{
+  "note": "Retrieval dates and licence terms are not recorded in the notebook outputs; verify on the publisher portal before publication.",
+  "sources": [
+    {
+      "id": "lfs_state_sex",
+      "publisher": "DOSM",
+      "title": "Labour Force Survey by state and sex (annual)",
+      "files": ["employment_wages_graduate_outcomes/lfs_state_sex.csv"],
+      "retrieved": "Not recorded",
+      "period": "2017–2025 (used window)",
+      "access": "OpenDOSM / data.gov.my data catalogue, dataset id lfs_state_sex",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State",
+      "population": "Labour force, all ages",
+      "unit": "%, '000 persons",
+      "coverage": "16 states, complete",
+      "notes": "Small territories (W.P. Labuan, W.P. Putrajaya, Perlis, Melaka) flagged low reliability.",
+      "suitability": "E_s (unemployment rate, all ages)"
+    },
+    {
+      "id": "lfs_qtr_state",
+      "publisher": "DOSM",
+      "title": "Labour Force Survey by state (quarterly)",
+      "files": ["employment_wages_graduate_outcomes/lfs_qtr_state.csv"],
+      "retrieved": "Not recorded",
+      "period": "Quarterly",
+      "access": "OpenDOSM / data.gov.my, dataset id lfs_qtr_state",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State",
+      "population": "Labour force, all ages",
+      "unit": "%",
+      "coverage": "16 states",
+      "notes": "Used for volatility and annual-vs-quarterly consistency checks.",
+      "suitability": "Quality checks"
+    },
+    {
+      "id": "lfs_national",
+      "publisher": "DOSM",
+      "title": "Labour Force Survey — national annual, monthly and youth",
+      "files": [
+        "employment_wages_graduate_outcomes/lfs_year.csv",
+        "employment_wages_graduate_outcomes/lfs_month.csv",
+        "employment_wages_graduate_outcomes/lfs_month_youth.csv",
+        "employment_wages_graduate_outcomes/lfs_month_status.csv",
+        "employment_wages_graduate_outcomes/lfs_qtr_sru_age.csv"
+      ],
+      "retrieved": "Not recorded",
+      "period": "2017–2025 (used window)",
+      "access": "OpenDOSM / data.gov.my, dataset ids lfs_year, lfs_month, lfs_month_youth, lfs_month_status, lfs_qtr_sru_age",
+      "licence": "Open data — verify terms on portal",
+      "geography": "National",
+      "population": "Labour force; youth 15–24 / 15–30 (national only)",
+      "unit": "%, '000 persons",
+      "coverage": "National only — no state youth series",
+      "notes": "The 15–24 unemployment rate is published at national level only; the state indicator is all ages.",
+      "suitability": "Malaysia benchmark"
+    },
+    {
+      "id": "wages",
+      "publisher": "DOSM",
+      "title": "Salaries & Wages Survey — real wages by state (citizens); wages by education",
+      "files": [
+        "employment_wages_graduate_outcomes/wages_real_state_citizen.csv",
+        "employment_wages_graduate_outcomes/wages_education.csv"
+      ],
+      "retrieved": "Not recorded",
+      "period": "Annual",
+      "access": "OpenDOSM / data.gov.my, dataset ids wages_real_state_citizen, wages_education",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State / national",
+      "population": "Employees (citizens)",
+      "unit": "RM / month",
+      "coverage": "16 states",
+      "notes": "The decision layer uses productivity per worker as the wage-level proxy.",
+      "suitability": "Context"
+    },
+    {
+      "id": "population",
+      "publisher": "DOSM",
+      "title": "Population by state and district (sex, age, ethnicity)",
+      "files": [
+        "population_socioeconomic_context/population_state.csv",
+        "population_socioeconomic_context/population_district.csv"
+      ],
+      "retrieved": "Not recorded",
+      "period": "2017–2025",
+      "access": "OpenDOSM / data.gov.my, dataset ids population_state, population_district",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State / district",
+      "population": "Total population incl. non-citizens",
+      "unit": "'000 persons",
+      "coverage": "16 states",
+      "notes": "Series break between pre-Census-2020 (2017–19) and Census-2020 (2020+).",
+      "suitability": "Youth denominators (IPTA per 100k youth)"
+    },
+    {
+      "id": "household",
+      "publisher": "DOSM",
+      "title": "Household income; households and living quarters by state",
+      "files": [
+        "population_socioeconomic_context/hh_income_state.csv",
+        "population_socioeconomic_context/hh_lq_state.csv"
+      ],
+      "retrieved": "Not recorded",
+      "period": "Survey years (HIES)",
+      "access": "OpenDOSM / data.gov.my, dataset ids hh_income_state, hh_lq_state",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State",
+      "population": "Households",
+      "unit": "RM / month (nominal); counts",
+      "coverage": "16 states, survey years only",
+      "notes": "Carried forward between survey rounds.",
+      "suitability": "Context"
+    },
+    {
+      "id": "completion",
+      "publisher": "MOE",
+      "title": "School completion rates by state/district; enrolment; schools",
+      "files": [
+        "training_educational_attainment/completion_school_state.csv",
+        "training_educational_attainment/completion_school_district.csv",
+        "training_educational_attainment/enrolment_school_district.csv",
+        "training_educational_attainment/schools_district.csv"
+      ],
+      "retrieved": "Not recorded",
+      "period": "2016–2025 (state); 2021–2025 (district)",
+      "access": "data.gov.my, dataset ids completion_school_state, completion_school_district, enrolment_school_district, schools_district",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State / district",
+      "population": "School cohorts",
+      "unit": "%",
+      "coverage": "16 states (state file); 13 states (district file)",
+      "notes": "Values > 100% reflect the measurement method; capped at 100 for the shortfall.",
+      "suitability": "T_s shortfall component"
+    },
+    {
+      "id": "ipta",
+      "publisher": "MOHE",
+      "title": "Public tertiary institutions by type and state (IPTA, Politeknik, Kolej Komuniti, IPG)",
+      "files": ["outputs/training_educational_attainment/clean/tertiary_national_by_type.csv"],
+      "retrieved": "Not recorded",
+      "period": "2017–2025",
+      "access": "Processed by the notebook; raw file not in this bundle",
+      "licence": "Verify terms with publisher",
+      "geography": "State (IPTA only); national (other types)",
+      "population": "Institutions",
+      "unit": "count",
+      "coverage": "IPTA by state; TVET institution types national only",
+      "notes": "Counts only — no seat capacity, enrolment or quality.",
+      "suitability": "T_s provision component (observed training provision proxy)"
+    },
+    {
+      "id": "digital",
+      "publisher": "DOSM",
+      "title": "ICT use and access by households and individuals (access, strata, sex, device); cellular subscribers",
+      "files": [
+        "digital_access_network_quality/hh_access_internet.csv",
+        "digital_access_network_quality/icths_internet_strata.csv",
+        "digital_access_network_quality/icths_internet_sex.csv",
+        "digital_access_network_quality/icths_internet_device.csv",
+        "digital_access_network_quality/cellular_subscribers.csv"
+      ],
+      "retrieved": "Not recorded",
+      "period": "2018/2019–2025",
+      "access": "OpenDOSM / data.gov.my, dataset ids hh_access_internet, icths_internet_strata, icths_internet_sex, icths_internet_device, cellular_subscribers",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State × urban/rural",
+      "population": "Households; individuals",
+      "unit": "%",
+      "coverage": "16 states; rural not published for W.P. Kuala Lumpur and W.P. Putrajaya",
+      "notes": "No speed, quality or affordability data.",
+      "suitability": "D_s"
+    },
+    {
+      "id": "gdp",
+      "publisher": "DOSM",
+      "title": "State GDP by economic sector (real, supply side); productivity by state and sector",
+      "files": [
+        "economy_labour_opportunities/gdp_state_real_supply.csv",
+        "economy_labour_opportunities/productivity_state.csv",
+        "economy_labour_opportunities/productivity_lookup.csv"
+      ],
+      "retrieved": "Not recorded",
+      "period": "2015–2025",
+      "access": "OpenDOSM / data.gov.my, dataset ids gdp_state_real_supply, productivity_state",
+      "licence": "Open data — verify terms on portal",
+      "geography": "State × sector",
+      "population": "Economy",
+      "unit": "RM million (constant prices); RM per worker",
+      "coverage": "16 states + Supra; W.P. Putrajaya manufacturing 2023 missing",
+      "notes": "Economic opportunity context (not vacancies). Not used in the priority score.",
+      "suitability": "Sector context; agrarian rule"
+    }
+  ]
+}

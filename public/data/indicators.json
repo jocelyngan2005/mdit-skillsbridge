@@ -1,0 +1,172 @@
+{
+  "indicators": [
+    {
+      "id": "E_s",
+      "label": "Unemployment rate (all ages)",
+      "domain": "Employment",
+      "definition": "State unemployment rate, all ages, both sexes (E_s). Not a youth-specific series.",
+      "unit": "%",
+      "source": "DOSM LFS by state and sex (lfs_state_sex)",
+      "period": "2025",
+      "direction": "Higher = more constrained",
+      "usedInScore": true,
+      "caveat": "All-ages rate. Small territories have small labour forces, so their rates are noisy."
+    },
+    {
+      "id": "T_s",
+      "label": "Observed training provision proxy (T_s)",
+      "domain": "Training",
+      "definition": "Composite: upper-secondary completion shortfall (pp, capped at 100%) + 1 / (IPTA per 100k youth + 0.1).",
+      "unit": "index (raw)",
+      "source": "MOE completion_school_state; MOHE public universities (IPTA); DOSM population 15–24",
+      "period": "2025",
+      "direction": "Higher = more constrained",
+      "usedInScore": true,
+      "caveat": "Analyst-chosen transform. The inverse-IPTA term is very sensitive to small counts (W.P. Labuan and W.P. Putrajaya have 0 IPTA)."
+    },
+    {
+      "id": "D_s",
+      "label": "Digital access shortfall, lowest stratum (D_s)",
+      "domain": "Digital",
+      "definition": "100 − household internet access in the lower of the urban/rural strata (urban only where no rural stratum is published).",
+      "unit": "pp",
+      "source": "DOSM ICT use & access by households (hh_access_internet)",
+      "period": "2025",
+      "direction": "Higher = more constrained",
+      "usedInScore": true,
+      "caveat": "Access ≠ speed, affordability or reliability. Rural strata not published for W.P. Kuala Lumpur and W.P. Putrajaya."
+    },
+    {
+      "id": "completion_shortfall",
+      "label": "Upper-secondary completion shortfall",
+      "domain": "Training",
+      "definition": "100 − upper-secondary completion rate (values over 100 capped at 100).",
+      "unit": "pp",
+      "source": "MOE completion_school_state",
+      "period": "2016–2025",
+      "direction": "Higher = more constrained",
+      "usedInScore": true,
+      "caveat": "Completion rates above 100% reflect the measurement method (cross-boundary enrolment)."
+    },
+    {
+      "id": "ipta_per_100k",
+      "label": "IPTA per 100k youth",
+      "domain": "Training",
+      "definition": "Number of public universities (IPTA) located in the state per 100,000 population aged 15–24.",
+      "unit": "per 100k youth",
+      "source": "MOHE tertiary institutions; DOSM population_state",
+      "period": "2017–2025",
+      "direction": "Lower = more constrained",
+      "usedInScore": true,
+      "caveat": "Observed training provision proxy only. Excludes TVET, Politeknik, Kolej Komuniti, seat capacity and quality."
+    },
+    {
+      "id": "hh_access_lowest",
+      "label": "Household internet access, lowest stratum",
+      "domain": "Digital",
+      "definition": "Household internet access in the lower of the urban/rural strata.",
+      "unit": "%",
+      "source": "DOSM hh_access_internet",
+      "period": "2019–2025",
+      "direction": "Lower = more constrained",
+      "usedInScore": true,
+      "caveat": "Urban value used where the rural stratum is not published."
+    },
+    {
+      "id": "hh_access",
+      "label": "Household internet access (overall, urban, rural)",
+      "domain": "Digital",
+      "definition": "Share of households with internet access.",
+      "unit": "%",
+      "source": "DOSM hh_access_internet",
+      "period": "2019–2025",
+      "direction": "Lower = more constrained",
+      "usedInScore": false,
+      "caveat": "Context only."
+    },
+    {
+      "id": "lf",
+      "label": "Labour force",
+      "domain": "Employment",
+      "definition": "Persons in the labour force, all ages.",
+      "unit": "'000 persons",
+      "source": "DOSM lfs_state_sex",
+      "period": "2017–2025",
+      "direction": "Context",
+      "usedInScore": false,
+      "caveat": "Used for bubble size only."
+    },
+    {
+      "id": "sector_share",
+      "label": "Sector share of GDP",
+      "domain": "Economy",
+      "definition": "Share of real GDP by major sector (p1–p5) within the state.",
+      "unit": "%",
+      "source": "DOSM gdp_state_real_supply",
+      "period": "2025",
+      "direction": "Context",
+      "usedInScore": false,
+      "caveat": "Economic opportunity context (not vacancies)."
+    },
+    {
+      "id": "lq",
+      "label": "Location quotient (LQ)",
+      "domain": "Economy",
+      "definition": "Sector share in state ÷ sector share across the 16 states. LQ > 1 = more concentrated than average.",
+      "unit": "ratio",
+      "source": "Derived from gdp_state_real_supply",
+      "period": "2025",
+      "direction": "Context",
+      "usedInScore": false,
+      "caveat": "Used in the agrarian intervention rule only (agriculture LQ)."
+    },
+    {
+      "id": "gdp_cagr",
+      "label": "Sector GDP CAGR",
+      "domain": "Economy",
+      "definition": "Compound annual growth of real sector GDP, 2017–2025.",
+      "unit": "% per year",
+      "source": "Derived from gdp_state_real_supply",
+      "period": "2017–2025",
+      "direction": "Context",
+      "usedInScore": false,
+      "caveat": "Growth is not labour demand."
+    },
+    {
+      "id": "prod_per_worker",
+      "label": "Productivity per worker (proxy for wage level)",
+      "domain": "Economy",
+      "definition": "Real output per employed person.",
+      "unit": "RM per worker",
+      "source": "DOSM productivity_state",
+      "period": "2025",
+      "direction": "Lower = more constrained",
+      "usedInScore": false,
+      "caveat": "Used in the agrarian rule as a proxy because the decision layer falls back to productivity when median real wages are absent."
+    },
+    {
+      "id": "wage_median_real",
+      "label": "Median real monthly wage",
+      "domain": "Employment",
+      "definition": "Median real monthly wage of employees (citizens).",
+      "unit": "RM / month",
+      "source": "DOSM wages_real_state_citizen",
+      "period": "2025",
+      "direction": "Context",
+      "usedInScore": false,
+      "caveat": "Context only; not used in the priority score."
+    },
+    {
+      "id": "pop_15_24",
+      "label": "Youth population (15–24)",
+      "domain": "Population",
+      "definition": "Population aged 15–24, both sexes, all ethnicities including non-citizens.",
+      "unit": "persons",
+      "source": "DOSM population_state",
+      "period": "2017–2025",
+      "direction": "Context",
+      "usedInScore": false,
+      "caveat": "Series break: pre-Census-2020 (2017–19) vs Census-2020 (2020+). Do not compare levels across the break."
+    }
+  ]
+}

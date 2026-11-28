@@ -1,0 +1,17 @@
+state,year,u_rate,p_rate,reliability_flag
+Johor,2025,2.3,72.0,ok
+Kedah,2025,2.5,66.0,ok
+Kelantan,2025,3.5,58.1,ok
+Melaka,2025,1.6,70.7,low
+Negeri Sembilan,2025,2.8,66.4,ok
+Pahang,2025,1.8,65.4,ok
+Perak,2025,3.5,67.0,moderate
+Perlis,2025,3.9,62.3,low
+Pulau Pinang,2025,1.9,72.2,moderate
+Sabah,2025,7.2,70.3,ok
+Sarawak,2025,3.2,69.8,ok
+Selangor,2025,2.0,78.4,ok
+Terengganu,2025,2.8,60.8,moderate
+W.P. Kuala Lumpur,2025,2.6,75.8,ok
+W.P. Labuan,2025,6.3,67.9,low
+W.P. Putrajaya,2025,1.1,79.0,low

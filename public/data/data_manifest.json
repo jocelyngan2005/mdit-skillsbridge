@@ -1,0 +1,131 @@
+{
+  "buildTimestamp": "2026-11-28T20:20:20.474Z",
+  "states": 16,
+  "files": [
+    {
+      "path": "processed/baseline_scoring/state_priority_features.csv",
+      "rows": 16,
+      "sha256": "83b583e17c4b13c9"
+    },
+    {
+      "path": "processed/baseline_scoring/scenario_rankings.csv",
+      "rows": 16,
+      "sha256": "cac2389406fc86a8"
+    },
+    {
+      "path": "processed/baseline_scoring/state_intervention_decisions_2025.csv",
+      "rows": 16,
+      "sha256": "5f6ae96300474897"
+    },
+    {
+      "path": "processed/employment/emp_state_annual.csv",
+      "rows": 144,
+      "sha256": "e6dd19ae7b2e7350"
+    },
+    {
+      "path": "processed/employment/emp_state_es_input_2025.csv",
+      "rows": 16,
+      "sha256": "b6badf9cdd141f34"
+    },
+    {
+      "path": "processed/employment/emp_state_snapshot_2025.csv",
+      "rows": 16,
+      "sha256": "0ae8595f8f5cd370"
+    },
+    {
+      "path": "processed/employment/emp_national_annual.csv",
+      "rows": 9,
+      "sha256": "678bcd2d974971e8"
+    },
+    {
+      "path": "processed/employment/emp_national_monthly.csv",
+      "rows": 108,
+      "sha256": "b752ff310eda0a4a"
+    },
+    {
+      "path": "outputs/training_educational_attainment/clean/training_state_indicators.csv",
+      "rows": 160,
+      "sha256": "c27e936d7c08c8df"
+    },
+    {
+      "path": "outputs/training_educational_attainment/clean/completion_national_clean.csv",
+      "rows": 90,
+      "sha256": "423259ce63460ec3"
+    },
+    {
+      "path": "processed/digital/digital_state_year_features.csv",
+      "rows": 136,
+      "sha256": "ec129879a604cd33"
+    },
+    {
+      "path": "processed/economy/econ_state_features_2025.csv",
+      "rows": 16,
+      "sha256": "0cae98dd5b1ff068"
+    },
+    {
+      "path": "processed/economy/econ_opportunity_profiles_2025.csv",
+      "rows": 16,
+      "sha256": "cee7ab0582b5699f"
+    },
+    {
+      "path": "processed/population/pop_state_denominators.csv",
+      "rows": 144,
+      "sha256": "20ca691f2302648f"
+    },
+    {
+      "path": "processed/population/pop_national_denominators.csv",
+      "rows": 9,
+      "sha256": "234d8da9ac5249e9"
+    },
+    {
+      "path": "processed/population/pop_yoy_anomalies.csv",
+      "rows": 6,
+      "sha256": "8acd4ae3c2a9258e"
+    },
+    {
+      "path": "processed/population/pop_census2020_break_shift.csv",
+      "rows": 16,
+      "sha256": "4b5d9acb94851cba"
+    },
+    {
+      "path": "processed/digital/digital_gap_log.csv",
+      "rows": 7,
+      "sha256": "b2bc342c685a1eeb"
+    },
+    {
+      "path": "processed/baseline_scoring/pipeline_audit_log.json",
+      "rows": 1,
+      "sha256": "9503a7104d7f542f"
+    },
+    {
+      "path": "processed/economy/econ_qc_report.json",
+      "rows": 1,
+      "sha256": "4331f797901dba7a"
+    },
+    {
+      "path": "processed/digital/digital_qc.json",
+      "rows": 1,
+      "sha256": "3ff341c3835722a9"
+    }
+  ],
+  "csv": [
+    "csv/state_priority_features.csv",
+    "csv/scenario_rankings.csv",
+    "csv/state_intervention_decisions_2025.csv",
+    "csv/emp_state_annual.csv",
+    "csv/emp_state_es_input_2025.csv",
+    "csv/emp_state_snapshot_2025.csv",
+    "csv/emp_national_annual.csv",
+    "csv/emp_national_monthly.csv",
+    "csv/training_state_indicators.csv",
+    "csv/completion_national_clean.csv",
+    "csv/digital_state_year_features.csv",
+    "csv/econ_state_features_2025.csv",
+    "csv/econ_opportunity_profiles_2025.csv",
+    "csv/pop_state_denominators.csv",
+    "csv/pop_national_denominators.csv",
+    "csv/pop_yoy_anomalies.csv",
+    "csv/pop_census2020_break_shift.csv",
+    "csv/digital_gap_log.csv"
+  ]
+}

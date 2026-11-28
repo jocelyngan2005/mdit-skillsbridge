@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "note": "Scenario weights are policy assumptions, not empirically validated weights. Weights are normalised to sum to 1 at runtime.",
+  "scenarios": [
+    {
+      "id": "baseline",
+      "label": "Baseline",
+      "short": "50/30/20",
+      "notebookKey": "Baseline",
+      "weights": { "E": 0.5, "T": 0.3, "D": 0.2 },
+      "notebookWeights": { "E": 0.5, "T": 0.3, "D": 0.2 },
+      "rationale": "Employment outcomes weighted highest; training provision and digital access as supporting constraints."
+    },
+    {
+      "id": "equal",
+      "label": "Equal Weight",
+      "short": "1/3 each",
+      "notebookKey": "Equal Weight",
+      "weights": { "E": 1, "T": 1, "D": 1 },
+      "notebookWeights": { "E": 0.333, "T": 0.333, "D": 0.333 },
+      "rationale": "No domain is privileged. The app uses exactly 1/3 each; the notebook used 0.333 (sum 0.999)."
+    },
+    {
+      "id": "employment",
+      "label": "Employment First",
+      "short": "70/15/15",
+      "notebookKey": "Employment First",
+      "weights": { "E": 0.7, "T": 0.15, "D": 0.15 },
+      "notebookWeights": { "E": 0.7, "T": 0.15, "D": 0.15 },
+      "rationale": "Prioritises states with the weakest labour-market outcomes."
+    },
+    {
+      "id": "training",
+      "label": "Training & Access Emphasis",
+      "short": "20/40/40",
+      "notebookKey": "Training & Access Emphasis",
+      "weights": { "E": 0.2, "T": 0.4, "D": 0.4 },
+      "notebookWeights": { "E": 0.2, "T": 0.4, "D": 0.4 },
+      "rationale": "Prioritises observed training-provision and digital-access constraints."
+    }
+  ]
+}

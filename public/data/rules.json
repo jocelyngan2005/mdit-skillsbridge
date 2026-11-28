@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "note": "Rule thresholds are policy assumptions, not validated cut-offs. Rules are evaluated in order; the first rule that fires is the headline pathway, but every fired rule is shown.",
+  "rules": [
+    {
+      "id": "digital",
+      "order": 1,
+      "label": "Digital access",
+      "condition": "Lowest-stratum household internet shortfall > 10 pp",
+      "params": { "digitalShortfallPp": 10 },
+      "pathway": "Connectivity & supported learning access",
+      "notebookLabel": "Targeted Digital Infrastructure Deployment",
+      "agency": "Digital infrastructure agency (e.g. MCMC) with state economic planning unit",
+      "nextStep": "Validate rural household access with district-level connectivity, speed and affordability data before committing to delivery mode.",
+      "limitation": "Household access does not measure speed, affordability or reliability."
+    },
+    {
+      "id": "agrarian",
+      "order": 2,
+      "label": "Agrarian / lower productivity",
+      "condition": "Agriculture LQ > 1.5 AND productivity per worker below the 16-state median",
+      "params": { "lqAgriculture": 1.5 },
+      "pathway": "Sector-linked, employer-partnered apprenticeships",
+      "notebookLabel": "Sector-Linked Localized Apprenticeships",
+      "agency": "Public employment service with regional development agency and sector employers",
+      "nextStep": "Consult agriculture and agro-processing employers on occupational requirements and placement capacity.",
+      "limitation": "Productivity per worker is used as a proxy for wage level; sector data are economic opportunity context, not vacancies."
+    },
+    {
+      "id": "training",
+      "order": 3,
+      "label": "Training pipeline",
+      "condition": "Upper-secondary completion shortfall > 3.0 pp OR IPTA per 100k youth < 0.20",
+      "params": { "completionShortfallPp": 3.0, "iptaPer100k": 0.2 },
+      "pathway": "Expanding / diversifying training provision (TVET / regional skill centres)",
+      "notebookLabel": "Vocational & Regional Skill Centers",
+      "agency": "TVET / education planners with state economic planning unit",
+      "nextStep": "Obtain TVET seat capacity, enrolment and travel-to-training data; IPTA counts alone do not measure capacity.",
+      "limitation": "IPTA counts exclude TVET, Politeknik and Kolej Komuniti and do not reflect cross-state access."
+    },
+    {
+      "id": "fallback",
+      "order": 4,
+      "label": "Fallback",
+      "condition": "None of rules 1–3 fired",
+      "params": {},
+      "pathway": "Strengthen employer partnerships & graduate placement pathways",
+      "notebookLabel": "Direct Graduate Employment & Industry Linkages",
+      "agency": "Public employment service with higher-education institutions and employers",
+      "nextStep": "Review graduate placement outcomes and employer engagement with providers.",
+      "limitation": "No specific constraint exceeded a rule threshold; review rests on general outcome indicators."
+    },
+    {
+      "id": "sparse",
+      "order": 5,
+      "label": "Sparse evidence guard",
+      "condition": "Evidence strength = Limited (missing inputs, low-reliability flag or proxy-only evidence)",
+      "params": {},
+      "pathway": "Prioritise data collection before major investment",
+      "notebookLabel": null,
+      "agency": "State statistics office / DOSM with the relevant line agency",
+      "nextStep": "Commission targeted data collection to confirm the underlying constraint before any major investment.",
+      "limitation": "Overrides rules 1–4 as the headline only; the underlying rule is still displayed."
+    }
+  ]
+}

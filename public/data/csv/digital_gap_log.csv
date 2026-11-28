@@ -1,0 +1,8 @@
+gap,current_state,mitigation,impact
+Rural strata for KL & Putrajaya,Not published (fully urban),Keep NaN; flag; use hh_access_lowest_strata for all-state comparisons,Rural indicators n=14
+State-level internet use by sex,Only 2022–2025,State gender gap latest-year only; national trend from 2018,No state gender trends pre-2022
+Cellular plan split,Not published before 2004,Use total,National context only
+Cellular subscriptions,National only; ends 2021,Context panel only,Not in D_s
+Network coverage / speed / quality,No data in folder,"Candidate sources: JENDELA, MCMC broadband stats, Ookla open data",D_s limited to access & use
+Affordability,No state-level data,ITU national price baskets as context,Not in D_s
+Ceiling effect,Some values = 100%,Check CV & ceiling share in EDA; use priority bands,Limited discrimination

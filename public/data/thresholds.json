@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "note": "Priority bands are assigned on the selected scenario's rank (1 = highest priority), not on score differences. Thresholds are not defined in the notebook; confirm against the Power BI report before publication.",
+  "bands": [
+    { "id": "High", "minRank": 1, "maxRank": 5 },
+    { "id": "Medium", "minRank": 6, "maxRank": 10 },
+    { "id": "Lower", "minRank": 11, "maxRank": 16 }
+  ],
+  "evidenceStrength": {
+    "points": { "Pass": 2, "Partial": 1, "Fail": 0 },
+    "strongMin": 7,
+    "moderateMin": 5,
+    "note": "Four criteria scored Pass=2 / Partial=1 / Fail=0. Total ≥ 7 = Strong, 5–6 = Moderate, ≤ 4 = Limited. This is a documented checklist, not a statistical measure."
+  }
+}

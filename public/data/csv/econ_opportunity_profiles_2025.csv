@@ -1,0 +1,17 @@
+state,dominant_sector,fastest_growing_major_sector,gdp_cagr_pct,recovery_index,prod_rel_national,low_reliability,opportunity_profile
+Johor,Services,Services,4.141186160504806,127.35801332228353,82.79582233444279,False,At/above-national growth
+Kedah,Services,Mfg,3.406770288293925,120.1999269916212,80.81219633497838,False,Manufacturing-specialised; Below-national growth & recovery
+Kelantan,Services,Services,3.002238587970729,116.86311858255397,71.0040552431233,False,Services hub; Resource/agri-dependent; Below-national growth & recovery; Low productivity (<80% of national)
+Melaka,Services,Services,2.638074107961041,115.37882418848628,108.2042159225678,False,Manufacturing-specialised; Below-national growth & recovery
+Negeri Sembilan,Services,Services,3.060842479218251,116.10069702525033,105.42675695321168,False,Manufacturing-specialised; Below-national growth & recovery
+Pahang,Services,Services,3.3327942344051342,121.43927378906372,104.78403917517883,False,Resource/agri-dependent; Below-national growth & recovery
+Perak,Services,Mfg,3.532039526602393,120.44494979702527,88.3937794100769,False,Resource/agri-dependent; Below-national growth & recovery
+Perlis,Services,Services,2.0064713166120907,108.52239530482332,82.71452618692375,False,Services hub; Resource/agri-dependent; Below-national growth & recovery
+Pulau Pinang,Mfg,Mfg,5.212245964710038,137.6542875555051,107.32908680515705,False,Manufacturing-specialised; At/above-national growth
+Sabah,Services,Services,0.7243704278086849,103.65740563970655,63.09250545162401,False,Resource/agri-dependent; Below-national growth & recovery; Low productivity (<80% of national)
+Sarawak,Services,Services,2.083191817803165,112.24931116874752,129.06193810015685,False,Resource/agri-dependent; Below-national growth & recovery
+Selangor,Services,Mfg,5.395911980957369,133.363004103253,105.22112552125176,False,Manufacturing-specialised; At/above-national growth
+Terengganu,Services,Services,2.249362458134652,112.7667405915248,103.47851868854968,False,Manufacturing-specialised; Below-national growth & recovery
+W.P. Kuala Lumpur,Services,Services,3.1923375001327914,113.39227273337951,97.1823711695168,False,Services hub; Below-national growth & recovery
+W.P. Labuan,Services,Services,3.1476118352151694,114.12731390264648,193.9075710623972,True,Services hub; Below-national growth & recovery
+W.P. Putrajaya,Services,,,,322.8595202570871,True,Services hub; At/above-national growth
