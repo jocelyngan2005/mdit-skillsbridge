@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { PriorityBarChart, QuadrantScatter, TileMap } from "@/components/charts/overview";
+import { ClusterScatter3D, CLUSTER_PROFILES } from "@/components/charts/ClusterScatter3D";
 import { DataTable } from "@/components/ui/DataTable";
 import { Button, Card, KpiCard, LowReliabilityTag, PageHeader, PriorityBadge, SectionTitle, Tag } from "@/components/ui/primitives";
 import { bandForRank } from "@/lib/bands";
@@ -74,13 +75,19 @@ export default function Overview() {
       </div>
 
       <div className="grid grid-cols-1 gap-4 xl:grid-cols-12">
-        <Card className="xl:col-span-7">
-          <SectionTitle info="E_s">Compare to national — top 5 states</SectionTitle>
-          <CompareTable d={d} />
-        </Card>
+        <div className="xl:col-span-7">
+          <ClusterScatter3D selected={d.state} onSelect={d.setState} activeProfile={profile} />
+        </div>
         <Card className="xl:col-span-5">
           <SectionTitle>Constraint profiles (k = 3)</SectionTitle>
           <Profiles d={d} profile={profile} setProfile={setProfile} />
+        </Card>
+      </div>
+
+      <div className="grid grid-cols-1 gap-4 xl:grid-cols-12">
+        <Card className="xl:col-span-7">
+          <SectionTitle info="E_s">Compare to national — top 5 states</SectionTitle>
+          <CompareTable d={d} />
         </Card>
       </div>
 
@@ -161,27 +168,51 @@ function Profiles({ d, profile, setProfile }: { d: Dashboard; profile: number | 
   const clusters = useMemo(() => Array.from(new Set(STATES.map((s) => s.cluster))).sort(), []);
   return (
     <div>
-      <div className="space-y-2">
+      <div className="space-y-2.5">
         {clusters.map((c, i) => {
           const members = STATES.filter((s) => s.cluster === c).map((s) => s.state);
           const cen = (k: "E" | "T" | "D") => mean(members.map((m) => d.byState[m].norm[k]));
           const active = profile === c;
+          const meta = CLUSTER_PROFILES[c];
           return (
             <button
-              key={c} type="button" aria-pressed={active} onClick={() => setProfile(active ? null : c)}
-              className={`block w-full rounded-md border px-3 py-2 text-left text-xs ${active ? "border-black" : "border-line hover:border-neutral-400"}`}
+              key={c}
+              type="button"
+              aria-pressed={active}
+              onClick={() => setProfile(active ? null : c)}
+              className={`block w-full rounded-md border p-3 text-left text-xs transition-colors ${
+                active ? "border-black bg-neutral-50 shadow-xs" : "border-line bg-white hover:border-neutral-400"
+              }`}
             >
-              <span className="flex items-center justify-between">
-                <b className="text-sm">Profile {PROFILE_LETTERS[i]}</b>
-                <span className="text-ink-3">{members.length} states · centroid E {fmt(cen("E"), 2)} / T {fmt(cen("T"), 2)} / D {fmt(cen("D"), 2)}</span>
-              </span>
-              <span className="mt-1 block text-ink-2">{members.join(", ")}</span>
+              <div className="flex items-center justify-between gap-2">
+                <span className="flex items-center gap-2 min-w-0">
+                  <span
+                    aria-hidden
+                    className="inline-block h-3 w-3 shrink-0 rounded-full"
+                    style={{ background: meta?.color ?? "#525252" }}
+                  />
+                  <b className="text-sm shrink-0">Profile {PROFILE_LETTERS[i]}</b>
+                  {meta?.desc && (
+                    <span className="truncate text-ink-2 font-medium">
+                      — {meta.desc}
+                    </span>
+                  )}
+                </span>
+                <span className="shrink-0 text-ink-3 text-[11px]">
+                  {members.length} {members.length === 1 ? "state" : "states"}
+                </span>
+              </div>
+              <div className="mt-1 flex items-center justify-between text-[11px] text-ink-3">
+                <span>Centroid: E {fmt(cen("E"), 2)} · T {fmt(cen("T"), 2)} · D {fmt(cen("D"), 2)}</span>
+                {active && <span className="font-semibold text-black">Active (click to reset)</span>}
+              </div>
+              <span className="mt-1.5 block text-ink-2 leading-relaxed">{members.join(", ")}</span>
             </button>
           );
         })}
       </div>
       <p className="mt-3 text-[11px] text-ink-3">
-        Profiles group similar states; they are not rankings. n = 16; k chosen for interpretability (silhouette {fmt(DATA.meta.silhouette, 2)}). Click a profile to filter the bar chart (ranks remain overall).
+        Profiles group similar states; they are not rankings. n = 16; k chosen for interpretability (silhouette {fmt(DATA.meta.silhouette, 2)}). Click a profile to highlight in 3D cluster space and filter the bar chart.
       </p>
     </div>
   );
