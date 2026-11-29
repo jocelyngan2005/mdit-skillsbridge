@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
+import { PriorityInterventionMatrix, DualAxisMismatchChart } from "@/components/charts/decision";
 import { DataTable } from "@/components/ui/DataTable";
 import {
   Button, Callout, Card, EvidenceBadge, LowReliabilityTag, NotPublishedTag, PageHeader, PriorityBadge, SectionTitle, Tag,
@@ -129,8 +130,20 @@ export default function InterventionExplorer() {
         </Card>
       </div>
 
+      <div className="grid grid-cols-1 gap-4 xl:grid-cols-12">
+        <div className="xl:col-span-7">
+          <PriorityInterventionMatrix selected={name} onSelect={d.setState} />
+        </div>
+        <div className="xl:col-span-5 space-y-4">
+          <Card><PortfolioMatrix selected={name} onSelect={d.setState} byState={d.byState} /></Card>
+          <Card><ThresholdSensitivity /></Card>
+        </div>
+      </div>
+
+      <DualAxisMismatchChart selected={name} onSelect={d.setState} />
+
       <Card>
-        <SectionTitle>Intervention details & constraints</SectionTitle>
+        <SectionTitle>Intervention details & constraints — {name}</SectionTitle>
         <dl className="grid grid-cols-1 gap-x-8 gap-y-3 text-sm md:grid-cols-2">
           <Field n={1} label="Unemployment rate (all ages), 2025">{fmt(s.u_rate)}% ({gap >= 0 ? "▲" : "▼"} {fmt(Math.abs(gap))} pp {gap >= 0 ? "above" : "below"} Malaysia {fmt(NATIONAL_2025.u_rate)}%)</Field>
           <Field n={2} label="IPTA per 100k youth (observed training provision proxy)">{fmt(s.T_ipta, 2)}{(s.nIpta ?? 0) === 0 && " — 0 IPTA located in state"}</Field>
@@ -196,11 +209,6 @@ export default function InterventionExplorer() {
         />
         <p className="mt-2 text-[11px] text-ink-3">LQ marker at 1.0 = 16-state average concentration. Growth and concentration describe economic context; they are not vacancies.</p>
       </Card>
-
-      <div className="grid grid-cols-1 gap-4 xl:grid-cols-12">
-        <Card className="xl:col-span-7"><PortfolioMatrix selected={name} onSelect={d.setState} byState={d.byState} /></Card>
-        <Card className="xl:col-span-5"><ThresholdSensitivity /></Card>
-      </div>
 
       <Card><DecisionLog state={name} pathway={head.pathway} scenario={scenarioLabel} /></Card>
     </div>
