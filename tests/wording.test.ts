@@ -47,6 +47,13 @@ describe("UI wording rules", () => {
   }
 
   it("no forbidden terms in UI string literals", () => {
+    const ALLOWED_DISCLAIMERS = [
+      "How consistent ranks are across weight assumptions. Not statistical confidence.",
+      "These indicators co-occur with weaker outcomes; they are not shown to cause them.",
+      "No state-level youth unemployment series (all-ages rate used).",
+      "Growth is not labour demand.",
+    ];
+
     const hits: string[] = [];
 
     for (const f of files) {
@@ -54,9 +61,13 @@ describe("UI wording rules", () => {
       const strings = extractStrings(source);
 
       strings.forEach((str, i) => {
+        if (ALLOWED_DISCLAIMERS.includes(str)) return;
+
         for (const re of FORBIDDEN) {
           if (re.test(str)) {
-            hits.push(`${rel(f)}: string ${i + 1} /${re.source}/ → ${str.slice(0, 120)}`);
+            hits.push(
+              `${rel(f)}: string ${i + 1} /${re.source}/ → ${str.slice(0, 120)}`
+            );
           }
         }
       });

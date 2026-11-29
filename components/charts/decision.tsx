@@ -54,7 +54,7 @@ export interface StructuralGapDataPoint {
   wage_norm: number;
 }
 
-/** Helper to compute notebook-parity Mismatch Index (Cell 215) */
+/** Helper to compute notebook-parity Structural Gap Index (Cell 215) */
 export function computeStructuralGapData(states: StateRecord[] = STATES): StructuralGapDataPoint[] {
   const minMax = (vals: number[], invert = false) => {
     const min = Math.min(...vals);
@@ -277,8 +277,8 @@ export function PriorityInterventionMatrix({
 }
 
 /**
- * Item B: Dual-Axis Mismatch Chart
- * Mirrors Notebook Cell 222 (Figure 1) comparing the Aggregate Structural Mismatch Index (0–100)
+ * Item B: Dual-Axis Structural Gap Chart
+ * Mirrors Notebook Cell 222 (Figure 1) comparing the Aggregate Structural Structural Gap Index (0–100)
  * against the official state unemployment rate (%).
  */
 export function DualAxisStructuralGapChart({
@@ -305,7 +305,7 @@ export function DualAxisStructuralGapChart({
         textStyle: { color: CHART.muted, fontSize: 11 },
         itemWidth: 12,
         itemHeight: 10,
-        data: ["Aggregate Mismatch Index", "Unemployment Rate (%)"],
+        data: ["Aggregate Structural Gap Index", "Unemployment Rate (%)"],
       },
       tooltip: {
         ...tooltipStyle,
@@ -321,7 +321,7 @@ export function DualAxisStructuralGapChart({
             </div>
             <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:#2B6CB0;font-weight:600;">
               <span style="display:inline-block;width:8px;height:8px;background:#2B6CB0;border-radius:2px;"></span>
-              Aggregate Mismatch Index: ${fmt(d.structuralGapIndex)} / 100
+              Aggregate Structural Gap Index: ${fmt(d.structuralGapIndex)} / 100
             </div>
             <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:#C0392B;font-weight:600;margin-top:2px;">
               <span style="display:inline-block;width:8px;height:8px;background:#C0392B;border-radius:50%;"></span>
@@ -355,7 +355,7 @@ export function DualAxisStructuralGapChart({
         {
           ...axisStyle,
           type: "value",
-          name: "Mismatch Index (0–100)",
+          name: "Structural Gap Index (0–100)",
           min: 0,
           max: 110,
           nameTextStyle: { ...axisStyle.nameTextStyle, color: "#2B6CB0", fontWeight: "bold" },
@@ -374,7 +374,7 @@ export function DualAxisStructuralGapChart({
       ],
       series: [
         {
-          name: "Aggregate Mismatch Index",
+          name: "Aggregate Structural Gap Index",
           type: "bar",
           yAxisIndex: 0,
           barWidth: "55%",
@@ -410,26 +410,26 @@ export function DualAxisStructuralGapChart({
 
   return (
     <ChartCard
-      title="State-Level Dual-Axis Comparison of Mismatch Index vs. Unemployment Rate"
-      subtitle="Aggregate Mismatch Index (0–100, blue bars) vs official state unemployment rate (%, red line). Source: Notebook Supply–Demand & Structural Gap Analysis (Cell 215 & 222)."
+      title="State-Level Dual-Axis Comparison of Structural Gap Index vs. Unemployment Rate"
+      subtitle="Aggregate Structural Gap Index (0–100, blue bars) vs official state unemployment rate (%, red line). Source: Notebook Supply–Demand & Structural Gap Analysis (Cell 215 & 222)."
       footnote={
         <div className="space-y-1 text-[11px] text-ink-3">
           <p>
-            <b>Key Policy Finding:</b> Aggregate Mismatch Index integrates 4 structural dimensions: unemployment, secondary completion shortfall, tertiary IPTA provision constraint, and wage/productivity friction.
+            <b>Key Policy Finding:</b> Aggregate Structural Gap Index integrates 4 structural dimensions: unemployment, secondary completion shortfall, tertiary IPTA provision constraint, and wage/productivity friction.
           </p>
           <p>
-            States such as <b>Kedah</b>, <b>Sarawak</b>, and <b>Perak</b> face substantial structural friction (Mismatch Index &gt; 69) even though their headline unemployment rates remain moderate (2.5%–3.5%), proving that single-indicator unemployment targeting fails to capture regional talent pipeline bottlenecks.
+            States such as <b>Kedah</b>, <b>Sarawak</b>, and <b>Perak</b> face substantial structural friction (Structural Gap Index &gt; 69) even though their headline unemployment rates remain moderate (2.5%–3.5%), proving that single-indicator unemployment targeting fails to capture regional talent pipeline bottlenecks.
           </p>
         </div>
       }
       table={{
         data,
         rowKey: (d) => d.state,
-        filename: "structural_mismatch_vs_unemployment_2025",
+        filename: "structural_structural_gap_vs_unemployment_2025",
         highlight: selected,
         columns: [
           { key: "state", header: "State", value: (d) => d.state },
-          { key: "mm", header: "Mismatch Index (0–100)", value: (d) => d.structuralGapIndex, align: "right" },
+          { key: "mm", header: "Structural Gap Index (0–100)", value: (d) => d.structuralGapIndex, align: "right" },
           { key: "u", header: "Unemployment Rate (%)", value: (d) => d.u_rate, align: "right" },
           { key: "sf", header: "Completion Shortfall (pp)", value: (d) => d.completionShortfall, align: "right" },
           { key: "ipta", header: "IPTA per 100k Youth", value: (d) => d.iptaPer100k, align: "right" },
@@ -440,7 +440,7 @@ export function DualAxisStructuralGapChart({
       <EChart
         option={option}
         height={360}
-        ariaLabel="State-Level Dual-Axis Comparison: Aggregate Mismatch Index (bars) versus official state unemployment rate (line)."
+        ariaLabel="State-Level Dual-Axis Comparison: Aggregate Structural Gap Index (bars) versus official state unemployment rate (line)."
         onClick={(p) => {
           const d = data[p.dataIndex!];
           if (d) onSelect(d.state);
