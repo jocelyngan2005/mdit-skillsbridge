@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { PriorityInterventionMatrix, DualAxisMismatchChart } from "@/components/charts/decision";
+import { PriorityInterventionMatrix, DualAxisStructuralGapChart } from "@/components/charts/decision";
 import { DataTable } from "@/components/ui/DataTable";
 import {
   Button, Callout, Card, EvidenceBadge, LowReliabilityTag, NotPublishedTag, PageHeader, PriorityBadge, SectionTitle, Tag,
@@ -140,7 +140,7 @@ export default function InterventionExplorer() {
         </div>
       </div>
 
-      <DualAxisMismatchChart selected={name} onSelect={d.setState} />
+      <DualAxisStructuralGapChart selected={name} onSelect={d.setState} />
 
       <Card>
         <SectionTitle>Intervention details & constraints — {name}</SectionTitle>

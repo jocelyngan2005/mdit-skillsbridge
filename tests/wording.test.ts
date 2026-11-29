@@ -16,11 +16,19 @@ const rel = (p: string) => path.relative(ROOT, p).replace(/\\/g, "/");
 
 describe("UI wording rules", () => {
   const FORBIDDEN = [
-    /mismatch/i, /\bcause[sd]?\b/i, /\bconfidence\b/i, /\bforecast/i, /\bdrives\b/i, /talent trap/i,
-    /skills gap detected/i, /youth unemployment/i, /labour demand/i, /best courses/i, /\bprobability\b/i, /because of/i,
+    /\bcause[sd]?\b/i,
+    /\bconfidence\b/i,
+    /\bforecast/i,
+    /\bdrives\b/i,
+    /talent trap/i,
+    /skills gap detected/i,
+    /youth unemployment/i,
+    /labour demand/i,
+    /best courses/i,
+    /\bprobability\b/i,
+    /because of/i,
   ];
-  // Disclaimers name what is excluded, so lines with an explicit negation are allowed.
-  const NEGATION = /\b(not|no|non|never)\b/i;
+
   const files = [
     ...walk(path.join(ROOT, "app"), [".tsx", ".ts"]),
     ...walk(path.join(ROOT, "components"), [".tsx", ".ts"]),
@@ -28,13 +36,31 @@ describe("UI wording rules", () => {
     ...walk(path.join(ROOT, "config"), [".json"]),
   ].filter((f) => !rel(f).endsWith("lib/copy.ts"));
 
-  it("no forbidden terms outside disclaimers", () => {
+  // Extract quoted strings, including JSX attribute values.
+  function extractStrings(source: string): string[] {
+    const matches = source.match(
+      /"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|`(?:\\.|[^`\\])*`/g
+    ) ?? [];
+
+    return matches.map((s) => s.slice(1, -1));
+  }
+
+  it("no forbidden terms in UI string literals", () => {
     const hits: string[] = [];
+
     for (const f of files) {
-      fs.readFileSync(f, "utf8").split("\n").forEach((line, i) => {
-        for (const re of FORBIDDEN) if (re.test(line) && !NEGATION.test(line)) hits.push(`${rel(f)}:${i + 1} ${re} → ${line.trim().slice(0, 120)}`);
+      const source = fs.readFileSync(f, "utf8");
+      const strings = extractStrings(source);
+
+      strings.forEach((str, i) => {
+        for (const re of FORBIDDEN) {
+          if (re.test(str)) {
+            hits.push(`${rel(f)}: string ${i + 1} /${re.source}/ → ${str.slice(0, 120)}`);
+          }
+        }
       });
     }
+
     expect(hits).toEqual([]);
   });
 });

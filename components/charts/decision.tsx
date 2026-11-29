@@ -41,9 +41,9 @@ export const ARCHETYPE_CONFIG: Record<
 
 export const DEFAULT_ARCHETYPE_COLOR = "#756bb1";
 
-export interface MismatchDataPoint {
+export interface StructuralGapDataPoint {
   state: string;
-  mismatchIndex: number;
+  structuralGapIndex: number;
   u_rate: number;
   completionShortfall: number;
   iptaPer100k: number;
@@ -55,7 +55,7 @@ export interface MismatchDataPoint {
 }
 
 /** Helper to compute notebook-parity Mismatch Index (Cell 215) */
-export function computeMismatchData(states: StateRecord[] = STATES): MismatchDataPoint[] {
+export function computeStructuralGapData(states: StateRecord[] = STATES): StructuralGapDataPoint[] {
   const minMax = (vals: number[], invert = false) => {
     const min = Math.min(...vals);
     const max = Math.max(...vals);
@@ -78,7 +78,7 @@ export function computeMismatchData(states: StateRecord[] = STATES): MismatchDat
       const mm = 100 * ((uNorm[i] + sfNorm[i] + iptaNorm[i] + wageNorm[i]) / 4.0);
       return {
         state: s.state,
-        mismatchIndex: Number(mm.toFixed(2)),
+        structuralGapIndex: Number(mm.toFixed(2)),
         u_rate: s.u_rate,
         completionShortfall: Number(s.T_shortfall.toFixed(2)),
         iptaPer100k: Number(s.T_ipta.toFixed(2)),
@@ -89,7 +89,7 @@ export function computeMismatchData(states: StateRecord[] = STATES): MismatchDat
         wage_norm: Number(wageNorm[i].toFixed(3)),
       };
     })
-    .sort((a, b) => b.mismatchIndex - a.mismatchIndex);
+    .sort((a, b) => b.structuralGapIndex - a.structuralGapIndex);
 }
 
 /**
@@ -281,18 +281,18 @@ export function PriorityInterventionMatrix({
  * Mirrors Notebook Cell 222 (Figure 1) comparing the Aggregate Structural Mismatch Index (0–100)
  * against the official state unemployment rate (%).
  */
-export function DualAxisMismatchChart({
+export function DualAxisStructuralGapChart({
   selected,
   onSelect,
 }: {
   selected: string | null;
   onSelect: (state: string) => void;
 }) {
-  const data = useMemo(() => computeMismatchData(STATES), []);
+  const data = useMemo(() => computeStructuralGapData(STATES), []);
 
   const option = useMemo<EOption>(() => {
     const cats = data.map((d) => d.state);
-    const hi = (d: MismatchDataPoint) =>
+    const hi = (d: StructuralGapDataPoint) =>
       d.state === selected
         ? { borderColor: "#000000", borderWidth: 2, shadowBlur: 4, shadowColor: "rgba(0,0,0,0.3)" }
         : {};
@@ -321,7 +321,7 @@ export function DualAxisMismatchChart({
             </div>
             <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:#2B6CB0;font-weight:600;">
               <span style="display:inline-block;width:8px;height:8px;background:#2B6CB0;border-radius:2px;"></span>
-              Aggregate Mismatch Index: ${fmt(d.mismatchIndex)} / 100
+              Aggregate Mismatch Index: ${fmt(d.structuralGapIndex)} / 100
             </div>
             <div style="display:flex;align-items:center;gap:6px;font-size:12px;color:#C0392B;font-weight:600;margin-top:2px;">
               <span style="display:inline-block;width:8px;height:8px;background:#C0392B;border-radius:50%;"></span>
@@ -384,7 +384,7 @@ export function DualAxisMismatchChart({
             borderRadius: [3, 3, 0, 0],
           },
           data: data.map((d) => ({
-            value: d.mismatchIndex,
+            value: d.structuralGapIndex,
             state: d.state,
             itemStyle: hi(d),
           })),
@@ -429,7 +429,7 @@ export function DualAxisMismatchChart({
         highlight: selected,
         columns: [
           { key: "state", header: "State", value: (d) => d.state },
-          { key: "mm", header: "Mismatch Index (0–100)", value: (d) => d.mismatchIndex, align: "right" },
+          { key: "mm", header: "Mismatch Index (0–100)", value: (d) => d.structuralGapIndex, align: "right" },
           { key: "u", header: "Unemployment Rate (%)", value: (d) => d.u_rate, align: "right" },
           { key: "sf", header: "Completion Shortfall (pp)", value: (d) => d.completionShortfall, align: "right" },
           { key: "ipta", header: "IPTA per 100k Youth", value: (d) => d.iptaPer100k, align: "right" },
