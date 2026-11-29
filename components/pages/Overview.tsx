@@ -13,6 +13,7 @@ import { coverageOf, isCoverageComplete } from "@/lib/evidence";
 import { fmt } from "@/lib/format";
 import { normaliseWeights, SCENARIOS } from "@/lib/scoring";
 import { takeaways } from "@/lib/templates";
+import { CHART } from "@/lib/theme";
 import type { Weights } from "@/lib/types";
 import { useDashboard, type Dashboard } from "@/lib/urlState";
 
@@ -189,7 +190,7 @@ function Profiles({ d, profile, setProfile }: { d: Dashboard; profile: number | 
                   <span
                     aria-hidden
                     className="inline-block h-3 w-3 shrink-0 rounded-full"
-                    style={{ background: meta?.color ?? "#525252" }}
+                    style={{ background: meta?.color ?? CHART.muted }}
                   />
                   <b className="text-sm shrink-0">Profile {PROFILE_LETTERS[i]}</b>
                   {meta?.desc && (
