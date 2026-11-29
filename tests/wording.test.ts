@@ -16,6 +16,7 @@ const rel = (p: string) => path.relative(ROOT, p).replace(/\\/g, "/");
 
 describe("UI wording rules", () => {
   const FORBIDDEN = [
+    /mismatch/i,
     /\bcause[sd]?\b/i,
     /\bconfidence\b/i,
     /\bforecast/i,
